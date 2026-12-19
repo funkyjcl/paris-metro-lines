@@ -1,0 +1,19 @@
+# --- Secrets : ne jamais versionner ---
+.env
+.env.*
+
+# --- Données brutes téléchargées par scripts/fetch_data.py (régénérables, ~200 Mo) ---
+data/raw/
+
+# --- Python ---
+.venv/
+__pycache__/
+*.pyc
+
+# --- Artefacts trmnlp ---
+trmnl/_build/
+trmnl/report/
+
+# --- macOS / éditeur ---
+.DS_Store
+*.log

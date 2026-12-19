@@ -1,0 +1,22 @@
+---
+strategy: polling
+no_screen_padding: 'no'
+dark_mode: 'no'
+static_data: ''
+polling_verb: get
+framework_version: latest
+# L'URL est un gabarit Liquid, calculée par TRMNL à chaque interrogation.
+# Étape 0 (test) : le fichier change tous les quarts d'heure (900 s), pour voir la rotation vite.
+# Version définitive : 3600 s, une ligne par heure.
+polling_url: 'https://funkyjcl.github.io/paris-metro-lines/lines/{{ "now" | date: "%s" | divided_by: 900 | modulo: 16 }}.json'
+polling_headers: ''
+name: Métro du moment
+description: Une ligne de métro par heure
+refresh_interval: 15
+custom_fields:
+- keyname: about
+  field_type: author_bio
+  name: À propos
+  description: Chaque heure, une des 16 lignes du métro parisien, sa liste de stations et son plan, à partir de l'open data d'Île-de-France Mobilités.
+  category: travel
+  github_url: https://github.com/funkyjcl
