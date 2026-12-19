@@ -16,4 +16,4 @@ variables:
     plugin_settings:
       # En local, on lit docs/ servi par `python3 -m http.server 8000 -b 127.0.0.1 -d docs`
       # au lieu de GitHub Pages. Même modèle que dans src/settings.yml, seule l'adresse change.
-      polling_url: 'http://127.0.0.1:8000/lines/{{ "now" | date: "%s" | divided_by: 900 | modulo: 16 }}.json'
+      polling_url: 'http://127.0.0.1:8000/lines/{{ "now" | date: "%s" | divided_by: 3600 | modulo: 16 }}.json'

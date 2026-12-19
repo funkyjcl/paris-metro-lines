@@ -46,7 +46,7 @@ cd trmnl && trmnlp serve                           # terminal 2 : aperçu sur ht
 
 ## État d'avancement
 
-- [ ] Étape 0 — initialisation et test de l'URL tournante en production
+- [x] Étape 0 — initialisation et test de l'URL tournante en production
 - [ ] Étape 1 — données brutes et licences
 - [ ] Étape 2 — `lines.json` et fichiers par ligne
 - [ ] Étape 3 — plans SVG et PNG

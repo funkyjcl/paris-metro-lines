@@ -1,6 +1,6 @@
 {%- comment -%}
   Étape 0 — sonde. Ce gabarit ne sert qu'à vérifier, sur le vrai TRMNL, que l'URL de polling
-  tourne : le numéro du fichier reçu doit changer tous les quarts d'heure.
+  tourne : le numéro du fichier reçu change à chaque heure.
   Il sera remplacé à l'étape 4 par le vrai plan.
 {%- endcomment -%}
 <div class="layout layout--col layout--center gap--large">
@@ -12,7 +12,7 @@
   {%- endif %}
   <span class="description">Données lues : {{ trmnl.plugin_settings.data_fetched_utc }}</span>
   <span class="description">Écran généré : {{ trmnl.system.timestamp_utc }}</span>
-  <span class="label">Attendu : {{ "now" | date: "%s" | divided_by: 900 | modulo: 16 }} (calcul refait au rendu)</span>
+  <span class="label">Attendu : {{ "now" | date: "%s" | divided_by: 3600 | modulo: 16 }} (calcul refait au rendu)</span>
 </div>
 <div class="title_bar">
   <span class="title">Métro du moment</span>

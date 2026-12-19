@@ -26,6 +26,15 @@ D'une heure à la suivante, le numéro avance de 1 : les 16 lignes défilent dan
 
 **Tester en production d'abord.** C'est la leçon principale du Vinyl : l'hypothèse la plus risquée se vérifie là où le code tournera. `trmnlp` calcule bien l'URL attendue en local, mais seul le vrai TRMNL prouve que son serveur fait de même. D'où une sonde : 16 fichiers minuscules et un gabarit qui affiche le numéro reçu, avec une rotation au quart d'heure (`divided_by: 900`) pour voir le résultat vite.
 
+**Résultat du test en production : l'hypothèse tient.** Deux relevés sur le vrai TRMNL, après un « Force refresh » :
+
+| Données lues (temps Unix) | Heure de Paris | Numéro attendu | Fichier reçu |
+| --- | --- | --- | --- |
+| 1797680319 | 12 h 38 min 39 s | 14 | `lines/14.json` |
+| 1797680863 | 12 h 47 min 43 s | 15 (le quart d'heure a changé à 12 h 45) | `lines/15.json` |
+
+Le premier relevé prouve que le serveur de TRMNL calcule bien l'URL avec `"now"`. Le second prouve qu'il la **recalcule à chaque interrogation**, et pas une seule fois à l'enregistrement du plugin. Un seul relevé n'aurait pas permis de distinguer les deux cas : c'est la même logique que la sonde de 20 minutes du Vinyl. La rotation est ensuite passée à l'heure (`divided_by: 3600`, `refresh_interval: 60`).
+
 **GitHub Pages publie un dossier du dépôt tel quel.** On choisit la branche `main` et le dossier `docs/`. Le fichier vide `docs/.nojekyll` désactive Jekyll, le générateur de site que Pages appliquerait sinon (il ignore par exemple les fichiers dont le nom commence par `_`). Sur un compte GitHub gratuit, Pages exige un dépôt public : ici, il ne contient que de l'open data.
 
 ### Glossaire
@@ -45,3 +54,5 @@ D'une heure à la suivante, le numéro avance de 1 : les 16 lignes défilent dan
 2. **`trmnlp init` crée aussi un `.github/`, un `bin/` et des `tests/`.** Supprimés : GitHub ne lit les workflows qu'à la racine du dépôt, et les tests de rendu viendront plus tard s'ils sont utiles.
 3. **`localhost` peut désigner l'adresse IPv6 `::1`**, alors que `python3 -m http.server` écoute en IPv4. En local, on écrit `127.0.0.1`.
 4. **`trmnlp push` réécrit `settings.yml`** : il y ajoute l'`id` du plugin (575713), réordonne les clés et **efface les commentaires**. Les explications vont donc dans le README ou ici, jamais dans `settings.yml`.
+5. **`trmnlp push` demande une confirmation** (« y/n ») avant d'écraser un plugin existant. Lancé sans terminal interactif, il plante ; `echo y | trmnlp push` répond pour lui.
+6. **GitHub Pages sert les fichiers avec `cache-control: max-age=600`.** Sans conséquence ici, puisque l'URL change à chaque heure, mais un fichier republié peut mettre jusqu'à 10 minutes à apparaître.

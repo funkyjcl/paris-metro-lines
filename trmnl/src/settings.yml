@@ -7,7 +7,7 @@ polling_verb: get
 framework_version: latest
 serverless_language:
 refresh_interval_floor:
-polling_url: 'https://funkyjcl.github.io/paris-metro-lines/lines/{{ "now" | date: "%s" | divided_by: 900 | modulo: 16 }}.json'
+polling_url: 'https://funkyjcl.github.io/paris-metro-lines/lines/{{ "now" | date: "%s" | divided_by: 3600 | modulo: 16 }}.json'
 polling_headers:
 polling_body:
 id: 575713
@@ -22,4 +22,4 @@ custom_fields:
   github_url: https://github.com/funkyjcl
 name: Métro du moment
 description: Une ligne de métro par heure
-refresh_interval: 15
+refresh_interval: 60
