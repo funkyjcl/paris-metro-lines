@@ -299,3 +299,27 @@ Mention retenue pour le bandeau de l'écran : « Données IDFM (Licence Ouverte,
 3. **IDFM republie le GTFS plusieurs fois par jour**, pas seulement vers 12 h 50 : une seconde republication a eu lieu à 16 h 53 (heure de Paris) le même jour.
 4. **Le robot écrit sur `main`.** Après un de ses commits, un `git push` depuis le Mac est refusé tant qu'on n'a pas fait `git pull`. C'est voulu : Git empêche d'écraser son travail.
 5. **Une réponse compressée sans l'avoir demandée.** Au deuxième passage en CI, le portail IDFM a renvoyé le jeu « gares » en gzip, alors que le premier passage, quatre minutes plus tôt, l'avait reçu en clair. `json.load` a échoué sur l'octet `0x8b`. `read_json` décompresse maintenant la réponse quand elle commence par `1f 8b` ou qu'elle est annoncée en gzip.
+
+## Étape 6 — Configuration TRMNL et bilan (2026-12-19)
+
+### Ce que j'ai appris
+
+**`settings.yml` est la configuration du plugin, versionnée.** Stratégie, URL de polling, fréquence, version du framework : tout ce qu'on règlerait à la main dans l'interface de TRMNL est dans `trmnl/src/settings.yml`, et `trmnlp push` l'envoie avec les gabarits. Le dépôt suffit pour recréer le plugin : sans la ligne `id:`, `trmnlp push` crée un nouveau plugin privé.
+
+**Vérifier ce qui tourne vraiment.** `trmnlp clone` télécharge le plugin tel qu'il est enregistré chez TRMNL. Un `diff -r` avec `trmnl/src` montre s'il correspond au dépôt. Ici, les seuls écarts sont de forme (champs vides écrits `''`, fichier d'exemple ajouté par `trmnlp`).
+
+**La rotation a un rythme de deux jours.** 16 lignes, une par heure : chaque ligne revient toutes les 16 heures. Comme 24 n'est pas un multiple de 16, elle ne revient pas à la même heure le lendemain : elle passe à trois heures différentes de la journée, et le cycle se répète tous les deux jours.
+
+### Bilan du projet
+
+**Ce qui a bien marché**
+
+- **Tester d'abord l'hypothèse la plus risquée.** L'étape 0 a vérifié sur l'écran réel que TRMNL recalcule l'URL de polling à chaque interrogation, avant d'écrire la moindre ligne de traitement de données. Tout le reste reposait dessus.
+- **Ne rien saisir à la main.** L'ordre des stations, les fourches et les boucles sont déduits du GTFS. Les prolongements de 2024 (lignes 11 et 14) sont arrivés tout seuls, et les prochains arriveront de la même façon.
+- **Recouper par une seconde source.** La comparaison avec le jeu « gares » a confirmé les 16 listes de stations, et a montré que c'est ce jeu-là qui est périmé pour deux terminus.
+- **Regarder les 16 résultats d'un coup.** Les planches contact ont révélé la ligne 14 sans Gare de Lyon (étape 3) ; la comparaison pixel par pixel, le plan incomplet de la ligne 4 (étape 5).
+
+**Ce que je referais autrement**
+
+- **Comparer pixel par pixel dès l'étape 3.** Le plan incomplet de la ligne 4 est resté en ligne deux étapes, et seul un hasard l'a fait découvrir.
+- **Faire tourner la chaîne en CI plus tôt.** Les différences entre Mac et Ubuntu (Pillow et raqm, compression gzip inattendue) ne se voient qu'en exécutant ailleurs que sur sa machine.

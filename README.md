@@ -2,6 +2,10 @@
 
 Plugin TRMNL pour le TRMNL X : chaque heure, une des 16 lignes du métro parisien (1 à 14, 3bis, 7bis), avec la liste ordonnée de ses stations à gauche et son plan géographique à droite. Données : open data d'Île-de-France Mobilités.
 
+![Les 16 écrans](previews/planche.png)
+
+En production : site `https://funkyjcl.github.io/paris-metro-lines/`, plugin privé TRMNL `575713`, dépôt public `funkyjcl/paris-metro-lines`.
+
 ## Architecture
 
 Tout le calcul est fait à l'avance par des scripts Python ; TRMNL ne lit que des fichiers statiques publiés sur GitHub Pages.
@@ -25,7 +29,9 @@ https://funkyjcl.github.io/paris-metro-lines/lines/{{ "now" | date: "%s" | divid
 | Dossier | Contenu |
 | --- | --- |
 | `scripts/` | Téléchargement des données et génération des fichiers publiés |
+| `data/raw/` | Données brutes téléchargées, ≈ 182 Mo (non versionnées) |
 | `docs/` | Racine de GitHub Pages : ce que TRMNL lit |
+| `fonts/` | Police Inter, intégrée aux plans |
 | `trmnl/` | Plugin TRMNL (`settings.yml`, gabarits Liquid), géré avec `trmnlp` |
 | `.github/workflows/` | Régénération mensuelle de `docs/` |
 | `previews/` | Aperçus plein écran sur TRMNL X (1872 × 1404, 16 gris) et planche contact |
@@ -36,8 +42,16 @@ https://funkyjcl.github.io/paris-metro-lines/lines/{{ "now" | date: "%s" | divid
 | Outil | Version testée | Installation |
 | --- | --- | --- |
 | Python | 3.11 | déjà présent |
-| Ruby | 4.0 | `brew install ruby` (voir le `PATH` dans le README de Vinyl of the day) |
+| Google Chrome | — | déjà présent (rendu des plans et des aperçus) |
+| Ruby | 4.0 | `brew install ruby` |
 | trmnlp | 0.34 | `gem install trmnl_preview` |
+| gh (CLI GitHub) | — | `brew install gh` (facultatif : lancer et suivre le workflow) |
+
+Le Ruby de Homebrew est installé hors du `PATH`. Pour que `ruby`, `gem` et `trmnlp` le trouvent, ajouter à `~/.zshrc` :
+
+```sh
+export PATH="/opt/homebrew/opt/ruby/bin:/opt/homebrew/lib/ruby/gems/4.0.0/bin:$PATH"
+```
 
 ## Télécharger les données
 
@@ -101,6 +115,46 @@ Le HTML vient de `trmnlp build --width 1872 --height 1404` (classes d'écran du 
 - Seul appel réseau au rendu : l'image du plan. L'icône de la barre de titre est un SVG intégré.
 - `trmnlp lint` signale les tailles de police en px : c'est voulu, le plugin vise le seul TRMNL X et la liste doit tenir exactement en hauteur.
 
+## Publier et installer le plugin
+
+### 1. Publier `docs/` sur GitHub Pages
+
+Une fois pour toutes, dans le dépôt GitHub : **Settings → Pages → Build and deployment**, source *Deploy from a branch*, branche `main`, dossier `/docs`. Le fichier vide `docs/.nojekyll` évite le traitement Jekyll : les fichiers sont servis tels quels. Chaque commit qui touche `docs/` republie le site en une minute environ.
+
+### 2. Configurer le plugin privé TRMNL
+
+| Réglage TRMNL | Valeur |
+| --- | --- |
+| Stratégie | Polling |
+| Verbe | GET, sans en-tête ni corps |
+| URL de polling | `https://funkyjcl.github.io/paris-metro-lines/lines/{{ "now" \| date: "%s" \| divided_by: 3600 \| modulo: 16 }}.json` |
+| Fréquence de rafraîchissement | 60 minutes (`refresh_interval: 60`) |
+| Version du framework | la plus récente (`latest`) |
+| Gabarits | `shared.liquid` (styles) et `full.liquid` (plein écran) |
+
+Aucun secret : l'URL est publique et le plugin ne reçoit ni jeton ni clé.
+
+**Avec `trmnlp` (méthode utilisée ici).** Tous ces réglages sont dans `trmnl/src/settings.yml`, et `trmnlp push` les envoie avec les gabarits :
+
+```sh
+trmnlp login               # une fois : clé d'API copiée depuis la page du compte sur trmnl.com
+cd trmnl && trmnlp push    # envoie settings.yml et les gabarits au plugin 575713 (confirmation demandée)
+```
+
+La clé reste dans `~/.config/trmnlp/config.yml`, hors du dépôt. Pour repartir de zéro sur un autre compte, retirer la ligne `id:` de `settings.yml` : `trmnlp push` crée alors un nouveau plugin privé.
+
+**À la main, dans l'interface web.** Créer un plugin *Private Plugin*, reporter les réglages du tableau, puis, dans l'éditeur de gabarit, coller dans la vue *Full* le contenu de `shared.liquid` suivi de celui de `full.liquid`. C'est ce que fait TRMNL avec les deux fichiers envoyés par `trmnlp`.
+
+**Vérifier que TRMNL a la même version que le dépôt** : `trmnlp clone verif 575713` dans un dossier temporaire, puis `diff -r verif/src trmnl/src`.
+
+### 3. Mettre le plugin dans la playlist du TRMNL X
+
+Ajouter le plugin à la playlist de l'appareil. Les vues *Half* et *Quadrant* (mashups) ne sont pas réalisées : elles affichent seulement « Vue plein écran uniquement ».
+
+### Le rythme de la rotation
+
+L'indice vaut (heures écoulées depuis le 1er janvier 1970, en UTC) modulo 16. La ligne change à la première interrogation de TRMNL après chaque changement d'heure, pas forcément à l'heure pile. Chaque ligne revient toutes les 16 heures, donc à trois heures différentes de la journée, sur un cycle de deux jours.
+
 ## Régénération mensuelle
 
 Le workflow [`.github/workflows/rebuild.yml`](.github/workflows/rebuild.yml) refait toute la chaîne sur une machine Ubuntu de GitHub : `fetch_data.py`, `build_lines.py`, `build_maps.py`. Il commite `docs/` seulement si un fichier a changé ; GitHub Pages republie alors le site.
@@ -129,6 +183,31 @@ Les deux avertissements `ÉCART` du journal (terminus des lignes 4 et 14) sont c
 - [x] Étape 3 — plans SVG et PNG
 - [x] Étape 4 — gabarit Liquid et aperçus
 - [x] Étape 5 — publication et régénération mensuelle
-- [ ] Étape 6 — configuration TRMNL et bilan
+- [x] Étape 6 — configuration TRMNL et bilan
 
 Le parcours, les décisions et les pièges de chaque étape : [LEARNING.md](LEARNING.md).
+
+## Bilan (2026-12-19)
+
+| Critère du cahier des charges | Résultat | Vérification |
+| --- | --- | --- |
+| 16 lignes, ordre des stations correct | Oui | 16 fichiers publiés ; ordre déduit du GTFS, recoupé avec le jeu « gares » (mêmes stations pour les 16 lignes) |
+| Prolongements récents | Oui | Ligne 14 : Saint-Denis Pleyel → Aéroport d'Orly, 21 stations ; ligne 11 : Châtelet → Rosny-Bois-Perrier, 19 stations |
+| Fourches et boucles | Oui | Fourches des lignes 7 et 13, boucles des lignes 10 (Auteuil) et 7bis (Danube) |
+| Plan lisible à 2 m | Oui | Ligne active de 8 px, étiquettes de 30 à 34 px ; validé sur l'écran réel |
+| Aucun appel réseau au rendu hors JSON et image | Oui | Aucune adresse externe dans les gabarits ; polices fournies par TRMNL, icône intégrée |
+| Régénération mensuelle, commit seulement si changement | Oui | Trois passages en CI ; le dernier : données téléchargées, aucun fichier modifié, rien commité |
+| Configuration TRMNL documentée | Oui | Plugin 575713 identique au dépôt (`trmnlp clone` puis `diff`) |
+
+**Limites connues**
+
+- Le jeu « gares » d'IDFM désigne encore d'anciens terminus (lignes 4 et 14). Le GTFS fait foi ; l'écart est signalé à chaque génération.
+- Les noms de stations sont ceux d'IDFM, non corrigés (« Charles De Gaulle-Étoile »).
+- La liste en deux colonnes (lignes 4, 6, 7, 8, 9, 12 et 13) utilise les noms courts, en 14,5 px CSS.
+- Pas de licence pour le code : le dépôt est public, mais tous droits réservés par défaut. Les données publiées restent sous Licence Mobilités.
+
+## Pistes pour la suite
+
+1. **Vues mashup** (*Half*, *Quadrant*) : pastille, nom et terminus seulement, sans liste ni plan.
+2. **Lignes du Grand Paris Express** (15 à 18), écartées pour l'instant : à ajouter dans `LINES` quand elles ouvriront, avec un modulo à ajuster dans l'URL.
+3. **Une licence pour le code** (MIT, par exemple) si le dépôt doit servir à d'autres.
