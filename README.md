@@ -61,6 +61,15 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt   # une fois
 
 `docs/lines/N.json` contient la ligne de rang N dans `LINES` (`scripts/common.py`) : 0 = ligne 1, 3 = 3bis, 8 = 7bis, 15 = ligne 14. Chaque ligne est une liste de `sections` : `common` (suite de stations), `fork` (deux branches, lignes 7 et 13) ou `loop` (stations desservies dans un seul sens, lignes 10 et 7bis). Les noms courts qui ne suivent pas les règles automatiques sont dans `scripts/short_names.toml`.
 
+## Générer les plans
+
+```sh
+.venv/bin/python scripts/build_maps.py          # docs/maps/<ligne>.svg et .png, ≈ 20 s
+.venv/bin/python scripts/build_maps.py 7 10     # quelques lignes seulement
+```
+
+Il faut Google Chrome (variable `CHROME` pour un autre chemin). Le plan fait 1230 × 1300 px, avec la même emprise pour les 16 lignes. La police Inter est dans `fonts/` (licence [OFL](fonts/OFL-Inter.txt)).
+
 ## Prévisualiser le plugin en local
 
 ```sh
@@ -73,7 +82,7 @@ cd trmnl && trmnlp serve                           # terminal 2 : aperçu sur ht
 - [x] Étape 0 — initialisation et test de l'URL tournante en production
 - [x] Étape 1 — données brutes et licences
 - [x] Étape 2 — `lines.json` et fichiers par ligne
-- [ ] Étape 3 — plans SVG et PNG
+- [x] Étape 3 — plans SVG et PNG
 - [ ] Étape 4 — gabarit Liquid et aperçus
 - [ ] Étape 5 — publication et régénération mensuelle
 - [ ] Étape 6 — configuration TRMNL et bilan

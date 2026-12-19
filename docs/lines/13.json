@@ -16,174 +16,70 @@
    "kind": "common",
    "stations": [
     {
-     "id": "IDFM:72524",
-     "name": "Mairie d’Aubervilliers",
-     "short_name": "Aubervilliers",
+     "id": "IDFM:70671",
+     "name": "Mairie d’Issy",
+     "short_name": "Mairie d’Issy",
      "terminus": true,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
-     "id": "IDFM:72491",
-     "name": "Aimé Césaire",
-     "short_name": "Aimé Césaire",
+     "id": "IDFM:70990",
+     "name": "Corentin Celton",
+     "short_name": "Corentin Celton",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
-     "id": "IDFM:74041",
-     "name": "Front Populaire",
-     "short_name": "Front Populaire",
+     "id": "IDFM:71045",
+     "name": "Porte de Versailles",
+     "short_name": "Pte de Versailles",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 3
     },
     {
-     "id": "IDFM:72064",
-     "name": "Porte de la Chapelle",
-     "short_name": "Pte de la Chapelle",
+     "id": "IDFM:71075",
+     "name": "Convention",
+     "short_name": "Convention",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
-     "id": "IDFM:71510",
-     "name": "Marx Dormoy",
-     "short_name": "Marx Dormoy",
+     "id": "IDFM:71091",
+     "name": "Vaugirard",
+     "short_name": "Vaugirard",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
-     "id": "IDFM:71511",
-     "name": "Marcadet-Poissonniers",
-     "short_name": "Marcadet",
+     "id": "IDFM:71113",
+     "name": "Volontaires",
+     "short_name": "Volontaires",
      "terminus": false,
-     "connections": [
-      "4"
-     ]
+     "connections": [],
+     "lines_total": 1
     },
     {
-     "id": "IDFM:71521",
-     "name": "Jules Joffrin",
-     "short_name": "Jules Joffrin",
-     "terminus": false,
-     "connections": []
-    },
-    {
-     "id": "IDFM:71492",
-     "name": "Lamarck-Caulaincourt",
-     "short_name": "Lamarck",
-     "terminus": false,
-     "connections": []
-    },
-    {
-     "id": "IDFM:71432",
-     "name": "Abbesses",
-     "short_name": "Abbesses",
-     "terminus": false,
-     "connections": []
-    },
-    {
-     "id": "IDFM:71409",
-     "name": "Pigalle",
-     "short_name": "Pigalle",
+     "id": "IDFM:71125",
+     "name": "Pasteur",
+     "short_name": "Pasteur",
      "terminus": false,
      "connections": [
-      "2"
-     ]
+      "6"
+     ],
+     "lines_total": 2
     },
     {
-     "id": "IDFM:71366",
-     "name": "Saint-Georges",
-     "short_name": "Saint-Georges",
+     "id": "IDFM:73641",
+     "name": "Falguière",
+     "short_name": "Falguière",
      "terminus": false,
-     "connections": []
-    },
-    {
-     "id": "IDFM:71350",
-     "name": "Notre-Dame-de-Lorette",
-     "short_name": "N.-D.-de-Lorette",
-     "terminus": false,
-     "connections": []
-    },
-    {
-     "id": "IDFM:71355",
-     "name": "Trinité d’Estienne d’Orves",
-     "short_name": "Trinité",
-     "terminus": false,
-     "connections": []
-    },
-    {
-     "id": "IDFM:71370",
-     "name": "Saint-Lazare",
-     "short_name": "Saint-Lazare",
-     "terminus": false,
-     "connections": [
-      "3",
-      "13",
-      "14"
-     ]
-    },
-    {
-     "id": "IDFM:71324",
-     "name": "Madeleine",
-     "short_name": "Madeleine",
-     "terminus": false,
-     "connections": [
-      "8",
-      "14"
-     ]
-    },
-    {
-     "id": "IDFM:71298",
-     "name": "Concorde",
-     "short_name": "Concorde",
-     "terminus": false,
-     "connections": [
-      "1",
-      "8"
-     ]
-    },
-    {
-     "id": "IDFM:73642",
-     "name": "Assemblée Nationale",
-     "short_name": "Assemblée Nat.",
-     "terminus": false,
-     "connections": []
-    },
-    {
-     "id": "IDFM:71270",
-     "name": "Solférino",
-     "short_name": "Solférino",
-     "terminus": false,
-     "connections": []
-    },
-    {
-     "id": "IDFM:71227",
-     "name": "Rue du Bac",
-     "short_name": "Rue du Bac",
-     "terminus": false,
-     "connections": []
-    },
-    {
-     "id": "IDFM:71203",
-     "name": "Sèvres-Babylone",
-     "short_name": "Sèvres-Babylone",
-     "terminus": false,
-     "connections": [
-      "10"
-     ]
-    },
-    {
-     "id": "IDFM:73640",
-     "name": "Rennes",
-     "short_name": "Rennes",
-     "terminus": false,
-     "connections": []
-    },
-    {
-     "id": "IDFM:71138",
-     "name": "Notre-Dame-des-Champs",
-     "short_name": "N.-D.-des-Champs",
-     "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71139",
@@ -194,65 +90,200 @@
       "4",
       "6",
       "13"
-     ]
+     ],
+     "lines_total": 7
     },
     {
-     "id": "IDFM:73641",
-     "name": "Falguière",
-     "short_name": "Falguière",
+     "id": "IDFM:71138",
+     "name": "Notre-Dame-des-Champs",
+     "short_name": "N.-D.-des-Champs",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
-     "id": "IDFM:71125",
-     "name": "Pasteur",
-     "short_name": "Pasteur",
+     "id": "IDFM:73640",
+     "name": "Rennes",
+     "short_name": "Rennes",
+     "terminus": false,
+     "connections": [],
+     "lines_total": 1
+    },
+    {
+     "id": "IDFM:71203",
+     "name": "Sèvres-Babylone",
+     "short_name": "Sèvres-Babylone",
      "terminus": false,
      "connections": [
-      "6"
-     ]
+      "10"
+     ],
+     "lines_total": 2
     },
     {
-     "id": "IDFM:71113",
-     "name": "Volontaires",
-     "short_name": "Volontaires",
+     "id": "IDFM:71227",
+     "name": "Rue du Bac",
+     "short_name": "Rue du Bac",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
-     "id": "IDFM:71091",
-     "name": "Vaugirard",
-     "short_name": "Vaugirard",
+     "id": "IDFM:71270",
+     "name": "Solférino",
+     "short_name": "Solférino",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
-     "id": "IDFM:71075",
-     "name": "Convention",
-     "short_name": "Convention",
+     "id": "IDFM:73642",
+     "name": "Assemblée Nationale",
+     "short_name": "Assemblée Nat.",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
-     "id": "IDFM:71045",
-     "name": "Porte de Versailles",
-     "short_name": "Pte de Versailles",
+     "id": "IDFM:71298",
+     "name": "Concorde",
+     "short_name": "Concorde",
      "terminus": false,
-     "connections": []
+     "connections": [
+      "1",
+      "8"
+     ],
+     "lines_total": 3
     },
     {
-     "id": "IDFM:70990",
-     "name": "Corentin Celton",
-     "short_name": "Corentin Celton",
+     "id": "IDFM:71324",
+     "name": "Madeleine",
+     "short_name": "Madeleine",
      "terminus": false,
-     "connections": []
+     "connections": [
+      "8",
+      "14"
+     ],
+     "lines_total": 3
     },
     {
-     "id": "IDFM:70671",
-     "name": "Mairie d’Issy",
-     "short_name": "Mairie d’Issy",
+     "id": "IDFM:71370",
+     "name": "Saint-Lazare",
+     "short_name": "Saint-Lazare",
+     "terminus": false,
+     "connections": [
+      "3",
+      "13",
+      "14"
+     ],
+     "lines_total": 7
+    },
+    {
+     "id": "IDFM:71355",
+     "name": "Trinité d’Estienne d’Orves",
+     "short_name": "Trinité",
+     "terminus": false,
+     "connections": [],
+     "lines_total": 1
+    },
+    {
+     "id": "IDFM:71350",
+     "name": "Notre-Dame-de-Lorette",
+     "short_name": "N.-D.-de-Lorette",
+     "terminus": false,
+     "connections": [],
+     "lines_total": 1
+    },
+    {
+     "id": "IDFM:71366",
+     "name": "Saint-Georges",
+     "short_name": "Saint-Georges",
+     "terminus": false,
+     "connections": [],
+     "lines_total": 1
+    },
+    {
+     "id": "IDFM:71409",
+     "name": "Pigalle",
+     "short_name": "Pigalle",
+     "terminus": false,
+     "connections": [
+      "2"
+     ],
+     "lines_total": 2
+    },
+    {
+     "id": "IDFM:71432",
+     "name": "Abbesses",
+     "short_name": "Abbesses",
+     "terminus": false,
+     "connections": [],
+     "lines_total": 1
+    },
+    {
+     "id": "IDFM:71492",
+     "name": "Lamarck-Caulaincourt",
+     "short_name": "Lamarck",
+     "terminus": false,
+     "connections": [],
+     "lines_total": 1
+    },
+    {
+     "id": "IDFM:71521",
+     "name": "Jules Joffrin",
+     "short_name": "Jules Joffrin",
+     "terminus": false,
+     "connections": [],
+     "lines_total": 1
+    },
+    {
+     "id": "IDFM:71511",
+     "name": "Marcadet-Poissonniers",
+     "short_name": "Marcadet",
+     "terminus": false,
+     "connections": [
+      "4"
+     ],
+     "lines_total": 2
+    },
+    {
+     "id": "IDFM:71510",
+     "name": "Marx Dormoy",
+     "short_name": "Marx Dormoy",
+     "terminus": false,
+     "connections": [],
+     "lines_total": 1
+    },
+    {
+     "id": "IDFM:72064",
+     "name": "Porte de la Chapelle",
+     "short_name": "Pte de la Chapelle",
+     "terminus": false,
+     "connections": [],
+     "lines_total": 2
+    },
+    {
+     "id": "IDFM:74041",
+     "name": "Front Populaire",
+     "short_name": "Front Populaire",
+     "terminus": false,
+     "connections": [],
+     "lines_total": 1
+    },
+    {
+     "id": "IDFM:72491",
+     "name": "Aimé Césaire",
+     "short_name": "Aimé Césaire",
+     "terminus": false,
+     "connections": [],
+     "lines_total": 1
+    },
+    {
+     "id": "IDFM:72524",
+     "name": "Mairie d’Aubervilliers",
+     "short_name": "Aubervilliers",
      "terminus": true,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     }
    ]
   }

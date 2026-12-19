@@ -24,3 +24,7 @@ USER_AGENT = "paris-metro-lines/0.1 (+https://github.com/funkyjcl/paris-metro-li
 AUTOMATIC = {"1", "4", "14"}
 
 PAGES_URL = "https://funkyjcl.github.io/paris-metro-lines"
+
+# Terminus de départ de l'affichage, quand la règle géométrique (ouest d'abord pour une ligne
+# est-ouest, nord d'abord pour une ligne nord-sud) contredit l'usage RATP.
+START_TERMINUS = {"3bis": "Gambetta", "12": "Mairie d’Issy"}

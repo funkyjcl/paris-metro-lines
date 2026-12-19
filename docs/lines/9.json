@@ -20,35 +20,40 @@
      "name": "Balard",
      "short_name": "Balard",
      "terminus": true,
-     "connections": []
+     "connections": [],
+     "lines_total": 2
     },
     {
      "id": "IDFM:71086",
      "name": "Lourmel",
      "short_name": "Lourmel",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:412992",
      "name": "Boucicaut",
      "short_name": "Boucicaut",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71137",
      "name": "Félix Faure",
      "short_name": "Félix Faure",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71132",
      "name": "Commerce",
      "short_name": "Commerce",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71199",
@@ -58,21 +63,24 @@
      "connections": [
       "6",
       "10"
-     ]
+     ],
+     "lines_total": 3
     },
     {
      "id": "IDFM:71224",
      "name": "École Militaire",
      "short_name": "École Militaire",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71242",
      "name": "La Tour Maubourg",
      "short_name": "La Tour Maubourg",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71274",
@@ -81,7 +89,8 @@
      "terminus": false,
      "connections": [
       "13"
-     ]
+     ],
+     "lines_total": 3
     },
     {
      "id": "IDFM:71298",
@@ -91,7 +100,8 @@
      "connections": [
       "1",
       "12"
-     ]
+     ],
+     "lines_total": 3
     },
     {
      "id": "IDFM:71324",
@@ -101,7 +111,8 @@
      "connections": [
       "12",
       "14"
-     ]
+     ],
+     "lines_total": 3
     },
     {
      "id": "IDFM:71337",
@@ -111,7 +122,8 @@
      "connections": [
       "3",
       "7"
-     ]
+     ],
+     "lines_total": 3
     },
     {
      "id": "IDFM:71330",
@@ -120,7 +132,8 @@
      "terminus": false,
      "connections": [
       "9"
-     ]
+     ],
+     "lines_total": 2
     },
     {
      "id": "IDFM:71326",
@@ -129,7 +142,8 @@
      "terminus": false,
      "connections": [
       "9"
-     ]
+     ],
+     "lines_total": 2
     },
     {
      "id": "IDFM:71320",
@@ -138,7 +152,8 @@
      "terminus": false,
      "connections": [
       "9"
-     ]
+     ],
+     "lines_total": 2
     },
     {
      "id": "IDFM:73633",
@@ -148,7 +163,8 @@
      "connections": [
       "4",
       "9"
-     ]
+     ],
+     "lines_total": 3
     },
     {
      "id": "IDFM:71311",
@@ -160,28 +176,32 @@
       "5",
       "9",
       "11"
-     ]
+     ],
+     "lines_total": 5
     },
     {
      "id": "IDFM:71277",
      "name": "Filles du Calvaire",
      "short_name": "Filles du Calvaire",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71777",
      "name": "Saint-Sébastien-Froissart",
      "short_name": "St-Sébastien",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:73622",
      "name": "Chemin Vert",
      "short_name": "Chemin Vert",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:463564",
@@ -191,21 +211,24 @@
      "connections": [
       "1",
       "5"
-     ]
+     ],
+     "lines_total": 3
     },
     {
      "id": "IDFM:71693",
      "name": "Ledru Rollin",
      "short_name": "Ledru Rollin",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:74001",
      "name": "Faidherbe Chaligny",
      "short_name": "Faidherbe Chaligny",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71654",
@@ -214,14 +237,16 @@
      "terminus": false,
      "connections": [
       "1"
-     ]
+     ],
+     "lines_total": 2
     },
     {
      "id": "IDFM:71631",
      "name": "Montgallet",
      "short_name": "Montgallet",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71614",
@@ -230,91 +255,104 @@
      "terminus": false,
      "connections": [
       "6"
-     ]
+     ],
+     "lines_total": 2
     },
     {
      "id": "IDFM:71595",
      "name": "Michel Bizot",
      "short_name": "Michel Bizot",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71591",
      "name": "Porte Dorée",
      "short_name": "Porte Dorée",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 2
     },
     {
      "id": "IDFM:71579",
      "name": "Porte de Charenton",
      "short_name": "Porte de Charenton",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 2
     },
     {
      "id": "IDFM:71558",
      "name": "Liberté",
      "short_name": "Liberté",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:70648",
      "name": "Charenton-Écoles",
      "short_name": "Charenton-Écoles",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:70522",
      "name": "École Vétérinaire de Maisons-Alfort",
      "short_name": "École Vétérinaire",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:70426",
      "name": "Maisons-Alfort-Stade",
      "short_name": "M.-Alfort–Stade",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:70358",
      "name": "Maisons-Alfort-Les Juilliottes",
      "short_name": "Les Juilliottes",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:70269",
      "name": "Créteil–L’Échat",
      "short_name": "Créteil–L’Échat",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:70172",
      "name": "Créteil-Université",
      "short_name": "Créteil-Université",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:70021",
      "name": "Créteil–Préfecture",
      "short_name": "Créteil–Préfecture",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:69884",
      "name": "Créteil–Pointe du Lac",
      "short_name": "Pointe du Lac",
      "terminus": true,
-     "connections": []
+     "connections": [],
+     "lines_total": 2
     }
    ]
   }

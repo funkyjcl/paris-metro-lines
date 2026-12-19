@@ -20,7 +20,8 @@
      "name": "Saint-Denis Pleyel",
      "short_name": "Saint-Denis Pleyel",
      "terminus": true,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:72168",
@@ -29,14 +30,16 @@
      "terminus": false,
      "connections": [
       "13"
-     ]
+     ],
+     "lines_total": 2
     },
     {
      "id": "IDFM:72126",
      "name": "Saint-Ouen",
      "short_name": "Saint-Ouen",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 2
     },
     {
      "id": "IDFM:71545",
@@ -45,14 +48,16 @@
      "terminus": false,
      "connections": [
       "13"
-     ]
+     ],
+     "lines_total": 4
     },
     {
      "id": "IDFM:71475",
      "name": "Pont Cardinet",
      "short_name": "Pont Cardinet",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 2
     },
     {
      "id": "IDFM:71370",
@@ -63,7 +68,8 @@
       "3",
       "12",
       "13"
-     ]
+     ],
+     "lines_total": 7
     },
     {
      "id": "IDFM:71324",
@@ -73,7 +79,8 @@
      "connections": [
       "8",
       "12"
-     ]
+     ],
+     "lines_total": 3
     },
     {
      "id": "IDFM:73788",
@@ -82,7 +89,8 @@
      "terminus": false,
      "connections": [
       "7"
-     ]
+     ],
+     "lines_total": 2
     },
     {
      "id": "IDFM:71264",
@@ -94,7 +102,8 @@
       "4",
       "7",
       "11"
-     ]
+     ],
+     "lines_total": 5
     },
     {
      "id": "IDFM:73626",
@@ -103,7 +112,8 @@
      "terminus": false,
      "connections": [
       "1"
-     ]
+     ],
+     "lines_total": 6
     },
     {
      "id": "IDFM:71607",
@@ -112,28 +122,32 @@
      "terminus": false,
      "connections": [
       "6"
-     ]
+     ],
+     "lines_total": 4
     },
     {
      "id": "IDFM:71576",
      "name": "Cour Saint-Émilion",
      "short_name": "Cour Saint-Émilion",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71572",
      "name": "Bibliothèque François Mitterrand",
      "short_name": "Bibliothèque",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 2
     },
     {
      "id": "IDFM:71557",
      "name": "Olympiades",
      "short_name": "Olympiades",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:70645",
@@ -142,49 +156,56 @@
      "terminus": false,
      "connections": [
       "7"
-     ]
+     ],
+     "lines_total": 2
     },
     {
      "id": "IDFM:70445",
      "name": "Hôpital Bicêtre",
      "short_name": "Hôpital Bicêtre",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:478860",
      "name": "Villejuif–Gustave Roussy",
      "short_name": "Gustave Roussy",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:69974",
      "name": "L’Haÿ-les-Roses",
      "short_name": "L’Haÿ-les-Roses",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:73753",
      "name": "Chevilly-Larue",
      "short_name": "Chevilly-Larue",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 2
     },
     {
      "id": "IDFM:69677",
      "name": "Thiais–Orly",
      "short_name": "Thiais–Orly",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 2
     },
     {
      "id": "IDFM:63284",
      "name": "Aéroport d’Orly",
      "short_name": "Aéroport d’Orly",
      "terminus": true,
-     "connections": []
+     "connections": [],
+     "lines_total": 2
     }
    ]
   }

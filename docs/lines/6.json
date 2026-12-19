@@ -23,21 +23,24 @@
      "connections": [
       "1",
       "2"
-     ]
+     ],
+     "lines_total": 4
     },
     {
      "id": "IDFM:73656",
      "name": "Kléber",
      "short_name": "Kléber",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71301",
      "name": "Boissière",
      "short_name": "Boissière",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71285",
@@ -46,28 +49,32 @@
      "terminus": false,
      "connections": [
       "9"
-     ]
+     ],
+     "lines_total": 2
     },
     {
      "id": "IDFM:71237",
      "name": "Passy",
      "short_name": "Passy",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:473829",
      "name": "Bir-Hakeim",
      "short_name": "Bir-Hakeim",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71197",
      "name": "Dupleix",
      "short_name": "Dupleix",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71199",
@@ -77,21 +84,24 @@
      "connections": [
       "8",
       "10"
-     ]
+     ],
+     "lines_total": 3
     },
     {
      "id": "IDFM:71167",
      "name": "Cambronne",
      "short_name": "Cambronne",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71144",
      "name": "Sèvres-Lecourbe",
      "short_name": "Sèvres-Lecourbe",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71125",
@@ -100,7 +110,8 @@
      "terminus": false,
      "connections": [
       "12"
-     ]
+     ],
+     "lines_total": 2
     },
     {
      "id": "IDFM:71139",
@@ -111,14 +122,16 @@
       "4",
       "12",
       "13"
-     ]
+     ],
+     "lines_total": 7
     },
     {
      "id": "IDFM:71108",
      "name": "Edgar Quinet",
      "short_name": "Edgar Quinet",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71088",
@@ -127,7 +140,8 @@
      "terminus": false,
      "connections": [
       "4"
-     ]
+     ],
+     "lines_total": 2
     },
     {
      "id": "IDFM:71056",
@@ -136,28 +150,32 @@
      "terminus": false,
      "connections": [
       "4"
-     ]
+     ],
+     "lines_total": 3
     },
     {
      "id": "IDFM:71041",
      "name": "Saint-Jacques",
      "short_name": "Saint-Jacques",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71026",
      "name": "Glacière",
      "short_name": "Glacière",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71013",
      "name": "Corvisart",
      "short_name": "Corvisart",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71033",
@@ -167,28 +185,32 @@
      "connections": [
       "5",
       "7"
-     ]
+     ],
+     "lines_total": 3
     },
     {
      "id": "IDFM:71043",
      "name": "Nationale",
      "short_name": "Nationale",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:73651",
      "name": "Chevaleret",
      "short_name": "Chevaleret",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71597",
      "name": "Quai de la Gare",
      "short_name": "Quai de la Gare",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71607",
@@ -197,14 +219,16 @@
      "terminus": false,
      "connections": [
       "14"
-     ]
+     ],
+     "lines_total": 4
     },
     {
      "id": "IDFM:71606",
      "name": "Dugommier",
      "short_name": "Dugommier",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71614",
@@ -213,21 +237,24 @@
      "terminus": false,
      "connections": [
       "8"
-     ]
+     ],
+     "lines_total": 2
     },
     {
      "id": "IDFM:73650",
      "name": "Bel-Air",
      "short_name": "Bel-Air",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71639",
      "name": "Picpus",
      "short_name": "Picpus",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71673",
@@ -238,7 +265,8 @@
       "1",
       "2",
       "9"
-     ]
+     ],
+     "lines_total": 5
     }
    ]
   }

@@ -20,49 +20,56 @@
      "name": "Pont de Levallois",
      "short_name": "Pont de Levallois",
      "terminus": true,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71519",
      "name": "Anatole France",
      "short_name": "Anatole France",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:73667",
      "name": "Louise Michel",
      "short_name": "Louise Michel",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71450",
      "name": "Porte de Champerret",
      "short_name": "Pte de Champerret",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 2
     },
     {
      "id": "IDFM:71453",
      "name": "Pereire-Levallois",
      "short_name": "Pereire-Levallois",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 2
     },
     {
      "id": "IDFM:71423",
      "name": "Wagram",
      "short_name": "Wagram",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71416",
      "name": "Malesherbes",
      "short_name": "Malesherbes",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71403",
@@ -71,14 +78,16 @@
      "terminus": false,
      "connections": [
       "2"
-     ]
+     ],
+     "lines_total": 2
     },
     {
      "id": "IDFM:73617",
      "name": "Europe",
      "short_name": "Europe",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71370",
@@ -89,7 +98,8 @@
       "12",
       "13",
       "14"
-     ]
+     ],
+     "lines_total": 7
     },
     {
      "id": "IDFM:482368",
@@ -98,7 +108,8 @@
      "terminus": false,
      "connections": [
       "9"
-     ]
+     ],
+     "lines_total": 2
     },
     {
      "id": "IDFM:71337",
@@ -108,28 +119,32 @@
      "connections": [
       "7",
       "8"
-     ]
+     ],
+     "lines_total": 3
     },
     {
      "id": "IDFM:71313",
      "name": "Quatre Septembre",
      "short_name": "Quatre Septembre",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:73635",
      "name": "Bourse",
      "short_name": "Bourse",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:73634",
      "name": "Sentier",
      "short_name": "Sentier",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:73636",
@@ -138,7 +153,8 @@
      "terminus": false,
      "connections": [
       "4"
-     ]
+     ],
+     "lines_total": 2
     },
     {
      "id": "IDFM:71293",
@@ -147,14 +163,16 @@
      "terminus": false,
      "connections": [
       "11"
-     ]
+     ],
+     "lines_total": 2
     },
     {
      "id": "IDFM:71296",
      "name": "Temple",
      "short_name": "Temple",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71311",
@@ -166,21 +184,24 @@
       "8",
       "9",
       "11"
-     ]
+     ],
+     "lines_total": 5
     },
     {
      "id": "IDFM:71801",
      "name": "Parmentier",
      "short_name": "Parmentier",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71795",
      "name": "Rue Saint-Maur",
      "short_name": "Rue Saint-Maur",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71787",
@@ -189,7 +210,8 @@
      "terminus": false,
      "connections": [
       "2"
-     ]
+     ],
+     "lines_total": 2
     },
     {
      "id": "IDFM:71808",
@@ -198,21 +220,24 @@
      "terminus": false,
      "connections": [
       "3bis"
-     ]
+     ],
+     "lines_total": 2
     },
     {
      "id": "IDFM:71799",
      "name": "Porte de Bagnolet",
      "short_name": "Porte de Bagnolet",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 2
     },
     {
      "id": "IDFM:71817",
      "name": "Gallieni",
      "short_name": "Gallieni",
      "terminus": true,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     }
    ]
   }

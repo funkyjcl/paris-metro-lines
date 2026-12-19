@@ -32,10 +32,12 @@ from common import GTFS_URL, IDFM_API, IGN_WFS, LINES, RAW, USER_AGENT
 # on lui donne ceux de certifi, identiques sur le Mac et en CI.
 SSL_CONTEXT = ssl.create_default_context(cafile=certifi.where())
 
-# Jeux IDFM : (fichier produit, identifiant du jeu, licence).
+# Jeux IDFM : (fichier produit, identifiant du jeu, filtre côté serveur, licence).
+# Les gares sont prises tous modes confondus (RER, Transilien, tram) : le nombre de lignes
+# d'une station sert à choisir les grandes correspondances à étiqueter sur les plans.
 IDFM_DATASETS = [
-    ("traces.geojson", "traces-du-reseau-ferre-idf", "Licence Ouverte 2.0 (Etalab)"),
-    ("gares.geojson", "emplacement-des-gares-idf", "Licence Ouverte 2.0 (Etalab)"),
+    ("traces.geojson", "traces-du-reseau-ferre-idf", "mode='METRO'", "Licence Ouverte 2.0 (Etalab)"),
+    ("gares.geojson", "emplacement-des-gares-idf", None, "Licence Ouverte 2.0 (Etalab)"),
 ]
 
 # Pages de licence vérifiées le 2026-12-19 (l'adresse du texte sur doc.transport.data.gouv.fr renvoie 404).
@@ -65,10 +67,10 @@ def save_json(name: str, data: dict) -> int:
     return path.stat().st_size
 
 
-def fetch_idfm(name: str, dataset: str) -> tuple[dict, str]:
+def fetch_idfm(dataset: str, where: str | None) -> tuple[dict, str]:
     """Export GeoJSON d'un jeu IDFM, filtré côté serveur sur le mode métro."""
     url = f"{IDFM_API}/{dataset}/exports/geojson"
-    with get(url, {"where": "mode='METRO'"}) as response:
+    with get(url, {"where": where} if where else None) as response:
         data = json.load(response)
     return data, url
 
@@ -127,7 +129,7 @@ def fetch_gtfs(force: bool, previous: dict) -> dict:
 def seine_bbox(gares: dict) -> tuple[float, float, float, float]:
     """Emprise des stations des 16 lignes, élargie d'une marge : (lon_min, lat_min, lon_max, lat_max)."""
     points = [f["geometry"]["coordinates"] for f in gares["features"]
-              if f["properties"]["indice_lig"] in LINES]
+              if f["properties"]["mode"] == "METRO" and f["properties"]["indice_lig"] in LINES]
     lons, lats = zip(*points)
     m = SEINE_MARGIN_DEG
     return (min(lons) - m, min(lats) - m, max(lons) + m, max(lats) + m)
@@ -161,18 +163,20 @@ def main() -> None:
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")
     manifest = {"fetched_at": now, "files": {}}
 
-    for name, dataset, license_ in IDFM_DATASETS:
+    for name, dataset, where, license_ in IDFM_DATASETS:
         print(f"IDFM {dataset}")
-        data, url = fetch_idfm(name, dataset)
+        data, url = fetch_idfm(dataset, where)
         size = save_json(name, data)
         manifest["files"][name] = {"url": url, "dataset": dataset, "license": license_,
                                    "license_url": LICENSE_URLS[license_],
                                    "source_page": f"https://data.iledefrance-mobilites.fr/explore/dataset/{dataset}/",
                                    "features": len(data["features"]), "bytes": size}
-        counts = Counter(f["properties"]["indice_lig"] for f in data["features"])
+        counts = Counter(f["properties"]["indice_lig"] for f in data["features"]
+                         if f["properties"]["mode"] == "METRO")
         kept = sum(counts[line] for line in LINES)
         ignored = {k: v for k, v in counts.items() if k not in LINES}
-        print(f"  {len(data['features'])} objets métro, {kept} sur les 16 lignes, écartés : {ignored}")
+        print(f"  {len(data['features'])} objets, dont {sum(counts.values())} de métro, "
+              f"{kept} sur les 16 lignes ; métro écarté : {ignored}")
         manifest["files"][name]["per_line"] = {line: counts[line] for line in LINES}
 
     print("GTFS IDFM")

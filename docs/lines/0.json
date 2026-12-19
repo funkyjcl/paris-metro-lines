@@ -20,42 +20,48 @@
      "name": "La Défense",
      "short_name": "La Défense",
      "terminus": true,
-     "connections": []
+     "connections": [],
+     "lines_total": 6
     },
     {
      "id": "IDFM:71485",
      "name": "Esplanade de la Défense",
      "short_name": "Esplanade Défense",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71442",
      "name": "Pont de Neuilly",
      "short_name": "Pont de Neuilly",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:425779",
      "name": "Les Sablons",
      "short_name": "Les Sablons",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71379",
      "name": "Porte Maillot",
      "short_name": "Porte Maillot",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 4
     },
     {
      "id": "IDFM:71348",
      "name": "Argentine",
      "short_name": "Argentine",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71347",
@@ -65,14 +71,16 @@
      "connections": [
       "2",
       "6"
-     ]
+     ],
+     "lines_total": 4
     },
     {
      "id": "IDFM:71328",
      "name": "George V",
      "short_name": "George V",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71318",
@@ -81,7 +89,8 @@
      "terminus": false,
      "connections": [
       "9"
-     ]
+     ],
+     "lines_total": 2
     },
     {
      "id": "IDFM:71305",
@@ -90,7 +99,8 @@
      "terminus": false,
      "connections": [
       "13"
-     ]
+     ],
+     "lines_total": 2
     },
     {
      "id": "IDFM:71298",
@@ -100,14 +110,16 @@
      "connections": [
       "8",
       "12"
-     ]
+     ],
+     "lines_total": 3
     },
     {
      "id": "IDFM:71284",
      "name": "Tuileries",
      "short_name": "Tuileries",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71297",
@@ -116,14 +128,16 @@
      "terminus": false,
      "connections": [
       "7"
-     ]
+     ],
+     "lines_total": 2
     },
     {
      "id": "IDFM:73630",
      "name": "Louvre-Rivoli",
      "short_name": "Louvre-Rivoli",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71264",
@@ -135,7 +149,8 @@
       "7",
       "11",
       "14"
-     ]
+     ],
+     "lines_total": 5
     },
     {
      "id": "IDFM:415852",
@@ -144,14 +159,16 @@
      "terminus": false,
      "connections": [
       "11"
-     ]
+     ],
+     "lines_total": 2
     },
     {
      "id": "IDFM:71222",
      "name": "Saint-Paul",
      "short_name": "Saint-Paul",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:463564",
@@ -161,7 +178,8 @@
      "connections": [
       "5",
       "8"
-     ]
+     ],
+     "lines_total": 3
     },
     {
      "id": "IDFM:73626",
@@ -170,7 +188,8 @@
      "terminus": false,
      "connections": [
       "14"
-     ]
+     ],
+     "lines_total": 6
     },
     {
      "id": "IDFM:71654",
@@ -179,7 +198,8 @@
      "terminus": false,
      "connections": [
       "8"
-     ]
+     ],
+     "lines_total": 2
     },
     {
      "id": "IDFM:71673",
@@ -190,35 +210,40 @@
       "2",
       "6",
       "9"
-     ]
+     ],
+     "lines_total": 5
     },
     {
      "id": "IDFM:71663",
      "name": "Porte de Vincennes",
      "short_name": "Porte de Vincennes",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 3
     },
     {
      "id": "IDFM:71647",
      "name": "Saint-Mandé",
      "short_name": "Saint-Mandé",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71650",
      "name": "Bérault",
      "short_name": "Bérault",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71634",
      "name": "Château de Vincennes",
      "short_name": "Ch. de Vincennes",
      "terminus": true,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     }
    ]
   }

@@ -25,7 +25,8 @@
       "4",
       "7",
       "14"
-     ]
+     ],
+     "lines_total": 5
     },
     {
      "id": "IDFM:415852",
@@ -34,14 +35,16 @@
      "terminus": false,
      "connections": [
       "1"
-     ]
+     ],
+     "lines_total": 2
     },
     {
      "id": "IDFM:71273",
      "name": "Rambuteau",
      "short_name": "Rambuteau",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71293",
@@ -50,7 +53,8 @@
      "terminus": false,
      "connections": [
       "3"
-     ]
+     ],
+     "lines_total": 2
     },
     {
      "id": "IDFM:71311",
@@ -62,14 +66,16 @@
       "5",
       "8",
       "9"
-     ]
+     ],
+     "lines_total": 5
     },
     {
      "id": "IDFM:71840",
      "name": "Goncourt",
      "short_name": "Goncourt",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71853",
@@ -78,21 +84,24 @@
      "terminus": false,
      "connections": [
       "2"
-     ]
+     ],
+     "lines_total": 2
     },
     {
      "id": "IDFM:71864",
      "name": "Pyrénées",
      "short_name": "Pyrénées",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71868",
      "name": "Jourdain",
      "short_name": "Jourdain",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71885",
@@ -101,14 +110,16 @@
      "terminus": false,
      "connections": [
       "7bis"
-     ]
+     ],
+     "lines_total": 2
     },
     {
      "id": "IDFM:71870",
      "name": "Télégraphe",
      "short_name": "Télégraphe",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71889",
@@ -117,56 +128,64 @@
      "terminus": false,
      "connections": [
       "3bis"
-     ]
+     ],
+     "lines_total": 3
     },
     {
      "id": "IDFM:71909",
      "name": "Mairie des Lilas",
      "short_name": "Mairie des Lilas",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:490779",
      "name": "Serge Gainsbourg",
      "short_name": "Serge Gainsbourg",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71947",
      "name": "Romainville–Carnot",
      "short_name": "Romainville–Carnot",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71897",
      "name": "Montreuil–Hôpital",
      "short_name": "Montreuil–Hôpital",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:490782",
      "name": "La Dhuys",
      "short_name": "La Dhuys",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:490783",
      "name": "Coteaux Beauclair",
      "short_name": "Coteaux Beauclair",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:426280",
      "name": "Rosny-Bois-Perrier",
      "short_name": "Rosny-Bois-Perrier",
      "terminus": true,
-     "connections": []
+     "connections": [],
+     "lines_total": 2
     }
    ]
   }

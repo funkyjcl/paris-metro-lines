@@ -20,35 +20,40 @@
      "name": "Pont de Sèvres",
      "short_name": "Pont de Sèvres",
      "terminus": true,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71034",
      "name": "Billancourt",
      "short_name": "Billancourt",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71054",
      "name": "Marcel Sembat",
      "short_name": "Marcel Sembat",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71084",
      "name": "Porte de Saint-Cloud",
      "short_name": "Pte de St-Cloud",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71124",
      "name": "Exelmans",
      "short_name": "Exelmans",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:73658",
@@ -57,7 +62,8 @@
      "terminus": false,
      "connections": [
       "10"
-     ]
+     ],
+     "lines_total": 2
     },
     {
      "id": "IDFM:71206",
@@ -66,35 +72,40 @@
      "terminus": false,
      "connections": [
       "10"
-     ]
+     ],
+     "lines_total": 2
     },
     {
      "id": "IDFM:73657",
      "name": "Jasmin",
      "short_name": "Jasmin",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71243",
      "name": "Ranelagh",
      "short_name": "Ranelagh",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:474150",
      "name": "La Muette",
      "short_name": "La Muette",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71292",
      "name": "Rue de la Pompe",
      "short_name": "Rue de la Pompe",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71285",
@@ -103,21 +114,24 @@
      "terminus": false,
      "connections": [
       "6"
-     ]
+     ],
+     "lines_total": 2
     },
     {
      "id": "IDFM:71294",
      "name": "Iéna",
      "short_name": "Iéna",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71290",
      "name": "Alma-Marceau",
      "short_name": "Alma-Marceau",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71318",
@@ -126,14 +140,16 @@
      "terminus": false,
      "connections": [
       "1"
-     ]
+     ],
+     "lines_total": 2
     },
     {
      "id": "IDFM:71334",
      "name": "Saint-Philippe du Roule",
      "short_name": "St-Philippe Roule",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71346",
@@ -142,14 +158,16 @@
      "terminus": false,
      "connections": [
       "13"
-     ]
+     ],
+     "lines_total": 2
     },
     {
      "id": "IDFM:73690",
      "name": "Saint-Augustin",
      "short_name": "Saint-Augustin",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:482368",
@@ -158,7 +176,8 @@
      "terminus": false,
      "connections": [
       "3"
-     ]
+     ],
+     "lines_total": 2
     },
     {
      "id": "IDFM:73689",
@@ -167,7 +186,8 @@
      "terminus": false,
      "connections": [
       "7"
-     ]
+     ],
+     "lines_total": 2
     },
     {
      "id": "IDFM:71330",
@@ -176,7 +196,8 @@
      "terminus": false,
      "connections": [
       "8"
-     ]
+     ],
+     "lines_total": 2
     },
     {
      "id": "IDFM:71326",
@@ -185,7 +206,8 @@
      "terminus": false,
      "connections": [
       "8"
-     ]
+     ],
+     "lines_total": 2
     },
     {
      "id": "IDFM:71320",
@@ -194,7 +216,8 @@
      "terminus": false,
      "connections": [
       "8"
-     ]
+     ],
+     "lines_total": 2
     },
     {
      "id": "IDFM:73633",
@@ -204,7 +227,8 @@
      "connections": [
       "4",
       "8"
-     ]
+     ],
+     "lines_total": 3
     },
     {
      "id": "IDFM:71311",
@@ -216,7 +240,8 @@
       "5",
       "8",
       "11"
-     ]
+     ],
+     "lines_total": 5
     },
     {
      "id": "IDFM:71803",
@@ -225,35 +250,40 @@
      "terminus": false,
      "connections": [
       "5"
-     ]
+     ],
+     "lines_total": 2
     },
     {
      "id": "IDFM:71781",
      "name": "Saint-Ambroise",
      "short_name": "Saint-Ambroise",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71750",
      "name": "Voltaire",
      "short_name": "Voltaire",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:73647",
      "name": "Charonne",
      "short_name": "Charonne",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71694",
      "name": "Rue des Boulets",
      "short_name": "Rue des Boulets",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71673",
@@ -264,49 +294,56 @@
       "1",
       "2",
       "6"
-     ]
+     ],
+     "lines_total": 5
     },
     {
      "id": "IDFM:479928",
      "name": "Buzenval",
      "short_name": "Buzenval",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71703",
      "name": "Maraîchers",
      "short_name": "Maraîchers",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71710",
      "name": "Porte de Montreuil",
      "short_name": "Porte de Montreuil",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 2
     },
     {
      "id": "IDFM:71725",
      "name": "Robespierre",
      "short_name": "Robespierre",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71756",
      "name": "Croix de Chavaux",
      "short_name": "Croix de Chavaux",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71785",
      "name": "Mairie de Montreuil",
      "short_name": "Mairie Montreuil",
      "terminus": true,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     }
    ]
   }

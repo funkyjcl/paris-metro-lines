@@ -21,49 +21,56 @@
      "name": "Châtillon-Montrouge",
      "short_name": "Châtillon",
      "terminus": true,
-     "connections": []
+     "connections": [],
+     "lines_total": 2
     },
     {
      "id": "IDFM:70562",
      "name": "Malakoff–Rue Étienne Dolet",
      "short_name": "Rue Étienne Dolet",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:73766",
      "name": "Malakoff–Plateau de Vanves",
      "short_name": "Plateau de Vanves",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71006",
      "name": "Porte de Vanves",
      "short_name": "Porte de Vanves",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 2
     },
     {
      "id": "IDFM:71039",
      "name": "Plaisance",
      "short_name": "Plaisance",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:412687",
      "name": "Pernety",
      "short_name": "Pernety",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:73675",
      "name": "Gaîté",
      "short_name": "Gaîté",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71139",
@@ -74,7 +81,8 @@
       "4",
       "6",
       "12"
-     ]
+     ],
+     "lines_total": 7
     },
     {
      "id": "IDFM:71159",
@@ -83,21 +91,24 @@
      "terminus": false,
      "connections": [
       "10"
-     ]
+     ],
+     "lines_total": 2
     },
     {
      "id": "IDFM:71204",
      "name": "Saint-François-Xavier",
      "short_name": "St-François-Xavier",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71232",
      "name": "Varenne",
      "short_name": "Varenne",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71274",
@@ -106,7 +117,8 @@
      "terminus": false,
      "connections": [
       "8"
-     ]
+     ],
+     "lines_total": 3
     },
     {
      "id": "IDFM:71305",
@@ -115,7 +127,8 @@
      "terminus": false,
      "connections": [
       "1"
-     ]
+     ],
+     "lines_total": 2
     },
     {
      "id": "IDFM:71346",
@@ -124,7 +137,8 @@
      "terminus": false,
      "connections": [
       "9"
-     ]
+     ],
+     "lines_total": 2
     },
     {
      "id": "IDFM:71370",
@@ -135,14 +149,16 @@
       "3",
       "12",
       "14"
-     ]
+     ],
+     "lines_total": 7
     },
     {
      "id": "IDFM:71382",
      "name": "Liège",
      "short_name": "Liège",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71435",
@@ -151,14 +167,16 @@
      "terminus": false,
      "connections": [
       "2"
-     ]
+     ],
+     "lines_total": 2
     },
     {
      "id": "IDFM:71474",
      "name": "La Fourche",
      "short_name": "La Fourche",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     }
    ]
   },
@@ -173,7 +191,8 @@
        "name": "Brochant",
        "short_name": "Brochant",
        "terminus": false,
-       "connections": []
+       "connections": [],
+       "lines_total": 1
       },
       {
        "id": "IDFM:71545",
@@ -182,35 +201,40 @@
        "terminus": false,
        "connections": [
         "14"
-       ]
+       ],
+       "lines_total": 4
       },
       {
        "id": "IDFM:72118",
        "name": "Mairie de Clichy",
        "short_name": "Mairie de Clichy",
        "terminus": false,
-       "connections": []
+       "connections": [],
+       "lines_total": 1
       },
       {
        "id": "IDFM:72203",
        "name": "Gabriel Péri",
        "short_name": "Gabriel Péri",
        "terminus": false,
-       "connections": []
+       "connections": [],
+       "lines_total": 1
       },
       {
        "id": "IDFM:72240",
        "name": "Les Agnettes",
        "short_name": "Les Agnettes",
        "terminus": false,
-       "connections": []
+       "connections": [],
+       "lines_total": 1
       },
       {
        "id": "IDFM:72286",
        "name": "Les Courtilles",
        "short_name": "Les Courtilles",
        "terminus": true,
-       "connections": []
+       "connections": [],
+       "lines_total": 2
       }
      ]
     },
@@ -222,21 +246,24 @@
        "name": "Guy Môquet",
        "short_name": "Guy Môquet",
        "terminus": false,
-       "connections": []
+       "connections": [],
+       "lines_total": 1
       },
       {
        "id": "IDFM:72078",
        "name": "Porte de Saint-Ouen",
        "short_name": "Pte de St-Ouen",
        "terminus": false,
-       "connections": []
+       "connections": [],
+       "lines_total": 2
       },
       {
        "id": "IDFM:72128",
        "name": "Garibaldi",
        "short_name": "Garibaldi",
        "terminus": false,
-       "connections": []
+       "connections": [],
+       "lines_total": 1
       },
       {
        "id": "IDFM:72168",
@@ -245,35 +272,40 @@
        "terminus": false,
        "connections": [
         "14"
-       ]
+       ],
+       "lines_total": 2
       },
       {
        "id": "IDFM:72217",
        "name": "Carrefour Pleyel",
        "short_name": "Carrefour Pleyel",
        "terminus": false,
-       "connections": []
+       "connections": [],
+       "lines_total": 1
       },
       {
        "id": "IDFM:72285",
        "name": "Saint-Denis–Porte de Paris",
        "short_name": "Porte de Paris",
        "terminus": false,
-       "connections": []
+       "connections": [],
+       "lines_total": 2
       },
       {
        "id": "IDFM:72326",
        "name": "Basilique de Saint-Denis",
        "short_name": "Basilique St-Denis",
        "terminus": false,
-       "connections": []
+       "connections": [],
+       "lines_total": 2
       },
       {
        "id": "IDFM:72358",
        "name": "Saint-Denis–Université",
        "short_name": "Université",
        "terminus": true,
-       "connections": []
+       "connections": [],
+       "lines_total": 1
       }
      ]
     }

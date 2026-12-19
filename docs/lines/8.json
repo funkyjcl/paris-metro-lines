@@ -22,7 +22,8 @@
      "terminus": true,
      "connections": [
       "7"
-     ]
+     ],
+     "lines_total": 2
     },
     {
      "id": "IDFM:71940",
@@ -32,28 +33,32 @@
      "connections": [
       "2",
       "5"
-     ]
+     ],
+     "lines_total": 3
     },
     {
      "id": "IDFM:71920",
      "name": "Bolivar",
      "short_name": "Bolivar",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71900",
      "name": "Buttes-Chaumont",
      "short_name": "Buttes-Chaumont",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71906",
      "name": "Botzaris",
      "short_name": "Botzaris",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     }
    ]
   },
@@ -70,7 +75,8 @@
        "terminus": false,
        "connections": [
         "11"
-       ]
+       ],
+       "lines_total": 2
       }
      ]
     },
@@ -82,7 +88,8 @@
        "name": "Danube",
        "short_name": "Danube",
        "terminus": false,
-       "connections": []
+       "connections": [],
+       "lines_total": 1
       }
      ]
     }
@@ -96,7 +103,8 @@
      "name": "Pré Saint-Gervais",
      "short_name": "Pré Saint-Gervais",
      "terminus": true,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     }
    ]
   }

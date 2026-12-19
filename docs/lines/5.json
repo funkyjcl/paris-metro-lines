@@ -20,49 +20,56 @@
      "name": "Bobigny Pablo Picasso",
      "short_name": "Bobigny–Picasso",
      "terminus": true,
-     "connections": []
+     "connections": [],
+     "lines_total": 2
     },
     {
      "id": "IDFM:72039",
      "name": "Bobigny-Pantin–Raymond Queneau",
      "short_name": "Bobigny-Pantin",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:72024",
      "name": "Église de Pantin",
      "short_name": "Église de Pantin",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:72004",
      "name": "Hoche",
      "short_name": "Hoche",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71989",
      "name": "Porte de Pantin",
      "short_name": "Porte de Pantin",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 2
     },
     {
      "id": "IDFM:71972",
      "name": "Ourcq",
      "short_name": "Ourcq",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71957",
      "name": "Laumière",
      "short_name": "Laumière",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71940",
@@ -72,7 +79,8 @@
      "connections": [
       "2",
       "7bis"
-     ]
+     ],
+     "lines_total": 3
     },
     {
      "id": "IDFM:71961",
@@ -82,7 +90,8 @@
      "connections": [
       "2",
       "7"
-     ]
+     ],
+     "lines_total": 3
     },
     {
      "id": "IDFM:71410",
@@ -91,7 +100,8 @@
      "terminus": false,
      "connections": [
       "4"
-     ]
+     ],
+     "lines_total": 7
     },
     {
      "id": "IDFM:71359",
@@ -101,14 +111,16 @@
      "connections": [
       "4",
       "7"
-     ]
+     ],
+     "lines_total": 5
     },
     {
      "id": "IDFM:71322",
      "name": "Jacques Bonsergent",
      "short_name": "Jacques Bonsergent",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71311",
@@ -120,7 +132,8 @@
       "8",
       "9",
       "11"
-     ]
+     ],
+     "lines_total": 5
     },
     {
      "id": "IDFM:71803",
@@ -129,21 +142,24 @@
      "terminus": false,
      "connections": [
       "9"
-     ]
+     ],
+     "lines_total": 2
     },
     {
      "id": "IDFM:73648",
      "name": "Richard Lenoir",
      "short_name": "Richard Lenoir",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:73621",
      "name": "Bréguet-Sabin",
      "short_name": "Bréguet-Sabin",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:463564",
@@ -153,14 +169,16 @@
      "connections": [
       "1",
       "8"
-     ]
+     ],
+     "lines_total": 3
     },
     {
      "id": "IDFM:71637",
      "name": "Quai de la Rapée",
      "short_name": "Quai de la Rapée",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71135",
@@ -169,21 +187,24 @@
      "terminus": false,
      "connections": [
       "10"
-     ]
+     ],
+     "lines_total": 4
     },
     {
      "id": "IDFM:71092",
      "name": "Saint-Marcel",
      "short_name": "Saint-Marcel",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71063",
      "name": "Campo Formio",
      "short_name": "Campo Formio",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71033",
@@ -193,7 +214,8 @@
      "connections": [
       "6",
       "7"
-     ]
+     ],
+     "lines_total": 3
     }
    ]
   }

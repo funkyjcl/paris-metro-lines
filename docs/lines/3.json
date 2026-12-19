@@ -16,36 +16,40 @@
    "kind": "common",
    "stations": [
     {
-     "id": "IDFM:71889",
-     "name": "Porte des Lilas",
-     "short_name": "Porte des Lilas",
-     "terminus": true,
-     "connections": [
-      "11"
-     ]
-    },
-    {
-     "id": "IDFM:71860",
-     "name": "Saint-Fargeau",
-     "short_name": "Saint-Fargeau",
-     "terminus": false,
-     "connections": []
-    },
-    {
-     "id": "IDFM:71828",
-     "name": "Pelleport",
-     "short_name": "Pelleport",
-     "terminus": false,
-     "connections": []
-    },
-    {
      "id": "IDFM:71808",
      "name": "Gambetta",
      "short_name": "Gambetta",
      "terminus": true,
      "connections": [
       "3"
-     ]
+     ],
+     "lines_total": 2
+    },
+    {
+     "id": "IDFM:71828",
+     "name": "Pelleport",
+     "short_name": "Pelleport",
+     "terminus": false,
+     "connections": [],
+     "lines_total": 1
+    },
+    {
+     "id": "IDFM:71860",
+     "name": "Saint-Fargeau",
+     "short_name": "Saint-Fargeau",
+     "terminus": false,
+     "connections": [],
+     "lines_total": 1
+    },
+    {
+     "id": "IDFM:71889",
+     "name": "Porte des Lilas",
+     "short_name": "Porte des Lilas",
+     "terminus": true,
+     "connections": [
+      "11"
+     ],
+     "lines_total": 3
     }
    ]
   }

@@ -20,14 +20,16 @@
      "name": "Boulogne–Pont de Saint-Cloud",
      "short_name": "Pont de St-Cloud",
      "terminus": true,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71147",
      "name": "Boulogne–Jean Jaurès",
      "short_name": "Jean Jaurès",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     }
    ]
   },
@@ -42,7 +44,8 @@
        "name": "Porte d’Auteuil",
        "short_name": "Porte d’Auteuil",
        "terminus": false,
-       "connections": []
+       "connections": [],
+       "lines_total": 1
       },
       {
        "id": "IDFM:71206",
@@ -51,14 +54,16 @@
        "terminus": false,
        "connections": [
         "9"
-       ]
+       ],
+       "lines_total": 2
       },
       {
        "id": "IDFM:71166",
        "name": "Église d’Auteuil",
        "short_name": "Église d’Auteuil",
        "terminus": false,
-       "connections": []
+       "connections": [],
+       "lines_total": 1
       }
      ]
     },
@@ -72,21 +77,24 @@
        "terminus": false,
        "connections": [
         "9"
-       ]
+       ],
+       "lines_total": 2
       },
       {
        "id": "IDFM:71141",
        "name": "Chardon Lagache",
        "short_name": "Chardon Lagache",
        "terminus": false,
-       "connections": []
+       "connections": [],
+       "lines_total": 1
       },
       {
        "id": "IDFM:71162",
        "name": "Mirabeau",
        "short_name": "Mirabeau",
        "terminus": false,
-       "connections": []
+       "connections": [],
+       "lines_total": 1
       }
      ]
     }
@@ -100,21 +108,24 @@
      "name": "Javel–André Citroën",
      "short_name": "Javel",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 2
     },
     {
      "id": "IDFM:71156",
      "name": "Charles Michels",
      "short_name": "Charles Michels",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71158",
      "name": "Avenue Émile Zola",
      "short_name": "Avenue Émile Zola",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71199",
@@ -124,14 +135,16 @@
      "connections": [
       "6",
       "8"
-     ]
+     ],
+     "lines_total": 3
     },
     {
      "id": "IDFM:71157",
      "name": "Ségur",
      "short_name": "Ségur",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71159",
@@ -140,14 +153,16 @@
      "terminus": false,
      "connections": [
       "13"
-     ]
+     ],
+     "lines_total": 2
     },
     {
      "id": "IDFM:71170",
      "name": "Vaneau",
      "short_name": "Vaneau",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71203",
@@ -156,14 +171,16 @@
      "terminus": false,
      "connections": [
       "12"
-     ]
+     ],
+     "lines_total": 2
     },
     {
      "id": "IDFM:73639",
      "name": "Mabillon",
      "short_name": "Mabillon",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:73618",
@@ -172,28 +189,32 @@
      "terminus": false,
      "connections": [
       "4"
-     ]
+     ],
+     "lines_total": 2
     },
     {
      "id": "IDFM:73619",
      "name": "Cluny-La Sorbonne",
      "short_name": "Cluny-La Sorbonne",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71190",
      "name": "Maubert-Mutualité",
      "short_name": "Maubert-Mutualité",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71153",
      "name": "Cardinal Lemoine",
      "short_name": "Cardinal Lemoine",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71148",
@@ -202,7 +223,8 @@
      "terminus": false,
      "connections": [
       "7"
-     ]
+     ],
+     "lines_total": 2
     },
     {
      "id": "IDFM:71135",
@@ -211,7 +233,8 @@
      "terminus": true,
      "connections": [
       "5"
-     ]
+     ],
+     "lines_total": 4
     }
    ]
   }

@@ -20,14 +20,16 @@
      "name": "Porte Dauphine",
      "short_name": "Porte Dauphine",
      "terminus": true,
-     "connections": []
+     "connections": [],
+     "lines_total": 2
     },
     {
      "id": "IDFM:71315",
      "name": "Victor Hugo",
      "short_name": "Victor Hugo",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71347",
@@ -37,28 +39,32 @@
      "connections": [
       "1",
       "6"
-     ]
+     ],
+     "lines_total": 4
     },
     {
      "id": "IDFM:71367",
      "name": "Ternes",
      "short_name": "Ternes",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71376",
      "name": "Courcelles",
      "short_name": "Courcelles",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:73671",
      "name": "Monceau",
      "short_name": "Monceau",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71403",
@@ -67,14 +73,16 @@
      "terminus": false,
      "connections": [
       "3"
-     ]
+     ],
+     "lines_total": 2
     },
     {
      "id": "IDFM:71408",
      "name": "Rome",
      "short_name": "Rome",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71435",
@@ -83,14 +91,16 @@
      "terminus": false,
      "connections": [
       "13"
-     ]
+     ],
+     "lines_total": 2
     },
     {
      "id": "IDFM:71420",
      "name": "Blanche",
      "short_name": "Blanche",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71409",
@@ -99,14 +109,16 @@
      "terminus": false,
      "connections": [
       "12"
-     ]
+     ],
+     "lines_total": 2
     },
     {
      "id": "IDFM:71419",
      "name": "Anvers",
      "short_name": "Anvers",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71426",
@@ -115,14 +127,16 @@
      "terminus": false,
      "connections": [
       "4"
-     ]
+     ],
+     "lines_total": 2
     },
     {
      "id": "IDFM:71434",
      "name": "La Chapelle",
      "short_name": "La Chapelle",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71961",
@@ -132,7 +146,8 @@
      "connections": [
       "5",
       "7"
-     ]
+     ],
+     "lines_total": 3
     },
     {
      "id": "IDFM:71940",
@@ -142,14 +157,16 @@
      "connections": [
       "5",
       "7bis"
-     ]
+     ],
+     "lines_total": 3
     },
     {
      "id": "IDFM:71893",
      "name": "Colonel Fabien",
      "short_name": "Colonel Fabien",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71853",
@@ -158,21 +175,24 @@
      "terminus": false,
      "connections": [
       "11"
-     ]
+     ],
+     "lines_total": 2
     },
     {
      "id": "IDFM:71834",
      "name": "Couronnes",
      "short_name": "Couronnes",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71815",
      "name": "Ménilmontant",
      "short_name": "Ménilmontant",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71787",
@@ -181,28 +201,32 @@
      "terminus": false,
      "connections": [
       "3"
-     ]
+     ],
+     "lines_total": 2
     },
     {
      "id": "IDFM:71751",
      "name": "Philippe Auguste",
      "short_name": "Philippe Auguste",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71728",
      "name": "Alexandre Dumas",
      "short_name": "Alexandre Dumas",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71697",
      "name": "Avron",
      "short_name": "Avron",
      "terminus": false,
-     "connections": []
+     "connections": [],
+     "lines_total": 1
     },
     {
      "id": "IDFM:71673",
@@ -213,7 +237,8 @@
       "1",
       "6",
       "9"
-     ]
+     ],
+     "lines_total": 5
     }
    ]
   }

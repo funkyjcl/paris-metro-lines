@@ -175,3 +175,51 @@ Mention retenue pour le bandeau de l'écran : « Données IDFM (Licence Ouverte,
 2. **Un champ booléen qui n'en est pas un.** `termetro` ne vaut pas « 1 » pour un terminus mais « METRO 7 » : le premier contrôle a déclaré faux les 16 jeux de terminus.
 3. **Signaler toutes les erreurs d'un coup.** La première version du contrôle des noms courts s'arrêtait au premier nom long de chaque ligne : 11 signalés sur 35. On vérifie désormais toutes les stations avant de construire.
 4. **L'année d'ouverture tirée des données est celle de la plus ancienne station**, pas celle de la ligne : 1921 pour la 3bis (créée en 1971), 1911 pour la 13 (créée en 1976). Le champ s'appelle donc `oldest_station_year`.
+
+---
+
+## Étape 3 — Les plans (2026-12-19)
+
+### Ce que j'ai appris
+
+**Une chaîne en quatre étapes.**
+
+1. **Projection.** Les coordonnées GPS (degrés) sont converties en Lambert-93 (mètres) par `pyproj`. Sur 25 km, une projection équirectangulaire corrigée de cos(latitude) donnerait le même dessin à moins d'un pixel près, mais Lambert-93 est la projection officielle française et ne coûte qu'une ligne.
+2. **Mise à l'échelle commune.** L'emprise est calculée une fois, sur les 16 tracés et toutes leurs stations : 18,5 × 24,2 km, soit 51,7 px/km dans un cadre de 1230 × 1300 px. Le réseau est plus haut que large (la 14 descend jusqu'à Orly) : il occupe toute la hauteur et laisse de la place à gauche et à droite pour les étiquettes. Paris est au même endroit sur les 16 plans.
+3. **Dessin en SVG**, du fond vers l'avant : la Seine, les 15 autres lignes en gris, la ligne active en noir, ses stations, les étiquettes. Les tracés sont simplifiés à 0,6 px près (`shapely.simplify`) : un SVG pèse 25 Ko.
+4. **Rendu PNG par Chrome sans interface**, puis conversion en niveaux de gris avec transparence (≈ 135 Ko par plan).
+
+**Pourquoi un PNG, et pourquoi Chrome.** Un SVG affiché par `<img>` ne peut pas utiliser les polices de la page : les étiquettes sortiraient dans la police par défaut du serveur de rendu de TRMNL, qu'on ne connaît pas. Le PNG fige ce qu'on a vérifié. Chrome est déjà sur le Mac et sur les machines de GitHub Actions. Il reçoit une page HTML temporaire où la police Inter (celle du framework TRMNL, licence libre OFL, copiée dans `fonts/`) est intégrée en base64 : Chrome refuse souvent de charger une police depuis un fichier local.
+
+**Placer les étiquettes sans chevauchement.** Les terminus d'abord (nom complet, ou nom court s'il n'y a pas la place), puis jusqu'à 5 grandes correspondances. Pour chaque étiquette, on essaie 12 positions autour du point, en préférant celles qui s'éloignent du centre du réseau, à 3 distances croissantes. Une position est valable si sa boîte (mesurée avec la vraie police par Pillow) reste dans le cadre et ne touche ni la ligne active, ni ses points, ni les étiquettes déjà posées. Les lignes grises peuvent passer sous une étiquette : un halo blanc de 7 px les efface.
+
+**Qu'est-ce qu'une « grande correspondance » ?** Compter les seules lignes de métro donnait de mauvais choix : Gare de Lyon n'a qu'une correspondance métro (la 1), et la ligne 14 n'avait que deux étiquettes. Le jeu « gares » est désormais téléchargé tous modes confondus (1 287 objets au lieu de 409), et chaque station porte `lines_total`, son nombre de lignes ferrées : Saint-Lazare 7, Gare de Lyon 6, Châtelet 5. Est étiquetée une station d'au moins 3 lignes, par ordre décroissant, à 110 px au moins de la précédente.
+
+**Écarts assumés par rapport au cahier des charges.**
+
+| Point | Prévu | Retenu | Pourquoi |
+| --- | --- | --- | --- |
+| Ligne active | ≈ 6 px | 8 px | À 227 ppp, 6 px font 0,7 mm : trop fin à 2 m |
+| Plan publié | SVG | SVG et PNG, TRMNL lit le PNG | Police maîtrisée |
+| Étiquettes | nom | nom complet pour les terminus, nom court pour les correspondances | Place au centre |
+
+### Glossaire
+
+| Terme | Définition |
+| --- | --- |
+| **Lambert-93 (EPSG:2154)** | Projection officielle de la France métropolitaine, en mètres, conforme (elle conserve les angles). |
+| **EPSG** | Registre qui numérote les systèmes de coordonnées : 4326 = GPS (WGS84), 2154 = Lambert-93. |
+| **Emprise (bounding box)** | Le plus petit rectangle qui contient un ensemble de géométries. |
+| **Transformation affine** | x' = a·x + b, y' = c·y + d : ici la mise à l'échelle et le retournement de l'axe y (le nord en haut, alors qu'en SVG y descend). |
+| **Simplification (Douglas-Peucker)** | Retirer les sommets d'une ligne tant que l'écart au tracé reste sous une tolérance. |
+| **Halo** | Contour blanc autour d'un texte (`paint-order: stroke`) qui le détache de ce qu'il recouvre. |
+| **Police intégrée (data URI)** | Fichier de police encodé en base64 directement dans la feuille de style. |
+| **OFL** | SIL Open Font License : licence libre des polices, qui autorise leur copie avec le projet. |
+
+### Pièges rencontrés
+
+1. **Les tramways aussi ont des indices 1 à 14.** Dans le jeu « gares » complet, `indice_lig = "3"` désigne la ligne de métro 3… et le tram T3. Toute lecture filtre maintenant sur `mode = "METRO"`.
+2. **Les données IGN sont en 3D.** Les surfaces d'eau portent une altitude (x, y, z) ; le tracé SVG attendait des paires. `shapely.force_2d` avant la projection.
+3. **`shapely.ops.transform` est déprécié** dans shapely 2 : `shapely.transform` applique la projection à tout un tableau de coordonnées d'un coup (numpy), bien plus vite.
+4. **Une étiquette au bord du cadre.** « Rosny-Bois-Perrier », centrée au-dessus du terminus, débordait à droite. Les positions dessus/dessous existent aussi alignées sur le point.
+5. **Regarder les 16 plans d'un coup.** Une planche contact (les 16 PNG réduits sur une image) montre en une fois ce que 16 ouvertures de fichier cachent : c'est là qu'on a vu la ligne 14 sans Gare de Lyon.

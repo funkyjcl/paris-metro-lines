@@ -30,7 +30,7 @@ from collections import Counter, defaultdict
 from datetime import date
 from pathlib import Path
 
-from common import AUTOMATIC, DOCS, LINES, PAGES_URL, RAW
+from common import AUTOMATIC, DOCS, LINES, PAGES_URL, RAW, START_TERMINUS
 
 SHORT_MAX = 18          # longueur maximale d'un nom court
 MIN_SHARE = 0.10        # part minimale des trajets d'un sens pour qu'une variante compte
@@ -95,18 +95,28 @@ def shared_first_segments(names) -> set[str]:
 # --- Lecture des sources ----------------------------------------------------------------
 
 def read_stations() -> dict:
-    """Jeu « gares » : pour chaque zone de correspondance, nom, lignes, date, coordonnées."""
+    """Jeu « gares » : pour chaque zone de correspondance, nom, lignes, date, coordonnées.
+
+    Le jeu contient tous les modes ferrés. Attention : les tramways ont aussi des indices
+    « 1 » à « 14 » (T1, T2…), d'où le filtre sur le mode. Les autres modes ne servent qu'à
+    compter les lignes de chaque station (lines_total), pour repérer les grandes correspondances.
+    """
     features = json.loads((RAW / "gares.geojson").read_text())["features"]
     names = defaultdict(Counter)
     stations = {}
+    all_lines = defaultdict(set)
+    for f in features:
+        p = f["properties"]
+        all_lines[f"IDFM:{p['id_ref_zdc']}"].add(p["res_com"])
     for f in features:
         p = f["properties"]
         line = p["indice_lig"]
-        if line not in LINES:
+        if p["mode"] != "METRO" or line not in LINES:
             continue
         zdc = f"IDFM:{p['id_ref_zdc']}"
         names[zdc][clean(p["nom_gares"])] += 1
-        s = stations.setdefault(zdc, {"lines": set(), "opened": {}, "terminus_of": set()})
+        s = stations.setdefault(zdc, {"lines": set(), "opened": {}, "terminus_of": set(),
+                                      "lines_total": len(all_lines[zdc])})
         s["lines"].add(line)
         s["opened"][line] = int(p["date_mise"][:4]) if p["date_mise"] else None
         if p["termetro"] not in (None, "0"):      # le champ vaut « METRO 7 », pas « 1 »
@@ -238,7 +248,11 @@ def topology(line: str, patterns: dict, stations: dict) -> tuple[list, list]:
     if len(routes) == 1:
         segments = routes[0]
         first, last = flatten(segments)[0], flatten(segments)[-1]
-        if start_terminus(stations[first], stations[last]) is stations[last]:
+        if line in START_TERMINUS:                 # usage RATP, voir common.py
+            start_last = stations[last]["name"] == START_TERMINUS[line]
+        else:
+            start_last = start_terminus(stations[first], stations[last]) is stations[last]
+        if start_last:
             segments = reverse(segments)
         return to_sections(segments), termini
 
@@ -297,6 +311,7 @@ def station_json(zdc: str, line: str, stations: dict, termini: list, overrides: 
         "short_name": short_name(s["name"], overrides, communes),
         "terminus": zdc in termini,
         "connections": [l for l in LINES if l in s["lines"] and l != line],
+        "lines_total": s["lines_total"],         # lignes ferrées, tous modes (RER, train, tram…)
     }
 
 
@@ -350,7 +365,7 @@ def main() -> None:
     stations = read_stations()
     for f in json.loads((RAW / "gares.geojson").read_text())["features"]:
         zdc = f"IDFM:{f['properties']['id_ref_zdc']}"
-        if zdc in stations:
+        if zdc in stations and f["properties"]["mode"] == "METRO":
             stations[zdc]["coords"] = f["geometry"]["coordinates"]
     patterns = read_patterns()
 
