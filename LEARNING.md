@@ -56,3 +56,71 @@ Le premier relevé prouve que le serveur de TRMNL calcule bien l'URL avec `"now"
 4. **`trmnlp push` réécrit `settings.yml`** : il y ajoute l'`id` du plugin (575713), réordonne les clés et **efface les commentaires**. Les explications vont donc dans le README ou ici, jamais dans `settings.yml`.
 5. **`trmnlp push` demande une confirmation** (« y/n ») avant d'écraser un plugin existant. Lancé sans terminal interactif, il plante ; `echo y | trmnlp push` répond pour lui.
 6. **GitHub Pages sert les fichiers avec `cache-control: max-age=600`.** Sans conséquence ici, puisque l'URL change à chaque heure, mais un fichier republié peut mettre jusqu'à 10 minutes à apparaître.
+
+---
+
+## Étape 1 — Données brutes et licences (2026-12-19)
+
+### Ce que j'ai appris
+
+**Quatre sources, un manifeste.** `scripts/fetch_data.py` télécharge tout dans `data/raw/` (non versionné, régénérable) et note, dans `data/raw/manifest.json`, l'adresse, la licence, la date et la taille de chaque fichier. Les scripts suivants ne liront que `data/raw/` : ils fonctionnent sans réseau.
+
+| Fichier | Source | Contenu utile | Taille |
+| --- | --- | --- | --- |
+| `traces.geojson` | IDFM, tracés du réseau ferré | 394 tronçons sur les 16 lignes | 0,5 Mo |
+| `gares.geojson` | IDFM, gares et stations par ligne | 405 couples station × ligne, identifiant de zone de correspondance, date de mise en service | 0,4 Mo |
+| `IDFM-gtfs.zip` | IDFM, horaires théoriques GTFS | les 16 lignes de métro (`route_type` = 1), lues en flux à l'étape 2 | 180 Mo (1,3 Go décompressé pour `stop_times.txt`) |
+| `eau_surfaces.geojson` + `seine_axe.geojson` | IGN BD TOPO, service WFS | 28 surfaces d'écoulement naturel et l'axe nommé « la Seine », sur l'emprise des stations | 1,5 Mo |
+
+**Filtrer à la source.** L'API Opendatasoft d'IDFM accepte un paramètre `where` (`mode='METRO'`) sur ses exports : on télécharge 0,5 Mo au lieu de tout le réseau ferré. Même principe côté IGN avec un filtre `CQL_FILTER` (`nature='Ecoulement naturel' AND BBOX(...)`).
+
+**Les comptes de stations sont justes, sans rien saisir.** 21 stations sur la 14 (de Saint-Denis Pleyel à Aéroport d'Orly), 19 sur la 11 (jusqu'à Rosny–Bois-Perrier), 29 sur la 4 (Bagneux), 31 sur la 12 (Mairie d'Aubervilliers). La ligne 18, ouverte le 1er décembre 2026, figure dans les données : elle est écartée par la liste `LINES` de `scripts/common.py`, qui fixe aussi l'ordre de la rotation.
+
+**Joindre par identifiant, jamais par nom.** Le GTFS contient une quinzaine d'arrêts appelés « Place des Fêtes », bus compris, dont un près de Mantes. La bonne clé : la station parente d'un arrêt du GTFS (`parent_station` = `IDFM:71885`) est la zone de correspondance du jeu « gares » (`id_ref_zdc` = 71885).
+
+| GTFS | Jeu « gares » |
+| --- | --- |
+| `route_short_name` = `3B`, `7B` | `indice_lig` = `3bis`, `7bis` |
+| `parent_station` = `IDFM:71885` | `id_ref_zdc` = 71885 |
+
+**Ne pas retélécharger 180 Mo pour rien.** Une requête `HEAD` ne renvoie que les en-têtes. Si `Last-Modified` n'a pas changé depuis le manifeste, le GTFS local est conservé : la deuxième exécution prend 2 secondes.
+
+**Ce que disent les licences.**
+
+| Données | Licence | Ce qu'elle impose ici |
+| --- | --- | --- |
+| Tracés, gares (IDFM) | Licence Ouverte 2.0 | Citer la source et la date de mise à jour |
+| Seine (IGN BD TOPO) | Licence Ouverte 2.0 | Idem |
+| GTFS (IDFM, exploitant RATP) | Licence Mobilités (2021) | Voir ci-dessous |
+
+La Licence Mobilités distingue deux choses :
+
+- une **base de données dérivée** : notre `lines.json`, puisqu'il extrait l'ordre des stations du GTFS. Si on la publie, il faut y inclure l'adresse de la licence (art. 5.3), la placer sous la même licence (art. 5.5, partage à l'identique) et donner accès à la base ou à la méthode qui l'a produite (art. 5.8) ; nos scripts publics y suffisent ;
+- une **création produite** : l'image affichée par l'écran. L'utiliser publiquement impose une mention (art. 5.4), du type « Contient des informations de [nom de la base, avec lien], mises à disposition aux conditions de la « Licence Mobilités » [lien] ».
+
+Elle demande aussi une réutilisation à jour (art. 5.7) : la régénération mensuelle y répond. L'article 5.6 d limite le partage à l'identique aux données « de même nature, de même granularité » : quelques listes de stations n'en sont probablement pas, mais publier la licence ne coûte rien.
+
+Mention retenue pour le bandeau de l'écran : « Données IDFM (Licence Ouverte, Licence Mobilités) · IGN BD TOPO ». Les mentions complètes, avec les liens, iront dans `lines.json` et dans le README.
+
+### Glossaire
+
+| Terme | Définition |
+| --- | --- |
+| **GeoJSON** | Format JSON de données géographiques : des objets (*features*) avec une géométrie (point, ligne, polygone) et des propriétés. |
+| **GTFS** | *General Transit Feed Specification* : format standard des horaires de transport, un zip de fichiers CSV (`routes`, `trips`, `stop_times`, `stops`…). |
+| **`route_type`** | Mode de transport d'une ligne GTFS : 1 = métro, 3 = bus… |
+| **`parent_station`** | Dans `stops.txt`, la station qui regroupe plusieurs quais ou points d'arrêt. |
+| **Zone de correspondance (ZdC)** | Dans le référentiel IDFM, l'ensemble des arrêts d'un même lieu, toutes lignes confondues. |
+| **WFS** | *Web Feature Service* : service standard qui renvoie des objets géographiques à la demande, ici celui de la Géoplateforme de l'IGN. |
+| **CQL** | Langage de filtre des services WFS GeoServer : `nature='…' AND BBOX(geometrie, …)`. |
+| **Requête `HEAD`** | Comme un `GET`, mais le serveur ne renvoie que les en-têtes (taille, date de modification). |
+| **Environnement virtuel (`venv`)** | Dossier `.venv/` qui contient un Python et ses paquets propres au projet, sans toucher au Python du système. |
+| **Base de données dérivée / création produite** | Les deux régimes de la Licence Mobilités : une extraction réorganisée des données d'un côté, une œuvre (image, texte) produite avec elles de l'autre. |
+
+### Pièges rencontrés
+
+1. **`CERTIFICATE_VERIFY_FAILED`** : le Python installé depuis python.org sur macOS n'utilise pas les certificats du système. Plutôt que d'exécuter `Install Certificates.command`, qui modifie l'installation, le projet passe à `urllib` les certificats du paquet `certifi`. La solution est identique sur le Mac et en CI.
+2. **L'ordre des axes dans un filtre CQL.** `BBOX(geometrie, 48.70, 2.20, …, 'EPSG:4326')` renvoie 0 objet : dans ce filtre, c'est longitude puis latitude.
+3. **Le GTFS disparaît pendant sa republication.** Vers 12 h 50, l'adresse a renvoyé 404 pendant quelques minutes, puis un nouveau fichier est apparu (`Last-Modified` 11:53:50 GMT). Le script réessaie 4 fois à une minute d'intervalle, puis garde la copie locale s'il en a une. La régénération mensuelle en CI devra éviter ce créneau.
+4. **Dans BD TOPO, les surfaces d'eau ne portent pas le nom de leur cours d'eau** (`liens_vers_cours_d_eau` est vide). On télécharge donc aussi l'axe « la Seine » : à l'étape 3, on ne gardera que les surfaces qui le touchent, pour écarter la Marne et les canaux.
+5. **L'adresse du texte de la Licence Mobilités sur doc.transport.data.gouv.fr renvoie 404.** On pointe vers la page des licences du portail IDFM, vérifiée.

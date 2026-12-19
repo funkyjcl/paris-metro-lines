@@ -37,6 +37,22 @@ https://funkyjcl.github.io/paris-metro-lines/lines/{{ "now" | date: "%s" | divid
 | Ruby | 4.0 | `brew install ruby` (voir le `PATH` dans le README de Vinyl of the day) |
 | trmnlp | 0.34 | `gem install trmnl_preview` |
 
+## Télécharger les données
+
+```sh
+python3 -m venv .venv && .venv/bin/pip install -r requirements.txt   # une fois
+.venv/bin/python scripts/fetch_data.py                                # data/raw/, ≈ 182 Mo
+```
+
+| Données | Source | Licence |
+| --- | --- | --- |
+| Tracés du métro | [IDFM — Tracés du réseau ferré](https://data.iledefrance-mobilites.fr/explore/dataset/traces-du-reseau-ferre-idf/) | [Licence Ouverte 2.0](https://www.etalab.gouv.fr/licence-ouverte-open-licence/) |
+| Stations | [IDFM — Gares et stations par ligne](https://data.iledefrance-mobilites.fr/explore/dataset/emplacement-des-gares-idf/) | Licence Ouverte 2.0 |
+| Ordre des stations | [IDFM — Horaires GTFS](https://data.iledefrance-mobilites.fr/explore/dataset/offre-horaires-tc-gtfs-idfm/) | [Licence Mobilités](https://data.iledefrance-mobilites.fr/pages/licences/) |
+| Seine | [IGN — BD TOPO](https://geoservices.ign.fr/bdtopo) | Licence Ouverte 2.0 |
+
+`lines.json` et les fichiers `lines/N.json` contiennent des informations du GTFS IDFM, mises à disposition aux conditions de la Licence Mobilités ; ils sont publiés sous cette même licence.
+
 ## Prévisualiser le plugin en local
 
 ```sh
@@ -47,7 +63,7 @@ cd trmnl && trmnlp serve                           # terminal 2 : aperçu sur ht
 ## État d'avancement
 
 - [x] Étape 0 — initialisation et test de l'URL tournante en production
-- [ ] Étape 1 — données brutes et licences
+- [x] Étape 1 — données brutes et licences
 - [ ] Étape 2 — `lines.json` et fichiers par ligne
 - [ ] Étape 3 — plans SVG et PNG
 - [ ] Étape 4 — gabarit Liquid et aperçus
