@@ -135,7 +135,10 @@ def path_d(geom) -> str:
 # --- Étiquettes ----------------------------------------------------------------------------
 
 def font(spec) -> ImageFont.FreeTypeFont:
-    return ImageFont.truetype(str(FONTS / spec[0]), spec[2])
+    # Moteur de mise en forme fixé : Pillow utilise raqm (crénage HarfBuzz) quand il est présent,
+    # c'est le cas sur Ubuntu et pas sur le Mac. Les largeurs mesurées différaient alors d'un
+    # pixel, et les SVG produits par la CI aussi. Le moteur simple donne partout le même résultat.
+    return ImageFont.truetype(str(FONTS / spec[0]), spec[2], layout_engine=ImageFont.Layout.BASIC)
 
 
 # Directions candidates (dx, dy, alignement) : à droite, à gauche, diagonales, puis dessus et
@@ -260,8 +263,15 @@ def font_faces() -> str:
     return "".join(faces)
 
 
+CAPTURE_ATTEMPTS = 4
+
+
 def render_png(svg: str, out: Path, browser: str, faces: str) -> None:
-    """Capture du SVG par Chrome sans interface, fond transparent, puis niveaux de gris."""
+    """Capture du SVG par Chrome sans interface, fond transparent, puis niveaux de gris.
+
+    Chrome peut capturer avant d'avoir peint toute la page : le 2026-12-19, un morceau du bas du
+    plan de la ligne 4 manquait. On capture donc jusqu'à obtenir deux images identiques de suite.
+    """
     html = (f"<!doctype html><html><head><meta charset='utf-8'><style>{faces}"
             "html,body{margin:0;background:transparent}svg{display:block}</style></head>"
             f"<body>{svg}</body></html>")
@@ -269,12 +279,19 @@ def render_png(svg: str, out: Path, browser: str, faces: str) -> None:
         page = Path(tmp) / "map.html"
         page.write_text(html, encoding="utf-8")
         shot = Path(tmp) / "shot.png"
-        subprocess.run([browser, "--headless", "--disable-gpu", "--hide-scrollbars",
-                        "--force-device-scale-factor=1", f"--window-size={WIDTH},{HEIGHT}",
-                        "--default-background-color=00000000", "--virtual-time-budget=3000",
-                        f"--screenshot={shot}", page.as_uri()],
-                       check=True, capture_output=True)
-        Image.open(shot).convert("LA").save(out, optimize=True)
+        previous = None
+        for _ in range(CAPTURE_ATTEMPTS):
+            subprocess.run([browser, "--headless", "--disable-gpu", "--hide-scrollbars",
+                            "--force-device-scale-factor=1", f"--window-size={WIDTH},{HEIGHT}",
+                            "--default-background-color=00000000", "--virtual-time-budget=3000",
+                            f"--screenshot={shot}", page.as_uri()],
+                           check=True, capture_output=True)
+            image = Image.open(shot).convert("LA")
+            if previous is not None and image.tobytes() == previous.tobytes():
+                image.save(out, optimize=True)
+                return
+            previous = image
+    sys.exit(f"{out.name} : {CAPTURE_ATTEMPTS} captures de Chrome sans deux identiques de suite")
 
 
 def main() -> None:
