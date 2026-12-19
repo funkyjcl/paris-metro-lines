@@ -44,3 +44,4 @@ D'une heure à la suivante, le numéro avance de 1 : les 16 lignes défilent dan
 1. **Les deux-points dans une valeur YAML.** `polling_url: …date: "%s"…` est refusé : YAML lit `date:` comme une nouvelle clé. Il faut mettre toute la valeur entre apostrophes.
 2. **`trmnlp init` crée aussi un `.github/`, un `bin/` et des `tests/`.** Supprimés : GitHub ne lit les workflows qu'à la racine du dépôt, et les tests de rendu viendront plus tard s'ils sont utiles.
 3. **`localhost` peut désigner l'adresse IPv6 `::1`**, alors que `python3 -m http.server` écoute en IPv4. En local, on écrit `127.0.0.1`.
+4. **`trmnlp push` réécrit `settings.yml`** : il y ajoute l'`id` du plugin (575713), réordonne les clés et **efface les commentaires**. Les explications vont donc dans le README ou ici, jamais dans `settings.yml`.
