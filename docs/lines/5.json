@@ -1,1 +1,210 @@
-{"probe": true, "index": 5, "file": "lines/5.json"}
+{
+ "index": 5,
+ "id": "5",
+ "name": "Ligne 5",
+ "subtitle": "22 stations",
+ "station_count": 22,
+ "termini": [
+  "Place d’Italie",
+  "Bobigny Pablo Picasso"
+ ],
+ "automatic": false,
+ "oldest_station_year": 1906,
+ "map_url": "https://funkyjcl.github.io/paris-metro-lines/maps/5.png",
+ "sections": [
+  {
+   "kind": "common",
+   "stations": [
+    {
+     "id": "IDFM:72486",
+     "name": "Bobigny Pablo Picasso",
+     "short_name": "Bobigny–Picasso",
+     "terminus": true,
+     "connections": []
+    },
+    {
+     "id": "IDFM:72039",
+     "name": "Bobigny-Pantin–Raymond Queneau",
+     "short_name": "Bobigny-Pantin",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:72024",
+     "name": "Église de Pantin",
+     "short_name": "Église de Pantin",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:72004",
+     "name": "Hoche",
+     "short_name": "Hoche",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71989",
+     "name": "Porte de Pantin",
+     "short_name": "Porte de Pantin",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71972",
+     "name": "Ourcq",
+     "short_name": "Ourcq",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71957",
+     "name": "Laumière",
+     "short_name": "Laumière",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71940",
+     "name": "Jaurès",
+     "short_name": "Jaurès",
+     "terminus": false,
+     "connections": [
+      "2",
+      "7bis"
+     ]
+    },
+    {
+     "id": "IDFM:71961",
+     "name": "Stalingrad",
+     "short_name": "Stalingrad",
+     "terminus": false,
+     "connections": [
+      "2",
+      "7"
+     ]
+    },
+    {
+     "id": "IDFM:71410",
+     "name": "Gare du Nord",
+     "short_name": "Gare du Nord",
+     "terminus": false,
+     "connections": [
+      "4"
+     ]
+    },
+    {
+     "id": "IDFM:71359",
+     "name": "Gare de l’Est",
+     "short_name": "Gare de l’Est",
+     "terminus": false,
+     "connections": [
+      "4",
+      "7"
+     ]
+    },
+    {
+     "id": "IDFM:71322",
+     "name": "Jacques Bonsergent",
+     "short_name": "Jacques Bonsergent",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71311",
+     "name": "République",
+     "short_name": "République",
+     "terminus": false,
+     "connections": [
+      "3",
+      "8",
+      "9",
+      "11"
+     ]
+    },
+    {
+     "id": "IDFM:71803",
+     "name": "Oberkampf",
+     "short_name": "Oberkampf",
+     "terminus": false,
+     "connections": [
+      "9"
+     ]
+    },
+    {
+     "id": "IDFM:73648",
+     "name": "Richard Lenoir",
+     "short_name": "Richard Lenoir",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:73621",
+     "name": "Bréguet-Sabin",
+     "short_name": "Bréguet-Sabin",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:463564",
+     "name": "Bastille",
+     "short_name": "Bastille",
+     "terminus": false,
+     "connections": [
+      "1",
+      "8"
+     ]
+    },
+    {
+     "id": "IDFM:71637",
+     "name": "Quai de la Rapée",
+     "short_name": "Quai de la Rapée",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71135",
+     "name": "Gare d’Austerlitz",
+     "short_name": "Gare d’Austerlitz",
+     "terminus": false,
+     "connections": [
+      "10"
+     ]
+    },
+    {
+     "id": "IDFM:71092",
+     "name": "Saint-Marcel",
+     "short_name": "Saint-Marcel",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71063",
+     "name": "Campo Formio",
+     "short_name": "Campo Formio",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71033",
+     "name": "Place d’Italie",
+     "short_name": "Place d’Italie",
+     "terminus": true,
+     "connections": [
+      "6",
+      "7"
+     ]
+    }
+   ]
+  }
+ ],
+ "source": {
+  "producer": "Île-de-France Mobilités — open data",
+  "gtfs_published": "2026-12-19",
+  "license": "Licence Mobilités",
+  "license_url": "https://data.iledefrance-mobilites.fr/pages/licences/",
+  "notice": "Contient des informations du jeu « Horaires prévus sur les lignes de transport en commun d’Île-de-France (GTFS) » d’Île-de-France Mobilités, mises à disposition aux conditions de la Licence Mobilités.",
+  "dataset_url": "https://data.iledefrance-mobilites.fr/explore/dataset/offre-horaires-tc-gtfs-idfm/",
+  "code": "https://github.com/funkyjcl/paris-metro-lines"
+ }
+}

@@ -1,1 +1,323 @@
-{"probe": true, "index": 10, "file": "lines/10.json"}
+{
+ "index": 10,
+ "id": "9",
+ "name": "Ligne 9",
+ "subtitle": "37 stations",
+ "station_count": 37,
+ "termini": [
+  "Pont de Sèvres",
+  "Mairie de Montreuil"
+ ],
+ "automatic": false,
+ "oldest_station_year": 1922,
+ "map_url": "https://funkyjcl.github.io/paris-metro-lines/maps/9.png",
+ "sections": [
+  {
+   "kind": "common",
+   "stations": [
+    {
+     "id": "IDFM:70698",
+     "name": "Pont de Sèvres",
+     "short_name": "Pont de Sèvres",
+     "terminus": true,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71034",
+     "name": "Billancourt",
+     "short_name": "Billancourt",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71054",
+     "name": "Marcel Sembat",
+     "short_name": "Marcel Sembat",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71084",
+     "name": "Porte de Saint-Cloud",
+     "short_name": "Pte de St-Cloud",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71124",
+     "name": "Exelmans",
+     "short_name": "Exelmans",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:73658",
+     "name": "Michel Ange-Molitor",
+     "short_name": "M.-Ange–Molitor",
+     "terminus": false,
+     "connections": [
+      "10"
+     ]
+    },
+    {
+     "id": "IDFM:71206",
+     "name": "Michel Ange-Auteuil",
+     "short_name": "M.-Ange–Auteuil",
+     "terminus": false,
+     "connections": [
+      "10"
+     ]
+    },
+    {
+     "id": "IDFM:73657",
+     "name": "Jasmin",
+     "short_name": "Jasmin",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71243",
+     "name": "Ranelagh",
+     "short_name": "Ranelagh",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:474150",
+     "name": "La Muette",
+     "short_name": "La Muette",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71292",
+     "name": "Rue de la Pompe",
+     "short_name": "Rue de la Pompe",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71285",
+     "name": "Trocadéro",
+     "short_name": "Trocadéro",
+     "terminus": false,
+     "connections": [
+      "6"
+     ]
+    },
+    {
+     "id": "IDFM:71294",
+     "name": "Iéna",
+     "short_name": "Iéna",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71290",
+     "name": "Alma-Marceau",
+     "short_name": "Alma-Marceau",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71318",
+     "name": "Franklin D. Roosevelt",
+     "short_name": "F. D. Roosevelt",
+     "terminus": false,
+     "connections": [
+      "1"
+     ]
+    },
+    {
+     "id": "IDFM:71334",
+     "name": "Saint-Philippe du Roule",
+     "short_name": "St-Philippe Roule",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71346",
+     "name": "Miromesnil",
+     "short_name": "Miromesnil",
+     "terminus": false,
+     "connections": [
+      "13"
+     ]
+    },
+    {
+     "id": "IDFM:73690",
+     "name": "Saint-Augustin",
+     "short_name": "Saint-Augustin",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:482368",
+     "name": "Havre-Caumartin",
+     "short_name": "Havre-Caumartin",
+     "terminus": false,
+     "connections": [
+      "3"
+     ]
+    },
+    {
+     "id": "IDFM:73689",
+     "name": "Chaussée d’Antin–La Fayette",
+     "short_name": "Chaussée d’Antin",
+     "terminus": false,
+     "connections": [
+      "7"
+     ]
+    },
+    {
+     "id": "IDFM:71330",
+     "name": "Richelieu-Drouot",
+     "short_name": "Richelieu-Drouot",
+     "terminus": false,
+     "connections": [
+      "8"
+     ]
+    },
+    {
+     "id": "IDFM:71326",
+     "name": "Grands Boulevards",
+     "short_name": "Grands Boulevards",
+     "terminus": false,
+     "connections": [
+      "8"
+     ]
+    },
+    {
+     "id": "IDFM:71320",
+     "name": "Bonne Nouvelle",
+     "short_name": "Bonne Nouvelle",
+     "terminus": false,
+     "connections": [
+      "8"
+     ]
+    },
+    {
+     "id": "IDFM:73633",
+     "name": "Strasbourg-Saint-Denis",
+     "short_name": "Strasbourg",
+     "terminus": false,
+     "connections": [
+      "4",
+      "8"
+     ]
+    },
+    {
+     "id": "IDFM:71311",
+     "name": "République",
+     "short_name": "République",
+     "terminus": false,
+     "connections": [
+      "3",
+      "5",
+      "8",
+      "11"
+     ]
+    },
+    {
+     "id": "IDFM:71803",
+     "name": "Oberkampf",
+     "short_name": "Oberkampf",
+     "terminus": false,
+     "connections": [
+      "5"
+     ]
+    },
+    {
+     "id": "IDFM:71781",
+     "name": "Saint-Ambroise",
+     "short_name": "Saint-Ambroise",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71750",
+     "name": "Voltaire",
+     "short_name": "Voltaire",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:73647",
+     "name": "Charonne",
+     "short_name": "Charonne",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71694",
+     "name": "Rue des Boulets",
+     "short_name": "Rue des Boulets",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71673",
+     "name": "Nation",
+     "short_name": "Nation",
+     "terminus": false,
+     "connections": [
+      "1",
+      "2",
+      "6"
+     ]
+    },
+    {
+     "id": "IDFM:479928",
+     "name": "Buzenval",
+     "short_name": "Buzenval",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71703",
+     "name": "Maraîchers",
+     "short_name": "Maraîchers",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71710",
+     "name": "Porte de Montreuil",
+     "short_name": "Porte de Montreuil",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71725",
+     "name": "Robespierre",
+     "short_name": "Robespierre",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71756",
+     "name": "Croix de Chavaux",
+     "short_name": "Croix de Chavaux",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71785",
+     "name": "Mairie de Montreuil",
+     "short_name": "Mairie Montreuil",
+     "terminus": true,
+     "connections": []
+    }
+   ]
+  }
+ ],
+ "source": {
+  "producer": "Île-de-France Mobilités — open data",
+  "gtfs_published": "2026-12-19",
+  "license": "Licence Mobilités",
+  "license_url": "https://data.iledefrance-mobilites.fr/pages/licences/",
+  "notice": "Contient des informations du jeu « Horaires prévus sur les lignes de transport en commun d’Île-de-France (GTFS) » d’Île-de-France Mobilités, mises à disposition aux conditions de la Licence Mobilités.",
+  "dataset_url": "https://data.iledefrance-mobilites.fr/explore/dataset/offre-horaires-tc-gtfs-idfm/",
+  "code": "https://github.com/funkyjcl/paris-metro-lines"
+ }
+}

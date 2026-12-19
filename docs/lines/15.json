@@ -1,1 +1,201 @@
-{"probe": true, "index": 15, "file": "lines/15.json"}
+{
+ "index": 15,
+ "id": "14",
+ "name": "Ligne 14",
+ "subtitle": "21 stations · automatique",
+ "station_count": 21,
+ "termini": [
+  "Saint-Denis Pleyel",
+  "Aéroport d’Orly"
+ ],
+ "automatic": true,
+ "oldest_station_year": 1998,
+ "map_url": "https://funkyjcl.github.io/paris-metro-lines/maps/14.png",
+ "sections": [
+  {
+   "kind": "common",
+   "stations": [
+    {
+     "id": "IDFM:490784",
+     "name": "Saint-Denis Pleyel",
+     "short_name": "Saint-Denis Pleyel",
+     "terminus": true,
+     "connections": []
+    },
+    {
+     "id": "IDFM:72168",
+     "name": "Mairie de Saint-Ouen",
+     "short_name": "Mairie de St-Ouen",
+     "terminus": false,
+     "connections": [
+      "13"
+     ]
+    },
+    {
+     "id": "IDFM:72126",
+     "name": "Saint-Ouen",
+     "short_name": "Saint-Ouen",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71545",
+     "name": "Porte de Clichy",
+     "short_name": "Porte de Clichy",
+     "terminus": false,
+     "connections": [
+      "13"
+     ]
+    },
+    {
+     "id": "IDFM:71475",
+     "name": "Pont Cardinet",
+     "short_name": "Pont Cardinet",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71370",
+     "name": "Saint-Lazare",
+     "short_name": "Saint-Lazare",
+     "terminus": false,
+     "connections": [
+      "3",
+      "12",
+      "13"
+     ]
+    },
+    {
+     "id": "IDFM:71324",
+     "name": "Madeleine",
+     "short_name": "Madeleine",
+     "terminus": false,
+     "connections": [
+      "8",
+      "12"
+     ]
+    },
+    {
+     "id": "IDFM:73788",
+     "name": "Pyramides",
+     "short_name": "Pyramides",
+     "terminus": false,
+     "connections": [
+      "7"
+     ]
+    },
+    {
+     "id": "IDFM:71264",
+     "name": "Châtelet",
+     "short_name": "Châtelet",
+     "terminus": false,
+     "connections": [
+      "1",
+      "4",
+      "7",
+      "11"
+     ]
+    },
+    {
+     "id": "IDFM:73626",
+     "name": "Gare de Lyon",
+     "short_name": "Gare de Lyon",
+     "terminus": false,
+     "connections": [
+      "1"
+     ]
+    },
+    {
+     "id": "IDFM:71607",
+     "name": "Bercy",
+     "short_name": "Bercy",
+     "terminus": false,
+     "connections": [
+      "6"
+     ]
+    },
+    {
+     "id": "IDFM:71576",
+     "name": "Cour Saint-Émilion",
+     "short_name": "Cour Saint-Émilion",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71572",
+     "name": "Bibliothèque François Mitterrand",
+     "short_name": "Bibliothèque",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71557",
+     "name": "Olympiades",
+     "short_name": "Olympiades",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:70645",
+     "name": "Maison Blanche",
+     "short_name": "Maison Blanche",
+     "terminus": false,
+     "connections": [
+      "7"
+     ]
+    },
+    {
+     "id": "IDFM:70445",
+     "name": "Hôpital Bicêtre",
+     "short_name": "Hôpital Bicêtre",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:478860",
+     "name": "Villejuif–Gustave Roussy",
+     "short_name": "Gustave Roussy",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:69974",
+     "name": "L’Haÿ-les-Roses",
+     "short_name": "L’Haÿ-les-Roses",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:73753",
+     "name": "Chevilly-Larue",
+     "short_name": "Chevilly-Larue",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:69677",
+     "name": "Thiais–Orly",
+     "short_name": "Thiais–Orly",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:63284",
+     "name": "Aéroport d’Orly",
+     "short_name": "Aéroport d’Orly",
+     "terminus": true,
+     "connections": []
+    }
+   ]
+  }
+ ],
+ "source": {
+  "producer": "Île-de-France Mobilités — open data",
+  "gtfs_published": "2026-12-19",
+  "license": "Licence Mobilités",
+  "license_url": "https://data.iledefrance-mobilites.fr/pages/licences/",
+  "notice": "Contient des informations du jeu « Horaires prévus sur les lignes de transport en commun d’Île-de-France (GTFS) » d’Île-de-France Mobilités, mises à disposition aux conditions de la Licence Mobilités.",
+  "dataset_url": "https://data.iledefrance-mobilites.fr/explore/dataset/offre-horaires-tc-gtfs-idfm/",
+  "code": "https://github.com/funkyjcl/paris-metro-lines"
+ }
+}

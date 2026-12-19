@@ -1,1 +1,113 @@
-{"probe": true, "index": 8, "file": "lines/8.json"}
+{
+ "index": 8,
+ "id": "7bis",
+ "name": "Ligne 7bis",
+ "subtitle": "8 stations · boucle à sens unique",
+ "station_count": 8,
+ "termini": [
+  "Louis Blanc",
+  "Pré Saint-Gervais"
+ ],
+ "automatic": false,
+ "oldest_station_year": 1911,
+ "map_url": "https://funkyjcl.github.io/paris-metro-lines/maps/7bis.png",
+ "sections": [
+  {
+   "kind": "common",
+   "stations": [
+    {
+     "id": "IDFM:71407",
+     "name": "Louis Blanc",
+     "short_name": "Louis Blanc",
+     "terminus": true,
+     "connections": [
+      "7"
+     ]
+    },
+    {
+     "id": "IDFM:71940",
+     "name": "Jaurès",
+     "short_name": "Jaurès",
+     "terminus": false,
+     "connections": [
+      "2",
+      "5"
+     ]
+    },
+    {
+     "id": "IDFM:71920",
+     "name": "Bolivar",
+     "short_name": "Bolivar",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71900",
+     "name": "Buttes-Chaumont",
+     "short_name": "Buttes-Chaumont",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71906",
+     "name": "Botzaris",
+     "short_name": "Botzaris",
+     "terminus": false,
+     "connections": []
+    }
+   ]
+  },
+  {
+   "kind": "loop",
+   "branches": [
+    {
+     "towards": "Pré Saint-Gervais",
+     "stations": [
+      {
+       "id": "IDFM:71885",
+       "name": "Place des Fêtes",
+       "short_name": "Place des Fêtes",
+       "terminus": false,
+       "connections": [
+        "11"
+       ]
+      }
+     ]
+    },
+    {
+     "towards": "Louis Blanc",
+     "stations": [
+      {
+       "id": "IDFM:71930",
+       "name": "Danube",
+       "short_name": "Danube",
+       "terminus": false,
+       "connections": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "common",
+   "stations": [
+    {
+     "id": "IDFM:71911",
+     "name": "Pré Saint-Gervais",
+     "short_name": "Pré Saint-Gervais",
+     "terminus": true,
+     "connections": []
+    }
+   ]
+  }
+ ],
+ "source": {
+  "producer": "Île-de-France Mobilités — open data",
+  "gtfs_published": "2026-12-19",
+  "license": "Licence Mobilités",
+  "license_url": "https://data.iledefrance-mobilites.fr/pages/licences/",
+  "notice": "Contient des informations du jeu « Horaires prévus sur les lignes de transport en commun d’Île-de-France (GTFS) » d’Île-de-France Mobilités, mises à disposition aux conditions de la Licence Mobilités.",
+  "dataset_url": "https://data.iledefrance-mobilites.fr/explore/dataset/offre-horaires-tc-gtfs-idfm/",
+  "code": "https://github.com/funkyjcl/paris-metro-lines"
+ }
+}

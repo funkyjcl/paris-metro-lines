@@ -1,1 +1,183 @@
-{"probe": true, "index": 12, "file": "lines/12.json"}
+{
+ "index": 12,
+ "id": "11",
+ "name": "Ligne 11",
+ "subtitle": "19 stations",
+ "station_count": 19,
+ "termini": [
+  "Rosny-Bois-Perrier",
+  "Châtelet"
+ ],
+ "automatic": false,
+ "oldest_station_year": 1935,
+ "map_url": "https://funkyjcl.github.io/paris-metro-lines/maps/11.png",
+ "sections": [
+  {
+   "kind": "common",
+   "stations": [
+    {
+     "id": "IDFM:71264",
+     "name": "Châtelet",
+     "short_name": "Châtelet",
+     "terminus": true,
+     "connections": [
+      "1",
+      "4",
+      "7",
+      "14"
+     ]
+    },
+    {
+     "id": "IDFM:415852",
+     "name": "Hôtel de Ville",
+     "short_name": "Hôtel de Ville",
+     "terminus": false,
+     "connections": [
+      "1"
+     ]
+    },
+    {
+     "id": "IDFM:71273",
+     "name": "Rambuteau",
+     "short_name": "Rambuteau",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71293",
+     "name": "Arts et Métiers",
+     "short_name": "Arts et Métiers",
+     "terminus": false,
+     "connections": [
+      "3"
+     ]
+    },
+    {
+     "id": "IDFM:71311",
+     "name": "République",
+     "short_name": "République",
+     "terminus": false,
+     "connections": [
+      "3",
+      "5",
+      "8",
+      "9"
+     ]
+    },
+    {
+     "id": "IDFM:71840",
+     "name": "Goncourt",
+     "short_name": "Goncourt",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71853",
+     "name": "Belleville",
+     "short_name": "Belleville",
+     "terminus": false,
+     "connections": [
+      "2"
+     ]
+    },
+    {
+     "id": "IDFM:71864",
+     "name": "Pyrénées",
+     "short_name": "Pyrénées",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71868",
+     "name": "Jourdain",
+     "short_name": "Jourdain",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71885",
+     "name": "Place des Fêtes",
+     "short_name": "Place des Fêtes",
+     "terminus": false,
+     "connections": [
+      "7bis"
+     ]
+    },
+    {
+     "id": "IDFM:71870",
+     "name": "Télégraphe",
+     "short_name": "Télégraphe",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71889",
+     "name": "Porte des Lilas",
+     "short_name": "Porte des Lilas",
+     "terminus": false,
+     "connections": [
+      "3bis"
+     ]
+    },
+    {
+     "id": "IDFM:71909",
+     "name": "Mairie des Lilas",
+     "short_name": "Mairie des Lilas",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:490779",
+     "name": "Serge Gainsbourg",
+     "short_name": "Serge Gainsbourg",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71947",
+     "name": "Romainville–Carnot",
+     "short_name": "Romainville–Carnot",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71897",
+     "name": "Montreuil–Hôpital",
+     "short_name": "Montreuil–Hôpital",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:490782",
+     "name": "La Dhuys",
+     "short_name": "La Dhuys",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:490783",
+     "name": "Coteaux Beauclair",
+     "short_name": "Coteaux Beauclair",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:426280",
+     "name": "Rosny-Bois-Perrier",
+     "short_name": "Rosny-Bois-Perrier",
+     "terminus": true,
+     "connections": []
+    }
+   ]
+  }
+ ],
+ "source": {
+  "producer": "Île-de-France Mobilités — open data",
+  "gtfs_published": "2026-12-19",
+  "license": "Licence Mobilités",
+  "license_url": "https://data.iledefrance-mobilites.fr/pages/licences/",
+  "notice": "Contient des informations du jeu « Horaires prévus sur les lignes de transport en commun d’Île-de-France (GTFS) » d’Île-de-France Mobilités, mises à disposition aux conditions de la Licence Mobilités.",
+  "dataset_url": "https://data.iledefrance-mobilites.fr/explore/dataset/offre-horaires-tc-gtfs-idfm/",
+  "code": "https://github.com/funkyjcl/paris-metro-lines"
+ }
+}

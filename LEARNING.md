@@ -124,3 +124,54 @@ Mention retenue pour le bandeau de l'écran : « Données IDFM (Licence Ouverte,
 3. **Le GTFS disparaît pendant sa republication.** Vers 12 h 50, l'adresse a renvoyé 404 pendant quelques minutes, puis un nouveau fichier est apparu (`Last-Modified` 11:53:50 GMT). Le script réessaie 4 fois à une minute d'intervalle, puis garde la copie locale s'il en a une. La régénération mensuelle en CI devra éviter ce créneau.
 4. **Dans BD TOPO, les surfaces d'eau ne portent pas le nom de leur cours d'eau** (`liens_vers_cours_d_eau` est vide). On télécharge donc aussi l'axe « la Seine » : à l'étape 3, on ne gardera que les surfaces qui le touchent, pour écarter la Marne et les canaux.
 5. **L'adresse du texte de la Licence Mobilités sur doc.transport.data.gouv.fr renvoie 404.** On pointe vers la page des licences du portail IDFM, vérifiée.
+
+---
+
+## Étape 2 — `lines.json` et un fichier par ligne (2026-12-19)
+
+### Ce que j'ai appris
+
+**Lire 1,3 Go en 10 secondes.** `stop_times.txt` est lu directement dans le zip, ligne à ligne. Comme `trip_id` est la première colonne, on teste ce seul préfixe contre l'ensemble des 55 415 trajets de métro, et on ne décode le reste de la ligne que si c'est un trajet du métro. Aucun fichier temporaire, aucune bibliothèque.
+
+**D'un horaire à une topologie, en quatre temps.**
+
+1. **Variantes.** Chaque trajet donne une suite de stations. On compte les suites distinctes par ligne et par sens : 5 variantes pour la ligne 1 dans un sens (services partiels compris), 1 seule pour la 7bis.
+2. **Variantes maximales.** On ne garde que les suites qui ne sont contenues dans aucune autre (test de sous-suite, pas seulement de bloc contigu : un trajet qui saute une station fermée est contenu dans le parcours complet), et qui pèsent au moins 10 % des trajets du sens. Ce seuil écarte 39 trajets de la ligne 10 qui partent de Porte d'Auteuil (3,6 %).
+3. **Fusion des deux sens.** Le sens retour est retourné pour être lu dans le même ordre géographique, puis aligné avec l'aller par la **plus longue sous-suite commune**. Les stations communes forment le tronc ; entre deux stations communes, ce qui n'existe que dans un sens est une boucle à sens unique. C'est ainsi qu'apparaissent, sans qu'on les ait décrites, la boucle d'Auteuil (ligne 10) et celle de Danube (7bis).
+4. **Fourche.** Deux parcours qui commencent par les mêmes stations forment une fourche : tronc jusqu'à la dernière station commune, puis deux branches (lignes 7 et 13). On affiche le tronc en premier.
+
+| Ligne | Ce que l'algorithme a trouvé |
+| --- | --- |
+| 7 | Tronc La Courneuve → Maison Blanche (29 stations), branches Mairie d'Ivry (5, depuis Porte d'Italie) et Villejuif (4, depuis Le Kremlin-Bicêtre) |
+| 7bis | Louis Blanc → Botzaris, puis Place des Fêtes (sens Pré-Saint-Gervais) ou Danube (sens Louis Blanc), puis Pré-Saint-Gervais |
+| 10 | Boulogne → Boulogne–Jean Jaurès, puis Porte d'Auteuil, Michel-Ange–Auteuil, Église d'Auteuil (sens Boulogne) ou Michel-Ange–Molitor, Chardon-Lagache, Mirabeau (sens Austerlitz), puis Javel → Austerlitz |
+| 13 | Tronc Châtillon → La Fourche (18 stations), branches Les Courtilles (6) et Saint-Denis–Université (8) |
+
+**Le modèle : une liste de sections.** Une section est soit `common` (une suite de stations), soit `fork` ou `loop` (deux branches, chacune avec sa direction `towards`). Les champs `trunk` et `branches` du cahier des charges sont gardés pour les lignes à fourche. Chaque station porte son nom, un nom court, un indicateur de terminus et la liste de ses correspondances parmi les 16 lignes.
+
+**Contrôler par une seconde source.** Pour chaque ligne, l'ensemble des stations calculé depuis le GTFS est comparé au jeu « gares » : identiques pour les 16 lignes. Les terminus aussi sont comparés, et ce contrôle a trouvé deux erreurs… dans le jeu « gares » : il marque encore Mairie de Montrouge (ligne 4, terminus jusqu'en 2022) et Olympiades (ligne 14, terminus jusqu'en 2024), et ignore Saint-Denis Pleyel. Le GTFS, mis à jour chaque jour, sert à l'exploitation : c'est lui qui fait foi. Les écarts restent affichés à chaque génération.
+
+**Noms : normaliser sans corriger.** Les noms viennent du jeu « gares », transformés mécaniquement : espace invisible supprimée, apostrophe typographique, tiret espacé remplacé par un tiret demi-cadratin. Quand une même station s'écrit de deux façons selon la ligne (« Montparnasse-Bienvenüe » sur trois lignes, « Montparnasse Bienvenüe » sur la 12), l'écriture majoritaire l'emporte. On ne corrige pas les choix d'IDFM (« Charles De Gaulle-Étoile », « Michel Ange-Molitor ») : la source reste la référence.
+
+**Noms courts : des règles, puis un fichier d'exceptions.** Pour 18 caractères au plus : abréviations usuelles (St-, Pte de) ; pour « A–B », on garde B si A est une commune qui a plusieurs stations (Villejuif–Louis Aragon → Louis Aragon), sinon A (Palais Royal–Musée du Louvre → Palais Royal). Les 34 noms restants sont dans `scripts/short_names.toml`. Si IDFM ajoute une station au nom trop long, le script s'arrête et la liste.
+
+**Orientation d'affichage.** Une ligne à fourche commence par son tronc. Les autres commencent à l'ouest si elles sont plutôt est-ouest, au nord sinon. La règle respecte l'usage RATP sauf pour la 3bis (Porte des Lilas → Gambetta) et la 12 (Mairie d'Aubervilliers → Mairie d'Issy).
+
+### Glossaire
+
+| Terme | Définition |
+| --- | --- |
+| **Trajet (trip)** | Un passage d'un train, avec ses horaires à chaque station. Le GTFS en compte 55 415 pour le métro sur sa période de validité. |
+| **Variante de parcours** | Suite de stations commune à plusieurs trajets. |
+| **Sous-suite** | Suite obtenue en retirant des éléments d'une autre, sans changer l'ordre : (A, C) est une sous-suite de (A, B, C). |
+| **Plus longue sous-suite commune (LCS)** | La plus longue suite qui soit sous-suite de deux suites à la fois. Calculée par programmation dynamique. |
+| **Programmation dynamique** | Résoudre un problème en remplissant un tableau de sous-problèmes, du plus petit au plus grand. |
+| **Topologie** | La forme d'une ligne, indépendamment des distances : linéaire, en fourche, avec boucle. |
+| **TOML** | Format de fichier de configuration lisible, lu par le module standard `tomllib` de Python 3.11 : pas de dépendance, contrairement au YAML. |
+
+### Pièges rencontrés
+
+1. **Les noms contiennent des caractères invisibles.** « Aéroport d’Orly » finit par une espace sans chasse (U+200B), « Maison Blanche » aussi sur la ligne 14 : deux noms identiques à l'écran ne sont pas égaux en Python.
+2. **Un champ booléen qui n'en est pas un.** `termetro` ne vaut pas « 1 » pour un terminus mais « METRO 7 » : le premier contrôle a déclaré faux les 16 jeux de terminus.
+3. **Signaler toutes les erreurs d'un coup.** La première version du contrôle des noms courts s'arrêtait au premier nom long de chaque ligne : 11 signalés sur 35. On vérifie désormais toutes les stations avant de construire.
+4. **L'année d'ouverture tirée des données est celle de la plus ancienne station**, pas celle de la ligne : 1921 pour la 3bis (créée en 1971), 1911 pour la 13 (créée en 1976). Le champ s'appelle donc `oldest_station_year`.

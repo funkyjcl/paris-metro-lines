@@ -53,6 +53,14 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt   # une fois
 
 `lines.json` et les fichiers `lines/N.json` contiennent des informations du GTFS IDFM, mises à disposition aux conditions de la Licence Mobilités ; ils sont publiés sous cette même licence.
 
+## Générer les fichiers des lignes
+
+```sh
+.venv/bin/python scripts/build_lines.py    # docs/lines.json et docs/lines/0.json … 15.json, ≈ 10 s
+```
+
+`docs/lines/N.json` contient la ligne de rang N dans `LINES` (`scripts/common.py`) : 0 = ligne 1, 3 = 3bis, 8 = 7bis, 15 = ligne 14. Chaque ligne est une liste de `sections` : `common` (suite de stations), `fork` (deux branches, lignes 7 et 13) ou `loop` (stations desservies dans un seul sens, lignes 10 et 7bis). Les noms courts qui ne suivent pas les règles automatiques sont dans `scripts/short_names.toml`.
+
 ## Prévisualiser le plugin en local
 
 ```sh
@@ -64,7 +72,7 @@ cd trmnl && trmnlp serve                           # terminal 2 : aperçu sur ht
 
 - [x] Étape 0 — initialisation et test de l'URL tournante en production
 - [x] Étape 1 — données brutes et licences
-- [ ] Étape 2 — `lines.json` et fichiers par ligne
+- [x] Étape 2 — `lines.json` et fichiers par ligne
 - [ ] Étape 3 — plans SVG et PNG
 - [ ] Étape 4 — gabarit Liquid et aperçus
 - [ ] Étape 5 — publication et régénération mensuelle

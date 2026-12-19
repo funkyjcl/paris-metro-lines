@@ -1,1 +1,331 @@
-{"probe": true, "index": 9, "file": "lines/9.json"}
+{
+ "index": 9,
+ "id": "8",
+ "name": "Ligne 8",
+ "subtitle": "38 stations",
+ "station_count": 38,
+ "termini": [
+  "Créteil–Pointe du Lac",
+  "Balard"
+ ],
+ "automatic": false,
+ "oldest_station_year": 1913,
+ "map_url": "https://funkyjcl.github.io/paris-metro-lines/maps/8.png",
+ "sections": [
+  {
+   "kind": "common",
+   "stations": [
+    {
+     "id": "IDFM:71073",
+     "name": "Balard",
+     "short_name": "Balard",
+     "terminus": true,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71086",
+     "name": "Lourmel",
+     "short_name": "Lourmel",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:412992",
+     "name": "Boucicaut",
+     "short_name": "Boucicaut",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71137",
+     "name": "Félix Faure",
+     "short_name": "Félix Faure",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71132",
+     "name": "Commerce",
+     "short_name": "Commerce",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71199",
+     "name": "La Motte Picquet-Grenelle",
+     "short_name": "La Motte-Picquet",
+     "terminus": false,
+     "connections": [
+      "6",
+      "10"
+     ]
+    },
+    {
+     "id": "IDFM:71224",
+     "name": "École Militaire",
+     "short_name": "École Militaire",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71242",
+     "name": "La Tour Maubourg",
+     "short_name": "La Tour Maubourg",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71274",
+     "name": "Invalides",
+     "short_name": "Invalides",
+     "terminus": false,
+     "connections": [
+      "13"
+     ]
+    },
+    {
+     "id": "IDFM:71298",
+     "name": "Concorde",
+     "short_name": "Concorde",
+     "terminus": false,
+     "connections": [
+      "1",
+      "12"
+     ]
+    },
+    {
+     "id": "IDFM:71324",
+     "name": "Madeleine",
+     "short_name": "Madeleine",
+     "terminus": false,
+     "connections": [
+      "12",
+      "14"
+     ]
+    },
+    {
+     "id": "IDFM:71337",
+     "name": "Opéra",
+     "short_name": "Opéra",
+     "terminus": false,
+     "connections": [
+      "3",
+      "7"
+     ]
+    },
+    {
+     "id": "IDFM:71330",
+     "name": "Richelieu-Drouot",
+     "short_name": "Richelieu-Drouot",
+     "terminus": false,
+     "connections": [
+      "9"
+     ]
+    },
+    {
+     "id": "IDFM:71326",
+     "name": "Grands Boulevards",
+     "short_name": "Grands Boulevards",
+     "terminus": false,
+     "connections": [
+      "9"
+     ]
+    },
+    {
+     "id": "IDFM:71320",
+     "name": "Bonne Nouvelle",
+     "short_name": "Bonne Nouvelle",
+     "terminus": false,
+     "connections": [
+      "9"
+     ]
+    },
+    {
+     "id": "IDFM:73633",
+     "name": "Strasbourg-Saint-Denis",
+     "short_name": "Strasbourg",
+     "terminus": false,
+     "connections": [
+      "4",
+      "9"
+     ]
+    },
+    {
+     "id": "IDFM:71311",
+     "name": "République",
+     "short_name": "République",
+     "terminus": false,
+     "connections": [
+      "3",
+      "5",
+      "9",
+      "11"
+     ]
+    },
+    {
+     "id": "IDFM:71277",
+     "name": "Filles du Calvaire",
+     "short_name": "Filles du Calvaire",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71777",
+     "name": "Saint-Sébastien-Froissart",
+     "short_name": "St-Sébastien",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:73622",
+     "name": "Chemin Vert",
+     "short_name": "Chemin Vert",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:463564",
+     "name": "Bastille",
+     "short_name": "Bastille",
+     "terminus": false,
+     "connections": [
+      "1",
+      "5"
+     ]
+    },
+    {
+     "id": "IDFM:71693",
+     "name": "Ledru Rollin",
+     "short_name": "Ledru Rollin",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:74001",
+     "name": "Faidherbe Chaligny",
+     "short_name": "Faidherbe Chaligny",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71654",
+     "name": "Reuilly-Diderot",
+     "short_name": "Reuilly-Diderot",
+     "terminus": false,
+     "connections": [
+      "1"
+     ]
+    },
+    {
+     "id": "IDFM:71631",
+     "name": "Montgallet",
+     "short_name": "Montgallet",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71614",
+     "name": "Daumesnil",
+     "short_name": "Daumesnil",
+     "terminus": false,
+     "connections": [
+      "6"
+     ]
+    },
+    {
+     "id": "IDFM:71595",
+     "name": "Michel Bizot",
+     "short_name": "Michel Bizot",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71591",
+     "name": "Porte Dorée",
+     "short_name": "Porte Dorée",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71579",
+     "name": "Porte de Charenton",
+     "short_name": "Porte de Charenton",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71558",
+     "name": "Liberté",
+     "short_name": "Liberté",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:70648",
+     "name": "Charenton-Écoles",
+     "short_name": "Charenton-Écoles",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:70522",
+     "name": "École Vétérinaire de Maisons-Alfort",
+     "short_name": "École Vétérinaire",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:70426",
+     "name": "Maisons-Alfort-Stade",
+     "short_name": "M.-Alfort–Stade",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:70358",
+     "name": "Maisons-Alfort-Les Juilliottes",
+     "short_name": "Les Juilliottes",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:70269",
+     "name": "Créteil–L’Échat",
+     "short_name": "Créteil–L’Échat",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:70172",
+     "name": "Créteil-Université",
+     "short_name": "Créteil-Université",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:70021",
+     "name": "Créteil–Préfecture",
+     "short_name": "Créteil–Préfecture",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:69884",
+     "name": "Créteil–Pointe du Lac",
+     "short_name": "Pointe du Lac",
+     "terminus": true,
+     "connections": []
+    }
+   ]
+  }
+ ],
+ "source": {
+  "producer": "Île-de-France Mobilités — open data",
+  "gtfs_published": "2026-12-19",
+  "license": "Licence Mobilités",
+  "license_url": "https://data.iledefrance-mobilites.fr/pages/licences/",
+  "notice": "Contient des informations du jeu « Horaires prévus sur les lignes de transport en commun d’Île-de-France (GTFS) » d’Île-de-France Mobilités, mises à disposition aux conditions de la Licence Mobilités.",
+  "dataset_url": "https://data.iledefrance-mobilites.fr/explore/dataset/offre-horaires-tc-gtfs-idfm/",
+  "code": "https://github.com/funkyjcl/paris-metro-lines"
+ }
+}

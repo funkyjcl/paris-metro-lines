@@ -1,0 +1,3733 @@
+{
+ "generated_at": "2026-12-19",
+ "source": {
+  "producer": "Île-de-France Mobilités — open data",
+  "gtfs_published": "2026-12-19",
+  "license": "Licence Mobilités",
+  "license_url": "https://data.iledefrance-mobilites.fr/pages/licences/",
+  "notice": "Contient des informations du jeu « Horaires prévus sur les lignes de transport en commun d’Île-de-France (GTFS) » d’Île-de-France Mobilités, mises à disposition aux conditions de la Licence Mobilités.",
+  "dataset_url": "https://data.iledefrance-mobilites.fr/explore/dataset/offre-horaires-tc-gtfs-idfm/",
+  "code": "https://github.com/funkyjcl/paris-metro-lines"
+ },
+ "rotation": "lines/N.json, N = (temps Unix // 3600) mod 16",
+ "lines": [
+  {
+   "index": 0,
+   "id": "1",
+   "name": "Ligne 1",
+   "subtitle": "25 stations · automatique",
+   "station_count": 25,
+   "termini": [
+    "La Défense",
+    "Château de Vincennes"
+   ],
+   "automatic": true,
+   "oldest_station_year": 1900,
+   "map_url": "https://funkyjcl.github.io/paris-metro-lines/maps/1.png",
+   "sections": [
+    {
+     "kind": "common",
+     "stations": [
+      {
+       "id": "IDFM:71517",
+       "name": "La Défense",
+       "short_name": "La Défense",
+       "terminus": true,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71485",
+       "name": "Esplanade de la Défense",
+       "short_name": "Esplanade Défense",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71442",
+       "name": "Pont de Neuilly",
+       "short_name": "Pont de Neuilly",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:425779",
+       "name": "Les Sablons",
+       "short_name": "Les Sablons",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71379",
+       "name": "Porte Maillot",
+       "short_name": "Porte Maillot",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71348",
+       "name": "Argentine",
+       "short_name": "Argentine",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71347",
+       "name": "Charles De Gaulle-Étoile",
+       "short_name": "Étoile",
+       "terminus": false,
+       "connections": [
+        "2",
+        "6"
+       ]
+      },
+      {
+       "id": "IDFM:71328",
+       "name": "George V",
+       "short_name": "George V",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71318",
+       "name": "Franklin D. Roosevelt",
+       "short_name": "F. D. Roosevelt",
+       "terminus": false,
+       "connections": [
+        "9"
+       ]
+      },
+      {
+       "id": "IDFM:71305",
+       "name": "Champs-Élysées–Clemenceau",
+       "short_name": "Champs-Élysées",
+       "terminus": false,
+       "connections": [
+        "13"
+       ]
+      },
+      {
+       "id": "IDFM:71298",
+       "name": "Concorde",
+       "short_name": "Concorde",
+       "terminus": false,
+       "connections": [
+        "8",
+        "12"
+       ]
+      },
+      {
+       "id": "IDFM:71284",
+       "name": "Tuileries",
+       "short_name": "Tuileries",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71297",
+       "name": "Palais Royal–Musée du Louvre",
+       "short_name": "Palais Royal",
+       "terminus": false,
+       "connections": [
+        "7"
+       ]
+      },
+      {
+       "id": "IDFM:73630",
+       "name": "Louvre-Rivoli",
+       "short_name": "Louvre-Rivoli",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71264",
+       "name": "Châtelet",
+       "short_name": "Châtelet",
+       "terminus": false,
+       "connections": [
+        "4",
+        "7",
+        "11",
+        "14"
+       ]
+      },
+      {
+       "id": "IDFM:415852",
+       "name": "Hôtel de Ville",
+       "short_name": "Hôtel de Ville",
+       "terminus": false,
+       "connections": [
+        "11"
+       ]
+      },
+      {
+       "id": "IDFM:71222",
+       "name": "Saint-Paul",
+       "short_name": "Saint-Paul",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:463564",
+       "name": "Bastille",
+       "short_name": "Bastille",
+       "terminus": false,
+       "connections": [
+        "5",
+        "8"
+       ]
+      },
+      {
+       "id": "IDFM:73626",
+       "name": "Gare de Lyon",
+       "short_name": "Gare de Lyon",
+       "terminus": false,
+       "connections": [
+        "14"
+       ]
+      },
+      {
+       "id": "IDFM:71654",
+       "name": "Reuilly-Diderot",
+       "short_name": "Reuilly-Diderot",
+       "terminus": false,
+       "connections": [
+        "8"
+       ]
+      },
+      {
+       "id": "IDFM:71673",
+       "name": "Nation",
+       "short_name": "Nation",
+       "terminus": false,
+       "connections": [
+        "2",
+        "6",
+        "9"
+       ]
+      },
+      {
+       "id": "IDFM:71663",
+       "name": "Porte de Vincennes",
+       "short_name": "Porte de Vincennes",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71647",
+       "name": "Saint-Mandé",
+       "short_name": "Saint-Mandé",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71650",
+       "name": "Bérault",
+       "short_name": "Bérault",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71634",
+       "name": "Château de Vincennes",
+       "short_name": "Ch. de Vincennes",
+       "terminus": true,
+       "connections": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "id": "2",
+   "name": "Ligne 2",
+   "subtitle": "25 stations",
+   "station_count": 25,
+   "termini": [
+    "Porte Dauphine",
+    "Nation"
+   ],
+   "automatic": false,
+   "oldest_station_year": 1900,
+   "map_url": "https://funkyjcl.github.io/paris-metro-lines/maps/2.png",
+   "sections": [
+    {
+     "kind": "common",
+     "stations": [
+      {
+       "id": "IDFM:474152",
+       "name": "Porte Dauphine",
+       "short_name": "Porte Dauphine",
+       "terminus": true,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71315",
+       "name": "Victor Hugo",
+       "short_name": "Victor Hugo",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71347",
+       "name": "Charles De Gaulle-Étoile",
+       "short_name": "Étoile",
+       "terminus": false,
+       "connections": [
+        "1",
+        "6"
+       ]
+      },
+      {
+       "id": "IDFM:71367",
+       "name": "Ternes",
+       "short_name": "Ternes",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71376",
+       "name": "Courcelles",
+       "short_name": "Courcelles",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:73671",
+       "name": "Monceau",
+       "short_name": "Monceau",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71403",
+       "name": "Villiers",
+       "short_name": "Villiers",
+       "terminus": false,
+       "connections": [
+        "3"
+       ]
+      },
+      {
+       "id": "IDFM:71408",
+       "name": "Rome",
+       "short_name": "Rome",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71435",
+       "name": "Place de Clichy",
+       "short_name": "Place de Clichy",
+       "terminus": false,
+       "connections": [
+        "13"
+       ]
+      },
+      {
+       "id": "IDFM:71420",
+       "name": "Blanche",
+       "short_name": "Blanche",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71409",
+       "name": "Pigalle",
+       "short_name": "Pigalle",
+       "terminus": false,
+       "connections": [
+        "12"
+       ]
+      },
+      {
+       "id": "IDFM:71419",
+       "name": "Anvers",
+       "short_name": "Anvers",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71426",
+       "name": "Barbès-Rochechouart",
+       "short_name": "Barbès",
+       "terminus": false,
+       "connections": [
+        "4"
+       ]
+      },
+      {
+       "id": "IDFM:71434",
+       "name": "La Chapelle",
+       "short_name": "La Chapelle",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71961",
+       "name": "Stalingrad",
+       "short_name": "Stalingrad",
+       "terminus": false,
+       "connections": [
+        "5",
+        "7"
+       ]
+      },
+      {
+       "id": "IDFM:71940",
+       "name": "Jaurès",
+       "short_name": "Jaurès",
+       "terminus": false,
+       "connections": [
+        "5",
+        "7bis"
+       ]
+      },
+      {
+       "id": "IDFM:71893",
+       "name": "Colonel Fabien",
+       "short_name": "Colonel Fabien",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71853",
+       "name": "Belleville",
+       "short_name": "Belleville",
+       "terminus": false,
+       "connections": [
+        "11"
+       ]
+      },
+      {
+       "id": "IDFM:71834",
+       "name": "Couronnes",
+       "short_name": "Couronnes",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71815",
+       "name": "Ménilmontant",
+       "short_name": "Ménilmontant",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71787",
+       "name": "Père Lachaise",
+       "short_name": "Père Lachaise",
+       "terminus": false,
+       "connections": [
+        "3"
+       ]
+      },
+      {
+       "id": "IDFM:71751",
+       "name": "Philippe Auguste",
+       "short_name": "Philippe Auguste",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71728",
+       "name": "Alexandre Dumas",
+       "short_name": "Alexandre Dumas",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71697",
+       "name": "Avron",
+       "short_name": "Avron",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71673",
+       "name": "Nation",
+       "short_name": "Nation",
+       "terminus": true,
+       "connections": [
+        "1",
+        "6",
+        "9"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "id": "3",
+   "name": "Ligne 3",
+   "subtitle": "25 stations",
+   "station_count": 25,
+   "termini": [
+    "Gallieni",
+    "Pont de Levallois"
+   ],
+   "automatic": false,
+   "oldest_station_year": 1904,
+   "map_url": "https://funkyjcl.github.io/paris-metro-lines/maps/3.png",
+   "sections": [
+    {
+     "kind": "common",
+     "stations": [
+      {
+       "id": "IDFM:72057",
+       "name": "Pont de Levallois",
+       "short_name": "Pont de Levallois",
+       "terminus": true,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71519",
+       "name": "Anatole France",
+       "short_name": "Anatole France",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:73667",
+       "name": "Louise Michel",
+       "short_name": "Louise Michel",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71450",
+       "name": "Porte de Champerret",
+       "short_name": "Pte de Champerret",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71453",
+       "name": "Pereire-Levallois",
+       "short_name": "Pereire-Levallois",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71423",
+       "name": "Wagram",
+       "short_name": "Wagram",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71416",
+       "name": "Malesherbes",
+       "short_name": "Malesherbes",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71403",
+       "name": "Villiers",
+       "short_name": "Villiers",
+       "terminus": false,
+       "connections": [
+        "2"
+       ]
+      },
+      {
+       "id": "IDFM:73617",
+       "name": "Europe",
+       "short_name": "Europe",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71370",
+       "name": "Saint-Lazare",
+       "short_name": "Saint-Lazare",
+       "terminus": false,
+       "connections": [
+        "12",
+        "13",
+        "14"
+       ]
+      },
+      {
+       "id": "IDFM:482368",
+       "name": "Havre-Caumartin",
+       "short_name": "Havre-Caumartin",
+       "terminus": false,
+       "connections": [
+        "9"
+       ]
+      },
+      {
+       "id": "IDFM:71337",
+       "name": "Opéra",
+       "short_name": "Opéra",
+       "terminus": false,
+       "connections": [
+        "7",
+        "8"
+       ]
+      },
+      {
+       "id": "IDFM:71313",
+       "name": "Quatre Septembre",
+       "short_name": "Quatre Septembre",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:73635",
+       "name": "Bourse",
+       "short_name": "Bourse",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:73634",
+       "name": "Sentier",
+       "short_name": "Sentier",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:73636",
+       "name": "Réaumur Sébastopol",
+       "short_name": "Réaumur Sébastopol",
+       "terminus": false,
+       "connections": [
+        "4"
+       ]
+      },
+      {
+       "id": "IDFM:71293",
+       "name": "Arts et Métiers",
+       "short_name": "Arts et Métiers",
+       "terminus": false,
+       "connections": [
+        "11"
+       ]
+      },
+      {
+       "id": "IDFM:71296",
+       "name": "Temple",
+       "short_name": "Temple",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71311",
+       "name": "République",
+       "short_name": "République",
+       "terminus": false,
+       "connections": [
+        "5",
+        "8",
+        "9",
+        "11"
+       ]
+      },
+      {
+       "id": "IDFM:71801",
+       "name": "Parmentier",
+       "short_name": "Parmentier",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71795",
+       "name": "Rue Saint-Maur",
+       "short_name": "Rue Saint-Maur",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71787",
+       "name": "Père Lachaise",
+       "short_name": "Père Lachaise",
+       "terminus": false,
+       "connections": [
+        "2"
+       ]
+      },
+      {
+       "id": "IDFM:71808",
+       "name": "Gambetta",
+       "short_name": "Gambetta",
+       "terminus": false,
+       "connections": [
+        "3bis"
+       ]
+      },
+      {
+       "id": "IDFM:71799",
+       "name": "Porte de Bagnolet",
+       "short_name": "Porte de Bagnolet",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71817",
+       "name": "Gallieni",
+       "short_name": "Gallieni",
+       "terminus": true,
+       "connections": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "id": "3bis",
+   "name": "Ligne 3bis",
+   "subtitle": "4 stations",
+   "station_count": 4,
+   "termini": [
+    "Gambetta",
+    "Porte des Lilas"
+   ],
+   "automatic": false,
+   "oldest_station_year": 1921,
+   "map_url": "https://funkyjcl.github.io/paris-metro-lines/maps/3bis.png",
+   "sections": [
+    {
+     "kind": "common",
+     "stations": [
+      {
+       "id": "IDFM:71889",
+       "name": "Porte des Lilas",
+       "short_name": "Porte des Lilas",
+       "terminus": true,
+       "connections": [
+        "11"
+       ]
+      },
+      {
+       "id": "IDFM:71860",
+       "name": "Saint-Fargeau",
+       "short_name": "Saint-Fargeau",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71828",
+       "name": "Pelleport",
+       "short_name": "Pelleport",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71808",
+       "name": "Gambetta",
+       "short_name": "Gambetta",
+       "terminus": true,
+       "connections": [
+        "3"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "id": "4",
+   "name": "Ligne 4",
+   "subtitle": "29 stations · automatique",
+   "station_count": 29,
+   "termini": [
+    "Porte de Clignancourt",
+    "Bagneux–Lucie Aubrac"
+   ],
+   "automatic": true,
+   "oldest_station_year": 1908,
+   "map_url": "https://funkyjcl.github.io/paris-metro-lines/maps/4.png",
+   "sections": [
+    {
+     "kind": "common",
+     "stations": [
+      {
+       "id": "IDFM:478883",
+       "name": "Porte de Clignancourt",
+       "short_name": "Clignancourt",
+       "terminus": true,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71556",
+       "name": "Simplon",
+       "short_name": "Simplon",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71511",
+       "name": "Marcadet-Poissonniers",
+       "short_name": "Marcadet",
+       "terminus": false,
+       "connections": [
+        "12"
+       ]
+      },
+      {
+       "id": "IDFM:71469",
+       "name": "Château Rouge",
+       "short_name": "Château Rouge",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71426",
+       "name": "Barbès-Rochechouart",
+       "short_name": "Barbès",
+       "terminus": false,
+       "connections": [
+        "2"
+       ]
+      },
+      {
+       "id": "IDFM:71410",
+       "name": "Gare du Nord",
+       "short_name": "Gare du Nord",
+       "terminus": false,
+       "connections": [
+        "5"
+       ]
+      },
+      {
+       "id": "IDFM:71359",
+       "name": "Gare de l’Est",
+       "short_name": "Gare de l’Est",
+       "terminus": false,
+       "connections": [
+        "5",
+        "7"
+       ]
+      },
+      {
+       "id": "IDFM:71333",
+       "name": "Château d’Eau",
+       "short_name": "Château d’Eau",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:73633",
+       "name": "Strasbourg-Saint-Denis",
+       "short_name": "Strasbourg",
+       "terminus": false,
+       "connections": [
+        "8",
+        "9"
+       ]
+      },
+      {
+       "id": "IDFM:73636",
+       "name": "Réaumur Sébastopol",
+       "short_name": "Réaumur Sébastopol",
+       "terminus": false,
+       "connections": [
+        "3"
+       ]
+      },
+      {
+       "id": "IDFM:479068",
+       "name": "Étienne Marcel",
+       "short_name": "Étienne Marcel",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:73794",
+       "name": "Les Halles",
+       "short_name": "Les Halles",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71264",
+       "name": "Châtelet",
+       "short_name": "Châtelet",
+       "terminus": false,
+       "connections": [
+        "1",
+        "7",
+        "11",
+        "14"
+       ]
+      },
+      {
+       "id": "IDFM:71223",
+       "name": "Cité",
+       "short_name": "Cité",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:73620",
+       "name": "Saint-Michel",
+       "short_name": "Saint-Michel",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:73618",
+       "name": "Odéon",
+       "short_name": "Odéon",
+       "terminus": false,
+       "connections": [
+        "10"
+       ]
+      },
+      {
+       "id": "IDFM:71216",
+       "name": "Saint-Germain-des-Prés",
+       "short_name": "St-Germain",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71202",
+       "name": "Saint-Sulpice",
+       "short_name": "Saint-Sulpice",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71184",
+       "name": "Saint-Placide",
+       "short_name": "Saint-Placide",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71139",
+       "name": "Montparnasse-Bienvenüe",
+       "short_name": "Montparnasse",
+       "terminus": false,
+       "connections": [
+        "6",
+        "12",
+        "13"
+       ]
+      },
+      {
+       "id": "IDFM:71117",
+       "name": "Vavin",
+       "short_name": "Vavin",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71088",
+       "name": "Raspail",
+       "short_name": "Raspail",
+       "terminus": false,
+       "connections": [
+        "6"
+       ]
+      },
+      {
+       "id": "IDFM:71056",
+       "name": "Denfert-Rochereau",
+       "short_name": "Denfert-Rochereau",
+       "terminus": false,
+       "connections": [
+        "6"
+       ]
+      },
+      {
+       "id": "IDFM:73653",
+       "name": "Mouton-Duvernet",
+       "short_name": "Mouton-Duvernet",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71030",
+       "name": "Alésia",
+       "short_name": "Alésia",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:70657",
+       "name": "Porte d’Orléans",
+       "short_name": "Porte d’Orléans",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:70586",
+       "name": "Mairie de Montrouge",
+       "short_name": "Mairie Montrouge",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:70441",
+       "name": "Barbara",
+       "short_name": "Barbara",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:483315",
+       "name": "Bagneux–Lucie Aubrac",
+       "short_name": "Bagneux",
+       "terminus": true,
+       "connections": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "id": "5",
+   "name": "Ligne 5",
+   "subtitle": "22 stations",
+   "station_count": 22,
+   "termini": [
+    "Place d’Italie",
+    "Bobigny Pablo Picasso"
+   ],
+   "automatic": false,
+   "oldest_station_year": 1906,
+   "map_url": "https://funkyjcl.github.io/paris-metro-lines/maps/5.png",
+   "sections": [
+    {
+     "kind": "common",
+     "stations": [
+      {
+       "id": "IDFM:72486",
+       "name": "Bobigny Pablo Picasso",
+       "short_name": "Bobigny–Picasso",
+       "terminus": true,
+       "connections": []
+      },
+      {
+       "id": "IDFM:72039",
+       "name": "Bobigny-Pantin–Raymond Queneau",
+       "short_name": "Bobigny-Pantin",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:72024",
+       "name": "Église de Pantin",
+       "short_name": "Église de Pantin",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:72004",
+       "name": "Hoche",
+       "short_name": "Hoche",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71989",
+       "name": "Porte de Pantin",
+       "short_name": "Porte de Pantin",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71972",
+       "name": "Ourcq",
+       "short_name": "Ourcq",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71957",
+       "name": "Laumière",
+       "short_name": "Laumière",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71940",
+       "name": "Jaurès",
+       "short_name": "Jaurès",
+       "terminus": false,
+       "connections": [
+        "2",
+        "7bis"
+       ]
+      },
+      {
+       "id": "IDFM:71961",
+       "name": "Stalingrad",
+       "short_name": "Stalingrad",
+       "terminus": false,
+       "connections": [
+        "2",
+        "7"
+       ]
+      },
+      {
+       "id": "IDFM:71410",
+       "name": "Gare du Nord",
+       "short_name": "Gare du Nord",
+       "terminus": false,
+       "connections": [
+        "4"
+       ]
+      },
+      {
+       "id": "IDFM:71359",
+       "name": "Gare de l’Est",
+       "short_name": "Gare de l’Est",
+       "terminus": false,
+       "connections": [
+        "4",
+        "7"
+       ]
+      },
+      {
+       "id": "IDFM:71322",
+       "name": "Jacques Bonsergent",
+       "short_name": "Jacques Bonsergent",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71311",
+       "name": "République",
+       "short_name": "République",
+       "terminus": false,
+       "connections": [
+        "3",
+        "8",
+        "9",
+        "11"
+       ]
+      },
+      {
+       "id": "IDFM:71803",
+       "name": "Oberkampf",
+       "short_name": "Oberkampf",
+       "terminus": false,
+       "connections": [
+        "9"
+       ]
+      },
+      {
+       "id": "IDFM:73648",
+       "name": "Richard Lenoir",
+       "short_name": "Richard Lenoir",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:73621",
+       "name": "Bréguet-Sabin",
+       "short_name": "Bréguet-Sabin",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:463564",
+       "name": "Bastille",
+       "short_name": "Bastille",
+       "terminus": false,
+       "connections": [
+        "1",
+        "8"
+       ]
+      },
+      {
+       "id": "IDFM:71637",
+       "name": "Quai de la Rapée",
+       "short_name": "Quai de la Rapée",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71135",
+       "name": "Gare d’Austerlitz",
+       "short_name": "Gare d’Austerlitz",
+       "terminus": false,
+       "connections": [
+        "10"
+       ]
+      },
+      {
+       "id": "IDFM:71092",
+       "name": "Saint-Marcel",
+       "short_name": "Saint-Marcel",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71063",
+       "name": "Campo Formio",
+       "short_name": "Campo Formio",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71033",
+       "name": "Place d’Italie",
+       "short_name": "Place d’Italie",
+       "terminus": true,
+       "connections": [
+        "6",
+        "7"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "id": "6",
+   "name": "Ligne 6",
+   "subtitle": "28 stations",
+   "station_count": 28,
+   "termini": [
+    "Charles De Gaulle-Étoile",
+    "Nation"
+   ],
+   "automatic": false,
+   "oldest_station_year": 1900,
+   "map_url": "https://funkyjcl.github.io/paris-metro-lines/maps/6.png",
+   "sections": [
+    {
+     "kind": "common",
+     "stations": [
+      {
+       "id": "IDFM:71347",
+       "name": "Charles De Gaulle-Étoile",
+       "short_name": "Étoile",
+       "terminus": true,
+       "connections": [
+        "1",
+        "2"
+       ]
+      },
+      {
+       "id": "IDFM:73656",
+       "name": "Kléber",
+       "short_name": "Kléber",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71301",
+       "name": "Boissière",
+       "short_name": "Boissière",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71285",
+       "name": "Trocadéro",
+       "short_name": "Trocadéro",
+       "terminus": false,
+       "connections": [
+        "9"
+       ]
+      },
+      {
+       "id": "IDFM:71237",
+       "name": "Passy",
+       "short_name": "Passy",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:473829",
+       "name": "Bir-Hakeim",
+       "short_name": "Bir-Hakeim",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71197",
+       "name": "Dupleix",
+       "short_name": "Dupleix",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71199",
+       "name": "La Motte Picquet-Grenelle",
+       "short_name": "La Motte-Picquet",
+       "terminus": false,
+       "connections": [
+        "8",
+        "10"
+       ]
+      },
+      {
+       "id": "IDFM:71167",
+       "name": "Cambronne",
+       "short_name": "Cambronne",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71144",
+       "name": "Sèvres-Lecourbe",
+       "short_name": "Sèvres-Lecourbe",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71125",
+       "name": "Pasteur",
+       "short_name": "Pasteur",
+       "terminus": false,
+       "connections": [
+        "12"
+       ]
+      },
+      {
+       "id": "IDFM:71139",
+       "name": "Montparnasse-Bienvenüe",
+       "short_name": "Montparnasse",
+       "terminus": false,
+       "connections": [
+        "4",
+        "12",
+        "13"
+       ]
+      },
+      {
+       "id": "IDFM:71108",
+       "name": "Edgar Quinet",
+       "short_name": "Edgar Quinet",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71088",
+       "name": "Raspail",
+       "short_name": "Raspail",
+       "terminus": false,
+       "connections": [
+        "4"
+       ]
+      },
+      {
+       "id": "IDFM:71056",
+       "name": "Denfert-Rochereau",
+       "short_name": "Denfert-Rochereau",
+       "terminus": false,
+       "connections": [
+        "4"
+       ]
+      },
+      {
+       "id": "IDFM:71041",
+       "name": "Saint-Jacques",
+       "short_name": "Saint-Jacques",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71026",
+       "name": "Glacière",
+       "short_name": "Glacière",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71013",
+       "name": "Corvisart",
+       "short_name": "Corvisart",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71033",
+       "name": "Place d’Italie",
+       "short_name": "Place d’Italie",
+       "terminus": false,
+       "connections": [
+        "5",
+        "7"
+       ]
+      },
+      {
+       "id": "IDFM:71043",
+       "name": "Nationale",
+       "short_name": "Nationale",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:73651",
+       "name": "Chevaleret",
+       "short_name": "Chevaleret",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71597",
+       "name": "Quai de la Gare",
+       "short_name": "Quai de la Gare",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71607",
+       "name": "Bercy",
+       "short_name": "Bercy",
+       "terminus": false,
+       "connections": [
+        "14"
+       ]
+      },
+      {
+       "id": "IDFM:71606",
+       "name": "Dugommier",
+       "short_name": "Dugommier",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71614",
+       "name": "Daumesnil",
+       "short_name": "Daumesnil",
+       "terminus": false,
+       "connections": [
+        "8"
+       ]
+      },
+      {
+       "id": "IDFM:73650",
+       "name": "Bel-Air",
+       "short_name": "Bel-Air",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71639",
+       "name": "Picpus",
+       "short_name": "Picpus",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71673",
+       "name": "Nation",
+       "short_name": "Nation",
+       "terminus": true,
+       "connections": [
+        "1",
+        "2",
+        "9"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "id": "7",
+   "name": "Ligne 7",
+   "subtitle": "38 stations · 2 branches",
+   "station_count": 38,
+   "termini": [
+    "Villejuif–Louis Aragon",
+    "Mairie d’Ivry",
+    "La Courneuve 8 Mai 1945"
+   ],
+   "automatic": false,
+   "oldest_station_year": 1910,
+   "map_url": "https://funkyjcl.github.io/paris-metro-lines/maps/7.png",
+   "sections": [
+    {
+     "kind": "common",
+     "stations": [
+      {
+       "id": "IDFM:73696",
+       "name": "La Courneuve 8 Mai 1945",
+       "short_name": "La Courneuve",
+       "terminus": true,
+       "connections": []
+      },
+      {
+       "id": "IDFM:73695",
+       "name": "Fort d’Aubervilliers",
+       "short_name": "Fort Aubervilliers",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:72460",
+       "name": "Aubervilliers Pantin–Quatre Chemins",
+       "short_name": "Quatre Chemins",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:72430",
+       "name": "Porte de la Villette",
+       "short_name": "Pte de la Villette",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:72031",
+       "name": "Corentin Cariou",
+       "short_name": "Corentin Cariou",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:72013",
+       "name": "Crimée",
+       "short_name": "Crimée",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71977",
+       "name": "Riquet",
+       "short_name": "Riquet",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71961",
+       "name": "Stalingrad",
+       "short_name": "Stalingrad",
+       "terminus": false,
+       "connections": [
+        "2",
+        "5"
+       ]
+      },
+      {
+       "id": "IDFM:71407",
+       "name": "Louis Blanc",
+       "short_name": "Louis Blanc",
+       "terminus": false,
+       "connections": [
+        "7bis"
+       ]
+      },
+      {
+       "id": "IDFM:474149",
+       "name": "Château-Landon",
+       "short_name": "Château-Landon",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71359",
+       "name": "Gare de l’Est",
+       "short_name": "Gare de l’Est",
+       "terminus": false,
+       "connections": [
+        "4",
+        "5"
+       ]
+      },
+      {
+       "id": "IDFM:71363",
+       "name": "Poissonnière",
+       "short_name": "Poissonnière",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71351",
+       "name": "Cadet",
+       "short_name": "Cadet",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:478885",
+       "name": "Le Peletier",
+       "short_name": "Le Peletier",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:73689",
+       "name": "Chaussée d’Antin–La Fayette",
+       "short_name": "Chaussée d’Antin",
+       "terminus": false,
+       "connections": [
+        "9"
+       ]
+      },
+      {
+       "id": "IDFM:71337",
+       "name": "Opéra",
+       "short_name": "Opéra",
+       "terminus": false,
+       "connections": [
+        "3",
+        "8"
+       ]
+      },
+      {
+       "id": "IDFM:73788",
+       "name": "Pyramides",
+       "short_name": "Pyramides",
+       "terminus": false,
+       "connections": [
+        "14"
+       ]
+      },
+      {
+       "id": "IDFM:71297",
+       "name": "Palais Royal–Musée du Louvre",
+       "short_name": "Palais Royal",
+       "terminus": false,
+       "connections": [
+        "1"
+       ]
+      },
+      {
+       "id": "IDFM:71253",
+       "name": "Pont Neuf",
+       "short_name": "Pont Neuf",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71264",
+       "name": "Châtelet",
+       "short_name": "Châtelet",
+       "terminus": false,
+       "connections": [
+        "1",
+        "4",
+        "11",
+        "14"
+       ]
+      },
+      {
+       "id": "IDFM:71217",
+       "name": "Pont Marie",
+       "short_name": "Pont Marie",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71201",
+       "name": "Sully-Morland",
+       "short_name": "Sully-Morland",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71148",
+       "name": "Jussieu",
+       "short_name": "Jussieu",
+       "terminus": false,
+       "connections": [
+        "10"
+       ]
+      },
+      {
+       "id": "IDFM:71133",
+       "name": "Place Monge",
+       "short_name": "Place Monge",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71100",
+       "name": "Censier-Daubenton",
+       "short_name": "Censier-Daubenton",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71076",
+       "name": "Les Gobelins",
+       "short_name": "Les Gobelins",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71033",
+       "name": "Place d’Italie",
+       "short_name": "Place d’Italie",
+       "terminus": false,
+       "connections": [
+        "5",
+        "6"
+       ]
+      },
+      {
+       "id": "IDFM:71001",
+       "name": "Tolbiac",
+       "short_name": "Tolbiac",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:70645",
+       "name": "Maison Blanche",
+       "short_name": "Maison Blanche",
+       "terminus": false,
+       "connections": [
+        "14"
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "fork",
+     "branches": [
+      {
+       "towards": "Mairie d’Ivry",
+       "stations": [
+        {
+         "id": "IDFM:70596",
+         "name": "Porte d’Italie",
+         "short_name": "Porte d’Italie",
+         "terminus": false,
+         "connections": []
+        },
+        {
+         "id": "IDFM:70604",
+         "name": "Porte de Choisy",
+         "short_name": "Porte de Choisy",
+         "terminus": false,
+         "connections": []
+        },
+        {
+         "id": "IDFM:70636",
+         "name": "Porte d’Ivry",
+         "short_name": "Porte d’Ivry",
+         "terminus": false,
+         "connections": []
+        },
+        {
+         "id": "IDFM:70537",
+         "name": "Pierre et Marie Curie",
+         "short_name": "P. et M. Curie",
+         "terminus": false,
+         "connections": []
+        },
+        {
+         "id": "IDFM:70488",
+         "name": "Mairie d’Ivry",
+         "short_name": "Mairie d’Ivry",
+         "terminus": true,
+         "connections": []
+        }
+       ]
+      },
+      {
+       "towards": "Villejuif–Louis Aragon",
+       "stations": [
+        {
+         "id": "IDFM:70452",
+         "name": "Le Kremlin-Bicêtre",
+         "short_name": "Le Kremlin-Bicêtre",
+         "terminus": false,
+         "connections": []
+        },
+        {
+         "id": "IDFM:70375",
+         "name": "Villejuif–Léo Lagrange",
+         "short_name": "Léo Lagrange",
+         "terminus": false,
+         "connections": []
+        },
+        {
+         "id": "IDFM:70248",
+         "name": "Villejuif Paul Vaillant-Couturier",
+         "short_name": "Vaillant-Couturier",
+         "terminus": false,
+         "connections": []
+        },
+        {
+         "id": "IDFM:70143",
+         "name": "Villejuif–Louis Aragon",
+         "short_name": "Louis Aragon",
+         "terminus": true,
+         "connections": []
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "trunk": [
+    "La Courneuve 8 Mai 1945",
+    "Fort d’Aubervilliers",
+    "Aubervilliers Pantin–Quatre Chemins",
+    "Porte de la Villette",
+    "Corentin Cariou",
+    "Crimée",
+    "Riquet",
+    "Stalingrad",
+    "Louis Blanc",
+    "Château-Landon",
+    "Gare de l’Est",
+    "Poissonnière",
+    "Cadet",
+    "Le Peletier",
+    "Chaussée d’Antin–La Fayette",
+    "Opéra",
+    "Pyramides",
+    "Palais Royal–Musée du Louvre",
+    "Pont Neuf",
+    "Châtelet",
+    "Pont Marie",
+    "Sully-Morland",
+    "Jussieu",
+    "Place Monge",
+    "Censier-Daubenton",
+    "Les Gobelins",
+    "Place d’Italie",
+    "Tolbiac",
+    "Maison Blanche"
+   ],
+   "branches": [
+    {
+     "label": "Mairie d’Ivry",
+     "stations": [
+      "Porte d’Italie",
+      "Porte de Choisy",
+      "Porte d’Ivry",
+      "Pierre et Marie Curie",
+      "Mairie d’Ivry"
+     ]
+    },
+    {
+     "label": "Villejuif–Louis Aragon",
+     "stations": [
+      "Le Kremlin-Bicêtre",
+      "Villejuif–Léo Lagrange",
+      "Villejuif Paul Vaillant-Couturier",
+      "Villejuif–Louis Aragon"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "id": "7bis",
+   "name": "Ligne 7bis",
+   "subtitle": "8 stations · boucle à sens unique",
+   "station_count": 8,
+   "termini": [
+    "Louis Blanc",
+    "Pré Saint-Gervais"
+   ],
+   "automatic": false,
+   "oldest_station_year": 1911,
+   "map_url": "https://funkyjcl.github.io/paris-metro-lines/maps/7bis.png",
+   "sections": [
+    {
+     "kind": "common",
+     "stations": [
+      {
+       "id": "IDFM:71407",
+       "name": "Louis Blanc",
+       "short_name": "Louis Blanc",
+       "terminus": true,
+       "connections": [
+        "7"
+       ]
+      },
+      {
+       "id": "IDFM:71940",
+       "name": "Jaurès",
+       "short_name": "Jaurès",
+       "terminus": false,
+       "connections": [
+        "2",
+        "5"
+       ]
+      },
+      {
+       "id": "IDFM:71920",
+       "name": "Bolivar",
+       "short_name": "Bolivar",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71900",
+       "name": "Buttes-Chaumont",
+       "short_name": "Buttes-Chaumont",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71906",
+       "name": "Botzaris",
+       "short_name": "Botzaris",
+       "terminus": false,
+       "connections": []
+      }
+     ]
+    },
+    {
+     "kind": "loop",
+     "branches": [
+      {
+       "towards": "Pré Saint-Gervais",
+       "stations": [
+        {
+         "id": "IDFM:71885",
+         "name": "Place des Fêtes",
+         "short_name": "Place des Fêtes",
+         "terminus": false,
+         "connections": [
+          "11"
+         ]
+        }
+       ]
+      },
+      {
+       "towards": "Louis Blanc",
+       "stations": [
+        {
+         "id": "IDFM:71930",
+         "name": "Danube",
+         "short_name": "Danube",
+         "terminus": false,
+         "connections": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "common",
+     "stations": [
+      {
+       "id": "IDFM:71911",
+       "name": "Pré Saint-Gervais",
+       "short_name": "Pré Saint-Gervais",
+       "terminus": true,
+       "connections": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "id": "8",
+   "name": "Ligne 8",
+   "subtitle": "38 stations",
+   "station_count": 38,
+   "termini": [
+    "Créteil–Pointe du Lac",
+    "Balard"
+   ],
+   "automatic": false,
+   "oldest_station_year": 1913,
+   "map_url": "https://funkyjcl.github.io/paris-metro-lines/maps/8.png",
+   "sections": [
+    {
+     "kind": "common",
+     "stations": [
+      {
+       "id": "IDFM:71073",
+       "name": "Balard",
+       "short_name": "Balard",
+       "terminus": true,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71086",
+       "name": "Lourmel",
+       "short_name": "Lourmel",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:412992",
+       "name": "Boucicaut",
+       "short_name": "Boucicaut",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71137",
+       "name": "Félix Faure",
+       "short_name": "Félix Faure",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71132",
+       "name": "Commerce",
+       "short_name": "Commerce",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71199",
+       "name": "La Motte Picquet-Grenelle",
+       "short_name": "La Motte-Picquet",
+       "terminus": false,
+       "connections": [
+        "6",
+        "10"
+       ]
+      },
+      {
+       "id": "IDFM:71224",
+       "name": "École Militaire",
+       "short_name": "École Militaire",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71242",
+       "name": "La Tour Maubourg",
+       "short_name": "La Tour Maubourg",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71274",
+       "name": "Invalides",
+       "short_name": "Invalides",
+       "terminus": false,
+       "connections": [
+        "13"
+       ]
+      },
+      {
+       "id": "IDFM:71298",
+       "name": "Concorde",
+       "short_name": "Concorde",
+       "terminus": false,
+       "connections": [
+        "1",
+        "12"
+       ]
+      },
+      {
+       "id": "IDFM:71324",
+       "name": "Madeleine",
+       "short_name": "Madeleine",
+       "terminus": false,
+       "connections": [
+        "12",
+        "14"
+       ]
+      },
+      {
+       "id": "IDFM:71337",
+       "name": "Opéra",
+       "short_name": "Opéra",
+       "terminus": false,
+       "connections": [
+        "3",
+        "7"
+       ]
+      },
+      {
+       "id": "IDFM:71330",
+       "name": "Richelieu-Drouot",
+       "short_name": "Richelieu-Drouot",
+       "terminus": false,
+       "connections": [
+        "9"
+       ]
+      },
+      {
+       "id": "IDFM:71326",
+       "name": "Grands Boulevards",
+       "short_name": "Grands Boulevards",
+       "terminus": false,
+       "connections": [
+        "9"
+       ]
+      },
+      {
+       "id": "IDFM:71320",
+       "name": "Bonne Nouvelle",
+       "short_name": "Bonne Nouvelle",
+       "terminus": false,
+       "connections": [
+        "9"
+       ]
+      },
+      {
+       "id": "IDFM:73633",
+       "name": "Strasbourg-Saint-Denis",
+       "short_name": "Strasbourg",
+       "terminus": false,
+       "connections": [
+        "4",
+        "9"
+       ]
+      },
+      {
+       "id": "IDFM:71311",
+       "name": "République",
+       "short_name": "République",
+       "terminus": false,
+       "connections": [
+        "3",
+        "5",
+        "9",
+        "11"
+       ]
+      },
+      {
+       "id": "IDFM:71277",
+       "name": "Filles du Calvaire",
+       "short_name": "Filles du Calvaire",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71777",
+       "name": "Saint-Sébastien-Froissart",
+       "short_name": "St-Sébastien",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:73622",
+       "name": "Chemin Vert",
+       "short_name": "Chemin Vert",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:463564",
+       "name": "Bastille",
+       "short_name": "Bastille",
+       "terminus": false,
+       "connections": [
+        "1",
+        "5"
+       ]
+      },
+      {
+       "id": "IDFM:71693",
+       "name": "Ledru Rollin",
+       "short_name": "Ledru Rollin",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:74001",
+       "name": "Faidherbe Chaligny",
+       "short_name": "Faidherbe Chaligny",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71654",
+       "name": "Reuilly-Diderot",
+       "short_name": "Reuilly-Diderot",
+       "terminus": false,
+       "connections": [
+        "1"
+       ]
+      },
+      {
+       "id": "IDFM:71631",
+       "name": "Montgallet",
+       "short_name": "Montgallet",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71614",
+       "name": "Daumesnil",
+       "short_name": "Daumesnil",
+       "terminus": false,
+       "connections": [
+        "6"
+       ]
+      },
+      {
+       "id": "IDFM:71595",
+       "name": "Michel Bizot",
+       "short_name": "Michel Bizot",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71591",
+       "name": "Porte Dorée",
+       "short_name": "Porte Dorée",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71579",
+       "name": "Porte de Charenton",
+       "short_name": "Porte de Charenton",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71558",
+       "name": "Liberté",
+       "short_name": "Liberté",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:70648",
+       "name": "Charenton-Écoles",
+       "short_name": "Charenton-Écoles",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:70522",
+       "name": "École Vétérinaire de Maisons-Alfort",
+       "short_name": "École Vétérinaire",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:70426",
+       "name": "Maisons-Alfort-Stade",
+       "short_name": "M.-Alfort–Stade",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:70358",
+       "name": "Maisons-Alfort-Les Juilliottes",
+       "short_name": "Les Juilliottes",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:70269",
+       "name": "Créteil–L’Échat",
+       "short_name": "Créteil–L’Échat",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:70172",
+       "name": "Créteil-Université",
+       "short_name": "Créteil-Université",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:70021",
+       "name": "Créteil–Préfecture",
+       "short_name": "Créteil–Préfecture",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:69884",
+       "name": "Créteil–Pointe du Lac",
+       "short_name": "Pointe du Lac",
+       "terminus": true,
+       "connections": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "id": "9",
+   "name": "Ligne 9",
+   "subtitle": "37 stations",
+   "station_count": 37,
+   "termini": [
+    "Pont de Sèvres",
+    "Mairie de Montreuil"
+   ],
+   "automatic": false,
+   "oldest_station_year": 1922,
+   "map_url": "https://funkyjcl.github.io/paris-metro-lines/maps/9.png",
+   "sections": [
+    {
+     "kind": "common",
+     "stations": [
+      {
+       "id": "IDFM:70698",
+       "name": "Pont de Sèvres",
+       "short_name": "Pont de Sèvres",
+       "terminus": true,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71034",
+       "name": "Billancourt",
+       "short_name": "Billancourt",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71054",
+       "name": "Marcel Sembat",
+       "short_name": "Marcel Sembat",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71084",
+       "name": "Porte de Saint-Cloud",
+       "short_name": "Pte de St-Cloud",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71124",
+       "name": "Exelmans",
+       "short_name": "Exelmans",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:73658",
+       "name": "Michel Ange-Molitor",
+       "short_name": "M.-Ange–Molitor",
+       "terminus": false,
+       "connections": [
+        "10"
+       ]
+      },
+      {
+       "id": "IDFM:71206",
+       "name": "Michel Ange-Auteuil",
+       "short_name": "M.-Ange–Auteuil",
+       "terminus": false,
+       "connections": [
+        "10"
+       ]
+      },
+      {
+       "id": "IDFM:73657",
+       "name": "Jasmin",
+       "short_name": "Jasmin",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71243",
+       "name": "Ranelagh",
+       "short_name": "Ranelagh",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:474150",
+       "name": "La Muette",
+       "short_name": "La Muette",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71292",
+       "name": "Rue de la Pompe",
+       "short_name": "Rue de la Pompe",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71285",
+       "name": "Trocadéro",
+       "short_name": "Trocadéro",
+       "terminus": false,
+       "connections": [
+        "6"
+       ]
+      },
+      {
+       "id": "IDFM:71294",
+       "name": "Iéna",
+       "short_name": "Iéna",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71290",
+       "name": "Alma-Marceau",
+       "short_name": "Alma-Marceau",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71318",
+       "name": "Franklin D. Roosevelt",
+       "short_name": "F. D. Roosevelt",
+       "terminus": false,
+       "connections": [
+        "1"
+       ]
+      },
+      {
+       "id": "IDFM:71334",
+       "name": "Saint-Philippe du Roule",
+       "short_name": "St-Philippe Roule",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71346",
+       "name": "Miromesnil",
+       "short_name": "Miromesnil",
+       "terminus": false,
+       "connections": [
+        "13"
+       ]
+      },
+      {
+       "id": "IDFM:73690",
+       "name": "Saint-Augustin",
+       "short_name": "Saint-Augustin",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:482368",
+       "name": "Havre-Caumartin",
+       "short_name": "Havre-Caumartin",
+       "terminus": false,
+       "connections": [
+        "3"
+       ]
+      },
+      {
+       "id": "IDFM:73689",
+       "name": "Chaussée d’Antin–La Fayette",
+       "short_name": "Chaussée d’Antin",
+       "terminus": false,
+       "connections": [
+        "7"
+       ]
+      },
+      {
+       "id": "IDFM:71330",
+       "name": "Richelieu-Drouot",
+       "short_name": "Richelieu-Drouot",
+       "terminus": false,
+       "connections": [
+        "8"
+       ]
+      },
+      {
+       "id": "IDFM:71326",
+       "name": "Grands Boulevards",
+       "short_name": "Grands Boulevards",
+       "terminus": false,
+       "connections": [
+        "8"
+       ]
+      },
+      {
+       "id": "IDFM:71320",
+       "name": "Bonne Nouvelle",
+       "short_name": "Bonne Nouvelle",
+       "terminus": false,
+       "connections": [
+        "8"
+       ]
+      },
+      {
+       "id": "IDFM:73633",
+       "name": "Strasbourg-Saint-Denis",
+       "short_name": "Strasbourg",
+       "terminus": false,
+       "connections": [
+        "4",
+        "8"
+       ]
+      },
+      {
+       "id": "IDFM:71311",
+       "name": "République",
+       "short_name": "République",
+       "terminus": false,
+       "connections": [
+        "3",
+        "5",
+        "8",
+        "11"
+       ]
+      },
+      {
+       "id": "IDFM:71803",
+       "name": "Oberkampf",
+       "short_name": "Oberkampf",
+       "terminus": false,
+       "connections": [
+        "5"
+       ]
+      },
+      {
+       "id": "IDFM:71781",
+       "name": "Saint-Ambroise",
+       "short_name": "Saint-Ambroise",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71750",
+       "name": "Voltaire",
+       "short_name": "Voltaire",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:73647",
+       "name": "Charonne",
+       "short_name": "Charonne",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71694",
+       "name": "Rue des Boulets",
+       "short_name": "Rue des Boulets",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71673",
+       "name": "Nation",
+       "short_name": "Nation",
+       "terminus": false,
+       "connections": [
+        "1",
+        "2",
+        "6"
+       ]
+      },
+      {
+       "id": "IDFM:479928",
+       "name": "Buzenval",
+       "short_name": "Buzenval",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71703",
+       "name": "Maraîchers",
+       "short_name": "Maraîchers",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71710",
+       "name": "Porte de Montreuil",
+       "short_name": "Porte de Montreuil",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71725",
+       "name": "Robespierre",
+       "short_name": "Robespierre",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71756",
+       "name": "Croix de Chavaux",
+       "short_name": "Croix de Chavaux",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71785",
+       "name": "Mairie de Montreuil",
+       "short_name": "Mairie Montreuil",
+       "terminus": true,
+       "connections": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "id": "10",
+   "name": "Ligne 10",
+   "subtitle": "23 stations · boucle à sens unique",
+   "station_count": 23,
+   "termini": [
+    "Boulogne–Pont de Saint-Cloud",
+    "Gare d’Austerlitz"
+   ],
+   "automatic": false,
+   "oldest_station_year": 1913,
+   "map_url": "https://funkyjcl.github.io/paris-metro-lines/maps/10.png",
+   "sections": [
+    {
+     "kind": "common",
+     "stations": [
+      {
+       "id": "IDFM:70721",
+       "name": "Boulogne–Pont de Saint-Cloud",
+       "short_name": "Pont de St-Cloud",
+       "terminus": true,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71147",
+       "name": "Boulogne–Jean Jaurès",
+       "short_name": "Jean Jaurès",
+       "terminus": false,
+       "connections": []
+      }
+     ]
+    },
+    {
+     "kind": "loop",
+     "branches": [
+      {
+       "towards": "Boulogne–Pont de Saint-Cloud",
+       "stations": [
+        {
+         "id": "IDFM:71169",
+         "name": "Porte d’Auteuil",
+         "short_name": "Porte d’Auteuil",
+         "terminus": false,
+         "connections": []
+        },
+        {
+         "id": "IDFM:71206",
+         "name": "Michel Ange-Auteuil",
+         "short_name": "M.-Ange–Auteuil",
+         "terminus": false,
+         "connections": [
+          "9"
+         ]
+        },
+        {
+         "id": "IDFM:71166",
+         "name": "Église d’Auteuil",
+         "short_name": "Église d’Auteuil",
+         "terminus": false,
+         "connections": []
+        }
+       ]
+      },
+      {
+       "towards": "Gare d’Austerlitz",
+       "stations": [
+        {
+         "id": "IDFM:73658",
+         "name": "Michel Ange-Molitor",
+         "short_name": "M.-Ange–Molitor",
+         "terminus": false,
+         "connections": [
+          "9"
+         ]
+        },
+        {
+         "id": "IDFM:71141",
+         "name": "Chardon Lagache",
+         "short_name": "Chardon Lagache",
+         "terminus": false,
+         "connections": []
+        },
+        {
+         "id": "IDFM:71162",
+         "name": "Mirabeau",
+         "short_name": "Mirabeau",
+         "terminus": false,
+         "connections": []
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kind": "common",
+     "stations": [
+      {
+       "id": "IDFM:71150",
+       "name": "Javel–André Citroën",
+       "short_name": "Javel",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71156",
+       "name": "Charles Michels",
+       "short_name": "Charles Michels",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71158",
+       "name": "Avenue Émile Zola",
+       "short_name": "Avenue Émile Zola",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71199",
+       "name": "La Motte Picquet-Grenelle",
+       "short_name": "La Motte-Picquet",
+       "terminus": false,
+       "connections": [
+        "6",
+        "8"
+       ]
+      },
+      {
+       "id": "IDFM:71157",
+       "name": "Ségur",
+       "short_name": "Ségur",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71159",
+       "name": "Duroc",
+       "short_name": "Duroc",
+       "terminus": false,
+       "connections": [
+        "13"
+       ]
+      },
+      {
+       "id": "IDFM:71170",
+       "name": "Vaneau",
+       "short_name": "Vaneau",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71203",
+       "name": "Sèvres-Babylone",
+       "short_name": "Sèvres-Babylone",
+       "terminus": false,
+       "connections": [
+        "12"
+       ]
+      },
+      {
+       "id": "IDFM:73639",
+       "name": "Mabillon",
+       "short_name": "Mabillon",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:73618",
+       "name": "Odéon",
+       "short_name": "Odéon",
+       "terminus": false,
+       "connections": [
+        "4"
+       ]
+      },
+      {
+       "id": "IDFM:73619",
+       "name": "Cluny-La Sorbonne",
+       "short_name": "Cluny-La Sorbonne",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71190",
+       "name": "Maubert-Mutualité",
+       "short_name": "Maubert-Mutualité",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71153",
+       "name": "Cardinal Lemoine",
+       "short_name": "Cardinal Lemoine",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71148",
+       "name": "Jussieu",
+       "short_name": "Jussieu",
+       "terminus": false,
+       "connections": [
+        "7"
+       ]
+      },
+      {
+       "id": "IDFM:71135",
+       "name": "Gare d’Austerlitz",
+       "short_name": "Gare d’Austerlitz",
+       "terminus": true,
+       "connections": [
+        "5"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "id": "11",
+   "name": "Ligne 11",
+   "subtitle": "19 stations",
+   "station_count": 19,
+   "termini": [
+    "Rosny-Bois-Perrier",
+    "Châtelet"
+   ],
+   "automatic": false,
+   "oldest_station_year": 1935,
+   "map_url": "https://funkyjcl.github.io/paris-metro-lines/maps/11.png",
+   "sections": [
+    {
+     "kind": "common",
+     "stations": [
+      {
+       "id": "IDFM:71264",
+       "name": "Châtelet",
+       "short_name": "Châtelet",
+       "terminus": true,
+       "connections": [
+        "1",
+        "4",
+        "7",
+        "14"
+       ]
+      },
+      {
+       "id": "IDFM:415852",
+       "name": "Hôtel de Ville",
+       "short_name": "Hôtel de Ville",
+       "terminus": false,
+       "connections": [
+        "1"
+       ]
+      },
+      {
+       "id": "IDFM:71273",
+       "name": "Rambuteau",
+       "short_name": "Rambuteau",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71293",
+       "name": "Arts et Métiers",
+       "short_name": "Arts et Métiers",
+       "terminus": false,
+       "connections": [
+        "3"
+       ]
+      },
+      {
+       "id": "IDFM:71311",
+       "name": "République",
+       "short_name": "République",
+       "terminus": false,
+       "connections": [
+        "3",
+        "5",
+        "8",
+        "9"
+       ]
+      },
+      {
+       "id": "IDFM:71840",
+       "name": "Goncourt",
+       "short_name": "Goncourt",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71853",
+       "name": "Belleville",
+       "short_name": "Belleville",
+       "terminus": false,
+       "connections": [
+        "2"
+       ]
+      },
+      {
+       "id": "IDFM:71864",
+       "name": "Pyrénées",
+       "short_name": "Pyrénées",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71868",
+       "name": "Jourdain",
+       "short_name": "Jourdain",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71885",
+       "name": "Place des Fêtes",
+       "short_name": "Place des Fêtes",
+       "terminus": false,
+       "connections": [
+        "7bis"
+       ]
+      },
+      {
+       "id": "IDFM:71870",
+       "name": "Télégraphe",
+       "short_name": "Télégraphe",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71889",
+       "name": "Porte des Lilas",
+       "short_name": "Porte des Lilas",
+       "terminus": false,
+       "connections": [
+        "3bis"
+       ]
+      },
+      {
+       "id": "IDFM:71909",
+       "name": "Mairie des Lilas",
+       "short_name": "Mairie des Lilas",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:490779",
+       "name": "Serge Gainsbourg",
+       "short_name": "Serge Gainsbourg",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71947",
+       "name": "Romainville–Carnot",
+       "short_name": "Romainville–Carnot",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71897",
+       "name": "Montreuil–Hôpital",
+       "short_name": "Montreuil–Hôpital",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:490782",
+       "name": "La Dhuys",
+       "short_name": "La Dhuys",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:490783",
+       "name": "Coteaux Beauclair",
+       "short_name": "Coteaux Beauclair",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:426280",
+       "name": "Rosny-Bois-Perrier",
+       "short_name": "Rosny-Bois-Perrier",
+       "terminus": true,
+       "connections": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "id": "12",
+   "name": "Ligne 12",
+   "subtitle": "31 stations",
+   "station_count": 31,
+   "termini": [
+    "Mairie d’Issy",
+    "Mairie d’Aubervilliers"
+   ],
+   "automatic": false,
+   "oldest_station_year": 1910,
+   "map_url": "https://funkyjcl.github.io/paris-metro-lines/maps/12.png",
+   "sections": [
+    {
+     "kind": "common",
+     "stations": [
+      {
+       "id": "IDFM:72524",
+       "name": "Mairie d’Aubervilliers",
+       "short_name": "Aubervilliers",
+       "terminus": true,
+       "connections": []
+      },
+      {
+       "id": "IDFM:72491",
+       "name": "Aimé Césaire",
+       "short_name": "Aimé Césaire",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:74041",
+       "name": "Front Populaire",
+       "short_name": "Front Populaire",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:72064",
+       "name": "Porte de la Chapelle",
+       "short_name": "Pte de la Chapelle",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71510",
+       "name": "Marx Dormoy",
+       "short_name": "Marx Dormoy",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71511",
+       "name": "Marcadet-Poissonniers",
+       "short_name": "Marcadet",
+       "terminus": false,
+       "connections": [
+        "4"
+       ]
+      },
+      {
+       "id": "IDFM:71521",
+       "name": "Jules Joffrin",
+       "short_name": "Jules Joffrin",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71492",
+       "name": "Lamarck-Caulaincourt",
+       "short_name": "Lamarck",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71432",
+       "name": "Abbesses",
+       "short_name": "Abbesses",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71409",
+       "name": "Pigalle",
+       "short_name": "Pigalle",
+       "terminus": false,
+       "connections": [
+        "2"
+       ]
+      },
+      {
+       "id": "IDFM:71366",
+       "name": "Saint-Georges",
+       "short_name": "Saint-Georges",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71350",
+       "name": "Notre-Dame-de-Lorette",
+       "short_name": "N.-D.-de-Lorette",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71355",
+       "name": "Trinité d’Estienne d’Orves",
+       "short_name": "Trinité",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71370",
+       "name": "Saint-Lazare",
+       "short_name": "Saint-Lazare",
+       "terminus": false,
+       "connections": [
+        "3",
+        "13",
+        "14"
+       ]
+      },
+      {
+       "id": "IDFM:71324",
+       "name": "Madeleine",
+       "short_name": "Madeleine",
+       "terminus": false,
+       "connections": [
+        "8",
+        "14"
+       ]
+      },
+      {
+       "id": "IDFM:71298",
+       "name": "Concorde",
+       "short_name": "Concorde",
+       "terminus": false,
+       "connections": [
+        "1",
+        "8"
+       ]
+      },
+      {
+       "id": "IDFM:73642",
+       "name": "Assemblée Nationale",
+       "short_name": "Assemblée Nat.",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71270",
+       "name": "Solférino",
+       "short_name": "Solférino",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71227",
+       "name": "Rue du Bac",
+       "short_name": "Rue du Bac",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71203",
+       "name": "Sèvres-Babylone",
+       "short_name": "Sèvres-Babylone",
+       "terminus": false,
+       "connections": [
+        "10"
+       ]
+      },
+      {
+       "id": "IDFM:73640",
+       "name": "Rennes",
+       "short_name": "Rennes",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71138",
+       "name": "Notre-Dame-des-Champs",
+       "short_name": "N.-D.-des-Champs",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71139",
+       "name": "Montparnasse-Bienvenüe",
+       "short_name": "Montparnasse",
+       "terminus": false,
+       "connections": [
+        "4",
+        "6",
+        "13"
+       ]
+      },
+      {
+       "id": "IDFM:73641",
+       "name": "Falguière",
+       "short_name": "Falguière",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71125",
+       "name": "Pasteur",
+       "short_name": "Pasteur",
+       "terminus": false,
+       "connections": [
+        "6"
+       ]
+      },
+      {
+       "id": "IDFM:71113",
+       "name": "Volontaires",
+       "short_name": "Volontaires",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71091",
+       "name": "Vaugirard",
+       "short_name": "Vaugirard",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71075",
+       "name": "Convention",
+       "short_name": "Convention",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71045",
+       "name": "Porte de Versailles",
+       "short_name": "Pte de Versailles",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:70990",
+       "name": "Corentin Celton",
+       "short_name": "Corentin Celton",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:70671",
+       "name": "Mairie d’Issy",
+       "short_name": "Mairie d’Issy",
+       "terminus": true,
+       "connections": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "id": "13",
+   "name": "Ligne 13",
+   "subtitle": "32 stations · 2 branches",
+   "station_count": 32,
+   "termini": [
+    "Châtillon-Montrouge",
+    "Les Courtilles",
+    "Saint-Denis–Université"
+   ],
+   "automatic": false,
+   "oldest_station_year": 1911,
+   "map_url": "https://funkyjcl.github.io/paris-metro-lines/maps/13.png",
+   "sections": [
+    {
+     "kind": "common",
+     "stations": [
+      {
+       "id": "IDFM:461505",
+       "name": "Châtillon-Montrouge",
+       "short_name": "Châtillon",
+       "terminus": true,
+       "connections": []
+      },
+      {
+       "id": "IDFM:70562",
+       "name": "Malakoff–Rue Étienne Dolet",
+       "short_name": "Rue Étienne Dolet",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:73766",
+       "name": "Malakoff–Plateau de Vanves",
+       "short_name": "Plateau de Vanves",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71006",
+       "name": "Porte de Vanves",
+       "short_name": "Porte de Vanves",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71039",
+       "name": "Plaisance",
+       "short_name": "Plaisance",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:412687",
+       "name": "Pernety",
+       "short_name": "Pernety",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:73675",
+       "name": "Gaîté",
+       "short_name": "Gaîté",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71139",
+       "name": "Montparnasse-Bienvenüe",
+       "short_name": "Montparnasse",
+       "terminus": false,
+       "connections": [
+        "4",
+        "6",
+        "12"
+       ]
+      },
+      {
+       "id": "IDFM:71159",
+       "name": "Duroc",
+       "short_name": "Duroc",
+       "terminus": false,
+       "connections": [
+        "10"
+       ]
+      },
+      {
+       "id": "IDFM:71204",
+       "name": "Saint-François-Xavier",
+       "short_name": "St-François-Xavier",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71232",
+       "name": "Varenne",
+       "short_name": "Varenne",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71274",
+       "name": "Invalides",
+       "short_name": "Invalides",
+       "terminus": false,
+       "connections": [
+        "8"
+       ]
+      },
+      {
+       "id": "IDFM:71305",
+       "name": "Champs-Élysées–Clemenceau",
+       "short_name": "Champs-Élysées",
+       "terminus": false,
+       "connections": [
+        "1"
+       ]
+      },
+      {
+       "id": "IDFM:71346",
+       "name": "Miromesnil",
+       "short_name": "Miromesnil",
+       "terminus": false,
+       "connections": [
+        "9"
+       ]
+      },
+      {
+       "id": "IDFM:71370",
+       "name": "Saint-Lazare",
+       "short_name": "Saint-Lazare",
+       "terminus": false,
+       "connections": [
+        "3",
+        "12",
+        "14"
+       ]
+      },
+      {
+       "id": "IDFM:71382",
+       "name": "Liège",
+       "short_name": "Liège",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71435",
+       "name": "Place de Clichy",
+       "short_name": "Place de Clichy",
+       "terminus": false,
+       "connections": [
+        "2"
+       ]
+      },
+      {
+       "id": "IDFM:71474",
+       "name": "La Fourche",
+       "short_name": "La Fourche",
+       "terminus": false,
+       "connections": []
+      }
+     ]
+    },
+    {
+     "kind": "fork",
+     "branches": [
+      {
+       "towards": "Les Courtilles",
+       "stations": [
+        {
+         "id": "IDFM:73661",
+         "name": "Brochant",
+         "short_name": "Brochant",
+         "terminus": false,
+         "connections": []
+        },
+        {
+         "id": "IDFM:71545",
+         "name": "Porte de Clichy",
+         "short_name": "Porte de Clichy",
+         "terminus": false,
+         "connections": [
+          "14"
+         ]
+        },
+        {
+         "id": "IDFM:72118",
+         "name": "Mairie de Clichy",
+         "short_name": "Mairie de Clichy",
+         "terminus": false,
+         "connections": []
+        },
+        {
+         "id": "IDFM:72203",
+         "name": "Gabriel Péri",
+         "short_name": "Gabriel Péri",
+         "terminus": false,
+         "connections": []
+        },
+        {
+         "id": "IDFM:72240",
+         "name": "Les Agnettes",
+         "short_name": "Les Agnettes",
+         "terminus": false,
+         "connections": []
+        },
+        {
+         "id": "IDFM:72286",
+         "name": "Les Courtilles",
+         "short_name": "Les Courtilles",
+         "terminus": true,
+         "connections": []
+        }
+       ]
+      },
+      {
+       "towards": "Saint-Denis–Université",
+       "stations": [
+        {
+         "id": "IDFM:71528",
+         "name": "Guy Môquet",
+         "short_name": "Guy Môquet",
+         "terminus": false,
+         "connections": []
+        },
+        {
+         "id": "IDFM:72078",
+         "name": "Porte de Saint-Ouen",
+         "short_name": "Pte de St-Ouen",
+         "terminus": false,
+         "connections": []
+        },
+        {
+         "id": "IDFM:72128",
+         "name": "Garibaldi",
+         "short_name": "Garibaldi",
+         "terminus": false,
+         "connections": []
+        },
+        {
+         "id": "IDFM:72168",
+         "name": "Mairie de Saint-Ouen",
+         "short_name": "Mairie de St-Ouen",
+         "terminus": false,
+         "connections": [
+          "14"
+         ]
+        },
+        {
+         "id": "IDFM:72217",
+         "name": "Carrefour Pleyel",
+         "short_name": "Carrefour Pleyel",
+         "terminus": false,
+         "connections": []
+        },
+        {
+         "id": "IDFM:72285",
+         "name": "Saint-Denis–Porte de Paris",
+         "short_name": "Porte de Paris",
+         "terminus": false,
+         "connections": []
+        },
+        {
+         "id": "IDFM:72326",
+         "name": "Basilique de Saint-Denis",
+         "short_name": "Basilique St-Denis",
+         "terminus": false,
+         "connections": []
+        },
+        {
+         "id": "IDFM:72358",
+         "name": "Saint-Denis–Université",
+         "short_name": "Université",
+         "terminus": true,
+         "connections": []
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "trunk": [
+    "Châtillon-Montrouge",
+    "Malakoff–Rue Étienne Dolet",
+    "Malakoff–Plateau de Vanves",
+    "Porte de Vanves",
+    "Plaisance",
+    "Pernety",
+    "Gaîté",
+    "Montparnasse-Bienvenüe",
+    "Duroc",
+    "Saint-François-Xavier",
+    "Varenne",
+    "Invalides",
+    "Champs-Élysées–Clemenceau",
+    "Miromesnil",
+    "Saint-Lazare",
+    "Liège",
+    "Place de Clichy",
+    "La Fourche"
+   ],
+   "branches": [
+    {
+     "label": "Les Courtilles",
+     "stations": [
+      "Brochant",
+      "Porte de Clichy",
+      "Mairie de Clichy",
+      "Gabriel Péri",
+      "Les Agnettes",
+      "Les Courtilles"
+     ]
+    },
+    {
+     "label": "Saint-Denis–Université",
+     "stations": [
+      "Guy Môquet",
+      "Porte de Saint-Ouen",
+      "Garibaldi",
+      "Mairie de Saint-Ouen",
+      "Carrefour Pleyel",
+      "Saint-Denis–Porte de Paris",
+      "Basilique de Saint-Denis",
+      "Saint-Denis–Université"
+     ]
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "id": "14",
+   "name": "Ligne 14",
+   "subtitle": "21 stations · automatique",
+   "station_count": 21,
+   "termini": [
+    "Saint-Denis Pleyel",
+    "Aéroport d’Orly"
+   ],
+   "automatic": true,
+   "oldest_station_year": 1998,
+   "map_url": "https://funkyjcl.github.io/paris-metro-lines/maps/14.png",
+   "sections": [
+    {
+     "kind": "common",
+     "stations": [
+      {
+       "id": "IDFM:490784",
+       "name": "Saint-Denis Pleyel",
+       "short_name": "Saint-Denis Pleyel",
+       "terminus": true,
+       "connections": []
+      },
+      {
+       "id": "IDFM:72168",
+       "name": "Mairie de Saint-Ouen",
+       "short_name": "Mairie de St-Ouen",
+       "terminus": false,
+       "connections": [
+        "13"
+       ]
+      },
+      {
+       "id": "IDFM:72126",
+       "name": "Saint-Ouen",
+       "short_name": "Saint-Ouen",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71545",
+       "name": "Porte de Clichy",
+       "short_name": "Porte de Clichy",
+       "terminus": false,
+       "connections": [
+        "13"
+       ]
+      },
+      {
+       "id": "IDFM:71475",
+       "name": "Pont Cardinet",
+       "short_name": "Pont Cardinet",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71370",
+       "name": "Saint-Lazare",
+       "short_name": "Saint-Lazare",
+       "terminus": false,
+       "connections": [
+        "3",
+        "12",
+        "13"
+       ]
+      },
+      {
+       "id": "IDFM:71324",
+       "name": "Madeleine",
+       "short_name": "Madeleine",
+       "terminus": false,
+       "connections": [
+        "8",
+        "12"
+       ]
+      },
+      {
+       "id": "IDFM:73788",
+       "name": "Pyramides",
+       "short_name": "Pyramides",
+       "terminus": false,
+       "connections": [
+        "7"
+       ]
+      },
+      {
+       "id": "IDFM:71264",
+       "name": "Châtelet",
+       "short_name": "Châtelet",
+       "terminus": false,
+       "connections": [
+        "1",
+        "4",
+        "7",
+        "11"
+       ]
+      },
+      {
+       "id": "IDFM:73626",
+       "name": "Gare de Lyon",
+       "short_name": "Gare de Lyon",
+       "terminus": false,
+       "connections": [
+        "1"
+       ]
+      },
+      {
+       "id": "IDFM:71607",
+       "name": "Bercy",
+       "short_name": "Bercy",
+       "terminus": false,
+       "connections": [
+        "6"
+       ]
+      },
+      {
+       "id": "IDFM:71576",
+       "name": "Cour Saint-Émilion",
+       "short_name": "Cour Saint-Émilion",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71572",
+       "name": "Bibliothèque François Mitterrand",
+       "short_name": "Bibliothèque",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71557",
+       "name": "Olympiades",
+       "short_name": "Olympiades",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:70645",
+       "name": "Maison Blanche",
+       "short_name": "Maison Blanche",
+       "terminus": false,
+       "connections": [
+        "7"
+       ]
+      },
+      {
+       "id": "IDFM:70445",
+       "name": "Hôpital Bicêtre",
+       "short_name": "Hôpital Bicêtre",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:478860",
+       "name": "Villejuif–Gustave Roussy",
+       "short_name": "Gustave Roussy",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:69974",
+       "name": "L’Haÿ-les-Roses",
+       "short_name": "L’Haÿ-les-Roses",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:73753",
+       "name": "Chevilly-Larue",
+       "short_name": "Chevilly-Larue",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:69677",
+       "name": "Thiais–Orly",
+       "short_name": "Thiais–Orly",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:63284",
+       "name": "Aéroport d’Orly",
+       "short_name": "Aéroport d’Orly",
+       "terminus": true,
+       "connections": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

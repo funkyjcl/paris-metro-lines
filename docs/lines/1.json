@@ -1,1 +1,230 @@
-{"probe": true, "index": 1, "file": "lines/1.json"}
+{
+ "index": 1,
+ "id": "2",
+ "name": "Ligne 2",
+ "subtitle": "25 stations",
+ "station_count": 25,
+ "termini": [
+  "Porte Dauphine",
+  "Nation"
+ ],
+ "automatic": false,
+ "oldest_station_year": 1900,
+ "map_url": "https://funkyjcl.github.io/paris-metro-lines/maps/2.png",
+ "sections": [
+  {
+   "kind": "common",
+   "stations": [
+    {
+     "id": "IDFM:474152",
+     "name": "Porte Dauphine",
+     "short_name": "Porte Dauphine",
+     "terminus": true,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71315",
+     "name": "Victor Hugo",
+     "short_name": "Victor Hugo",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71347",
+     "name": "Charles De Gaulle-Étoile",
+     "short_name": "Étoile",
+     "terminus": false,
+     "connections": [
+      "1",
+      "6"
+     ]
+    },
+    {
+     "id": "IDFM:71367",
+     "name": "Ternes",
+     "short_name": "Ternes",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71376",
+     "name": "Courcelles",
+     "short_name": "Courcelles",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:73671",
+     "name": "Monceau",
+     "short_name": "Monceau",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71403",
+     "name": "Villiers",
+     "short_name": "Villiers",
+     "terminus": false,
+     "connections": [
+      "3"
+     ]
+    },
+    {
+     "id": "IDFM:71408",
+     "name": "Rome",
+     "short_name": "Rome",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71435",
+     "name": "Place de Clichy",
+     "short_name": "Place de Clichy",
+     "terminus": false,
+     "connections": [
+      "13"
+     ]
+    },
+    {
+     "id": "IDFM:71420",
+     "name": "Blanche",
+     "short_name": "Blanche",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71409",
+     "name": "Pigalle",
+     "short_name": "Pigalle",
+     "terminus": false,
+     "connections": [
+      "12"
+     ]
+    },
+    {
+     "id": "IDFM:71419",
+     "name": "Anvers",
+     "short_name": "Anvers",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71426",
+     "name": "Barbès-Rochechouart",
+     "short_name": "Barbès",
+     "terminus": false,
+     "connections": [
+      "4"
+     ]
+    },
+    {
+     "id": "IDFM:71434",
+     "name": "La Chapelle",
+     "short_name": "La Chapelle",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71961",
+     "name": "Stalingrad",
+     "short_name": "Stalingrad",
+     "terminus": false,
+     "connections": [
+      "5",
+      "7"
+     ]
+    },
+    {
+     "id": "IDFM:71940",
+     "name": "Jaurès",
+     "short_name": "Jaurès",
+     "terminus": false,
+     "connections": [
+      "5",
+      "7bis"
+     ]
+    },
+    {
+     "id": "IDFM:71893",
+     "name": "Colonel Fabien",
+     "short_name": "Colonel Fabien",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71853",
+     "name": "Belleville",
+     "short_name": "Belleville",
+     "terminus": false,
+     "connections": [
+      "11"
+     ]
+    },
+    {
+     "id": "IDFM:71834",
+     "name": "Couronnes",
+     "short_name": "Couronnes",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71815",
+     "name": "Ménilmontant",
+     "short_name": "Ménilmontant",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71787",
+     "name": "Père Lachaise",
+     "short_name": "Père Lachaise",
+     "terminus": false,
+     "connections": [
+      "3"
+     ]
+    },
+    {
+     "id": "IDFM:71751",
+     "name": "Philippe Auguste",
+     "short_name": "Philippe Auguste",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71728",
+     "name": "Alexandre Dumas",
+     "short_name": "Alexandre Dumas",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71697",
+     "name": "Avron",
+     "short_name": "Avron",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71673",
+     "name": "Nation",
+     "short_name": "Nation",
+     "terminus": true,
+     "connections": [
+      "1",
+      "6",
+      "9"
+     ]
+    }
+   ]
+  }
+ ],
+ "source": {
+  "producer": "Île-de-France Mobilités — open data",
+  "gtfs_published": "2026-12-19",
+  "license": "Licence Mobilités",
+  "license_url": "https://data.iledefrance-mobilites.fr/pages/licences/",
+  "notice": "Contient des informations du jeu « Horaires prévus sur les lignes de transport en commun d’Île-de-France (GTFS) » d’Île-de-France Mobilités, mises à disposition aux conditions de la Licence Mobilités.",
+  "dataset_url": "https://data.iledefrance-mobilites.fr/explore/dataset/offre-horaires-tc-gtfs-idfm/",
+  "code": "https://github.com/funkyjcl/paris-metro-lines"
+ }
+}

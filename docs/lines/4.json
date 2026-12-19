@@ -1,1 +1,262 @@
-{"probe": true, "index": 4, "file": "lines/4.json"}
+{
+ "index": 4,
+ "id": "4",
+ "name": "Ligne 4",
+ "subtitle": "29 stations · automatique",
+ "station_count": 29,
+ "termini": [
+  "Porte de Clignancourt",
+  "Bagneux–Lucie Aubrac"
+ ],
+ "automatic": true,
+ "oldest_station_year": 1908,
+ "map_url": "https://funkyjcl.github.io/paris-metro-lines/maps/4.png",
+ "sections": [
+  {
+   "kind": "common",
+   "stations": [
+    {
+     "id": "IDFM:478883",
+     "name": "Porte de Clignancourt",
+     "short_name": "Clignancourt",
+     "terminus": true,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71556",
+     "name": "Simplon",
+     "short_name": "Simplon",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71511",
+     "name": "Marcadet-Poissonniers",
+     "short_name": "Marcadet",
+     "terminus": false,
+     "connections": [
+      "12"
+     ]
+    },
+    {
+     "id": "IDFM:71469",
+     "name": "Château Rouge",
+     "short_name": "Château Rouge",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71426",
+     "name": "Barbès-Rochechouart",
+     "short_name": "Barbès",
+     "terminus": false,
+     "connections": [
+      "2"
+     ]
+    },
+    {
+     "id": "IDFM:71410",
+     "name": "Gare du Nord",
+     "short_name": "Gare du Nord",
+     "terminus": false,
+     "connections": [
+      "5"
+     ]
+    },
+    {
+     "id": "IDFM:71359",
+     "name": "Gare de l’Est",
+     "short_name": "Gare de l’Est",
+     "terminus": false,
+     "connections": [
+      "5",
+      "7"
+     ]
+    },
+    {
+     "id": "IDFM:71333",
+     "name": "Château d’Eau",
+     "short_name": "Château d’Eau",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:73633",
+     "name": "Strasbourg-Saint-Denis",
+     "short_name": "Strasbourg",
+     "terminus": false,
+     "connections": [
+      "8",
+      "9"
+     ]
+    },
+    {
+     "id": "IDFM:73636",
+     "name": "Réaumur Sébastopol",
+     "short_name": "Réaumur Sébastopol",
+     "terminus": false,
+     "connections": [
+      "3"
+     ]
+    },
+    {
+     "id": "IDFM:479068",
+     "name": "Étienne Marcel",
+     "short_name": "Étienne Marcel",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:73794",
+     "name": "Les Halles",
+     "short_name": "Les Halles",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71264",
+     "name": "Châtelet",
+     "short_name": "Châtelet",
+     "terminus": false,
+     "connections": [
+      "1",
+      "7",
+      "11",
+      "14"
+     ]
+    },
+    {
+     "id": "IDFM:71223",
+     "name": "Cité",
+     "short_name": "Cité",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:73620",
+     "name": "Saint-Michel",
+     "short_name": "Saint-Michel",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:73618",
+     "name": "Odéon",
+     "short_name": "Odéon",
+     "terminus": false,
+     "connections": [
+      "10"
+     ]
+    },
+    {
+     "id": "IDFM:71216",
+     "name": "Saint-Germain-des-Prés",
+     "short_name": "St-Germain",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71202",
+     "name": "Saint-Sulpice",
+     "short_name": "Saint-Sulpice",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71184",
+     "name": "Saint-Placide",
+     "short_name": "Saint-Placide",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71139",
+     "name": "Montparnasse-Bienvenüe",
+     "short_name": "Montparnasse",
+     "terminus": false,
+     "connections": [
+      "6",
+      "12",
+      "13"
+     ]
+    },
+    {
+     "id": "IDFM:71117",
+     "name": "Vavin",
+     "short_name": "Vavin",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71088",
+     "name": "Raspail",
+     "short_name": "Raspail",
+     "terminus": false,
+     "connections": [
+      "6"
+     ]
+    },
+    {
+     "id": "IDFM:71056",
+     "name": "Denfert-Rochereau",
+     "short_name": "Denfert-Rochereau",
+     "terminus": false,
+     "connections": [
+      "6"
+     ]
+    },
+    {
+     "id": "IDFM:73653",
+     "name": "Mouton-Duvernet",
+     "short_name": "Mouton-Duvernet",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71030",
+     "name": "Alésia",
+     "short_name": "Alésia",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:70657",
+     "name": "Porte d’Orléans",
+     "short_name": "Porte d’Orléans",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:70586",
+     "name": "Mairie de Montrouge",
+     "short_name": "Mairie Montrouge",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:70441",
+     "name": "Barbara",
+     "short_name": "Barbara",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:483315",
+     "name": "Bagneux–Lucie Aubrac",
+     "short_name": "Bagneux",
+     "terminus": true,
+     "connections": []
+    }
+   ]
+  }
+ ],
+ "source": {
+  "producer": "Île-de-France Mobilités — open data",
+  "gtfs_published": "2026-12-19",
+  "license": "Licence Mobilités",
+  "license_url": "https://data.iledefrance-mobilites.fr/pages/licences/",
+  "notice": "Contient des informations du jeu « Horaires prévus sur les lignes de transport en commun d’Île-de-France (GTFS) » d’Île-de-France Mobilités, mises à disposition aux conditions de la Licence Mobilités.",
+  "dataset_url": "https://data.iledefrance-mobilites.fr/explore/dataset/offre-horaires-tc-gtfs-idfm/",
+  "code": "https://github.com/funkyjcl/paris-metro-lines"
+ }
+}

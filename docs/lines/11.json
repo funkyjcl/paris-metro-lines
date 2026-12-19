@@ -1,1 +1,228 @@
-{"probe": true, "index": 11, "file": "lines/11.json"}
+{
+ "index": 11,
+ "id": "10",
+ "name": "Ligne 10",
+ "subtitle": "23 stations · boucle à sens unique",
+ "station_count": 23,
+ "termini": [
+  "Boulogne–Pont de Saint-Cloud",
+  "Gare d’Austerlitz"
+ ],
+ "automatic": false,
+ "oldest_station_year": 1913,
+ "map_url": "https://funkyjcl.github.io/paris-metro-lines/maps/10.png",
+ "sections": [
+  {
+   "kind": "common",
+   "stations": [
+    {
+     "id": "IDFM:70721",
+     "name": "Boulogne–Pont de Saint-Cloud",
+     "short_name": "Pont de St-Cloud",
+     "terminus": true,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71147",
+     "name": "Boulogne–Jean Jaurès",
+     "short_name": "Jean Jaurès",
+     "terminus": false,
+     "connections": []
+    }
+   ]
+  },
+  {
+   "kind": "loop",
+   "branches": [
+    {
+     "towards": "Boulogne–Pont de Saint-Cloud",
+     "stations": [
+      {
+       "id": "IDFM:71169",
+       "name": "Porte d’Auteuil",
+       "short_name": "Porte d’Auteuil",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71206",
+       "name": "Michel Ange-Auteuil",
+       "short_name": "M.-Ange–Auteuil",
+       "terminus": false,
+       "connections": [
+        "9"
+       ]
+      },
+      {
+       "id": "IDFM:71166",
+       "name": "Église d’Auteuil",
+       "short_name": "Église d’Auteuil",
+       "terminus": false,
+       "connections": []
+      }
+     ]
+    },
+    {
+     "towards": "Gare d’Austerlitz",
+     "stations": [
+      {
+       "id": "IDFM:73658",
+       "name": "Michel Ange-Molitor",
+       "short_name": "M.-Ange–Molitor",
+       "terminus": false,
+       "connections": [
+        "9"
+       ]
+      },
+      {
+       "id": "IDFM:71141",
+       "name": "Chardon Lagache",
+       "short_name": "Chardon Lagache",
+       "terminus": false,
+       "connections": []
+      },
+      {
+       "id": "IDFM:71162",
+       "name": "Mirabeau",
+       "short_name": "Mirabeau",
+       "terminus": false,
+       "connections": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "kind": "common",
+   "stations": [
+    {
+     "id": "IDFM:71150",
+     "name": "Javel–André Citroën",
+     "short_name": "Javel",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71156",
+     "name": "Charles Michels",
+     "short_name": "Charles Michels",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71158",
+     "name": "Avenue Émile Zola",
+     "short_name": "Avenue Émile Zola",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71199",
+     "name": "La Motte Picquet-Grenelle",
+     "short_name": "La Motte-Picquet",
+     "terminus": false,
+     "connections": [
+      "6",
+      "8"
+     ]
+    },
+    {
+     "id": "IDFM:71157",
+     "name": "Ségur",
+     "short_name": "Ségur",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71159",
+     "name": "Duroc",
+     "short_name": "Duroc",
+     "terminus": false,
+     "connections": [
+      "13"
+     ]
+    },
+    {
+     "id": "IDFM:71170",
+     "name": "Vaneau",
+     "short_name": "Vaneau",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71203",
+     "name": "Sèvres-Babylone",
+     "short_name": "Sèvres-Babylone",
+     "terminus": false,
+     "connections": [
+      "12"
+     ]
+    },
+    {
+     "id": "IDFM:73639",
+     "name": "Mabillon",
+     "short_name": "Mabillon",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:73618",
+     "name": "Odéon",
+     "short_name": "Odéon",
+     "terminus": false,
+     "connections": [
+      "4"
+     ]
+    },
+    {
+     "id": "IDFM:73619",
+     "name": "Cluny-La Sorbonne",
+     "short_name": "Cluny-La Sorbonne",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71190",
+     "name": "Maubert-Mutualité",
+     "short_name": "Maubert-Mutualité",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71153",
+     "name": "Cardinal Lemoine",
+     "short_name": "Cardinal Lemoine",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71148",
+     "name": "Jussieu",
+     "short_name": "Jussieu",
+     "terminus": false,
+     "connections": [
+      "7"
+     ]
+    },
+    {
+     "id": "IDFM:71135",
+     "name": "Gare d’Austerlitz",
+     "short_name": "Gare d’Austerlitz",
+     "terminus": true,
+     "connections": [
+      "5"
+     ]
+    }
+   ]
+  }
+ ],
+ "source": {
+  "producer": "Île-de-France Mobilités — open data",
+  "gtfs_published": "2026-12-19",
+  "license": "Licence Mobilités",
+  "license_url": "https://data.iledefrance-mobilites.fr/pages/licences/",
+  "notice": "Contient des informations du jeu « Horaires prévus sur les lignes de transport en commun d’Île-de-France (GTFS) » d’Île-de-France Mobilités, mises à disposition aux conditions de la Licence Mobilités.",
+  "dataset_url": "https://data.iledefrance-mobilites.fr/explore/dataset/offre-horaires-tc-gtfs-idfm/",
+  "code": "https://github.com/funkyjcl/paris-metro-lines"
+ }
+}

@@ -1,1 +1,229 @@
-{"probe": true, "index": 2, "file": "lines/2.json"}
+{
+ "index": 2,
+ "id": "3",
+ "name": "Ligne 3",
+ "subtitle": "25 stations",
+ "station_count": 25,
+ "termini": [
+  "Gallieni",
+  "Pont de Levallois"
+ ],
+ "automatic": false,
+ "oldest_station_year": 1904,
+ "map_url": "https://funkyjcl.github.io/paris-metro-lines/maps/3.png",
+ "sections": [
+  {
+   "kind": "common",
+   "stations": [
+    {
+     "id": "IDFM:72057",
+     "name": "Pont de Levallois",
+     "short_name": "Pont de Levallois",
+     "terminus": true,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71519",
+     "name": "Anatole France",
+     "short_name": "Anatole France",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:73667",
+     "name": "Louise Michel",
+     "short_name": "Louise Michel",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71450",
+     "name": "Porte de Champerret",
+     "short_name": "Pte de Champerret",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71453",
+     "name": "Pereire-Levallois",
+     "short_name": "Pereire-Levallois",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71423",
+     "name": "Wagram",
+     "short_name": "Wagram",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71416",
+     "name": "Malesherbes",
+     "short_name": "Malesherbes",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71403",
+     "name": "Villiers",
+     "short_name": "Villiers",
+     "terminus": false,
+     "connections": [
+      "2"
+     ]
+    },
+    {
+     "id": "IDFM:73617",
+     "name": "Europe",
+     "short_name": "Europe",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71370",
+     "name": "Saint-Lazare",
+     "short_name": "Saint-Lazare",
+     "terminus": false,
+     "connections": [
+      "12",
+      "13",
+      "14"
+     ]
+    },
+    {
+     "id": "IDFM:482368",
+     "name": "Havre-Caumartin",
+     "short_name": "Havre-Caumartin",
+     "terminus": false,
+     "connections": [
+      "9"
+     ]
+    },
+    {
+     "id": "IDFM:71337",
+     "name": "Opéra",
+     "short_name": "Opéra",
+     "terminus": false,
+     "connections": [
+      "7",
+      "8"
+     ]
+    },
+    {
+     "id": "IDFM:71313",
+     "name": "Quatre Septembre",
+     "short_name": "Quatre Septembre",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:73635",
+     "name": "Bourse",
+     "short_name": "Bourse",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:73634",
+     "name": "Sentier",
+     "short_name": "Sentier",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:73636",
+     "name": "Réaumur Sébastopol",
+     "short_name": "Réaumur Sébastopol",
+     "terminus": false,
+     "connections": [
+      "4"
+     ]
+    },
+    {
+     "id": "IDFM:71293",
+     "name": "Arts et Métiers",
+     "short_name": "Arts et Métiers",
+     "terminus": false,
+     "connections": [
+      "11"
+     ]
+    },
+    {
+     "id": "IDFM:71296",
+     "name": "Temple",
+     "short_name": "Temple",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71311",
+     "name": "République",
+     "short_name": "République",
+     "terminus": false,
+     "connections": [
+      "5",
+      "8",
+      "9",
+      "11"
+     ]
+    },
+    {
+     "id": "IDFM:71801",
+     "name": "Parmentier",
+     "short_name": "Parmentier",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71795",
+     "name": "Rue Saint-Maur",
+     "short_name": "Rue Saint-Maur",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71787",
+     "name": "Père Lachaise",
+     "short_name": "Père Lachaise",
+     "terminus": false,
+     "connections": [
+      "2"
+     ]
+    },
+    {
+     "id": "IDFM:71808",
+     "name": "Gambetta",
+     "short_name": "Gambetta",
+     "terminus": false,
+     "connections": [
+      "3bis"
+     ]
+    },
+    {
+     "id": "IDFM:71799",
+     "name": "Porte de Bagnolet",
+     "short_name": "Porte de Bagnolet",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71817",
+     "name": "Gallieni",
+     "short_name": "Gallieni",
+     "terminus": true,
+     "connections": []
+    }
+   ]
+  }
+ ],
+ "source": {
+  "producer": "Île-de-France Mobilités — open data",
+  "gtfs_published": "2026-12-19",
+  "license": "Licence Mobilités",
+  "license_url": "https://data.iledefrance-mobilites.fr/pages/licences/",
+  "notice": "Contient des informations du jeu « Horaires prévus sur les lignes de transport en commun d’Île-de-France (GTFS) » d’Île-de-France Mobilités, mises à disposition aux conditions de la Licence Mobilités.",
+  "dataset_url": "https://data.iledefrance-mobilites.fr/explore/dataset/offre-horaires-tc-gtfs-idfm/",
+  "code": "https://github.com/funkyjcl/paris-metro-lines"
+ }
+}

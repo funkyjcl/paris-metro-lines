@@ -19,3 +19,8 @@ GTFS_URL = "https://eu.ftp.opendatasoft.com/stif/GTFS/IDFM-gtfs.zip"
 IGN_WFS = "https://data.geopf.fr/wfs/ows"
 
 USER_AGENT = "paris-metro-lines/0.1 (+https://github.com/funkyjcl/paris-metro-lines)"
+
+# Lignes entièrement automatiques (sans conducteur) : 1 depuis 2012, 4 depuis 2023, 14 depuis l'origine.
+AUTOMATIC = {"1", "4", "14"}
+
+PAGES_URL = "https://funkyjcl.github.io/paris-metro-lines"

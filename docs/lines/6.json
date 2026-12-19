@@ -1,1 +1,255 @@
-{"probe": true, "index": 6, "file": "lines/6.json"}
+{
+ "index": 6,
+ "id": "6",
+ "name": "Ligne 6",
+ "subtitle": "28 stations",
+ "station_count": 28,
+ "termini": [
+  "Charles De Gaulle-Étoile",
+  "Nation"
+ ],
+ "automatic": false,
+ "oldest_station_year": 1900,
+ "map_url": "https://funkyjcl.github.io/paris-metro-lines/maps/6.png",
+ "sections": [
+  {
+   "kind": "common",
+   "stations": [
+    {
+     "id": "IDFM:71347",
+     "name": "Charles De Gaulle-Étoile",
+     "short_name": "Étoile",
+     "terminus": true,
+     "connections": [
+      "1",
+      "2"
+     ]
+    },
+    {
+     "id": "IDFM:73656",
+     "name": "Kléber",
+     "short_name": "Kléber",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71301",
+     "name": "Boissière",
+     "short_name": "Boissière",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71285",
+     "name": "Trocadéro",
+     "short_name": "Trocadéro",
+     "terminus": false,
+     "connections": [
+      "9"
+     ]
+    },
+    {
+     "id": "IDFM:71237",
+     "name": "Passy",
+     "short_name": "Passy",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:473829",
+     "name": "Bir-Hakeim",
+     "short_name": "Bir-Hakeim",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71197",
+     "name": "Dupleix",
+     "short_name": "Dupleix",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71199",
+     "name": "La Motte Picquet-Grenelle",
+     "short_name": "La Motte-Picquet",
+     "terminus": false,
+     "connections": [
+      "8",
+      "10"
+     ]
+    },
+    {
+     "id": "IDFM:71167",
+     "name": "Cambronne",
+     "short_name": "Cambronne",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71144",
+     "name": "Sèvres-Lecourbe",
+     "short_name": "Sèvres-Lecourbe",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71125",
+     "name": "Pasteur",
+     "short_name": "Pasteur",
+     "terminus": false,
+     "connections": [
+      "12"
+     ]
+    },
+    {
+     "id": "IDFM:71139",
+     "name": "Montparnasse-Bienvenüe",
+     "short_name": "Montparnasse",
+     "terminus": false,
+     "connections": [
+      "4",
+      "12",
+      "13"
+     ]
+    },
+    {
+     "id": "IDFM:71108",
+     "name": "Edgar Quinet",
+     "short_name": "Edgar Quinet",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71088",
+     "name": "Raspail",
+     "short_name": "Raspail",
+     "terminus": false,
+     "connections": [
+      "4"
+     ]
+    },
+    {
+     "id": "IDFM:71056",
+     "name": "Denfert-Rochereau",
+     "short_name": "Denfert-Rochereau",
+     "terminus": false,
+     "connections": [
+      "4"
+     ]
+    },
+    {
+     "id": "IDFM:71041",
+     "name": "Saint-Jacques",
+     "short_name": "Saint-Jacques",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71026",
+     "name": "Glacière",
+     "short_name": "Glacière",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71013",
+     "name": "Corvisart",
+     "short_name": "Corvisart",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71033",
+     "name": "Place d’Italie",
+     "short_name": "Place d’Italie",
+     "terminus": false,
+     "connections": [
+      "5",
+      "7"
+     ]
+    },
+    {
+     "id": "IDFM:71043",
+     "name": "Nationale",
+     "short_name": "Nationale",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:73651",
+     "name": "Chevaleret",
+     "short_name": "Chevaleret",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71597",
+     "name": "Quai de la Gare",
+     "short_name": "Quai de la Gare",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71607",
+     "name": "Bercy",
+     "short_name": "Bercy",
+     "terminus": false,
+     "connections": [
+      "14"
+     ]
+    },
+    {
+     "id": "IDFM:71606",
+     "name": "Dugommier",
+     "short_name": "Dugommier",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71614",
+     "name": "Daumesnil",
+     "short_name": "Daumesnil",
+     "terminus": false,
+     "connections": [
+      "8"
+     ]
+    },
+    {
+     "id": "IDFM:73650",
+     "name": "Bel-Air",
+     "short_name": "Bel-Air",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71639",
+     "name": "Picpus",
+     "short_name": "Picpus",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71673",
+     "name": "Nation",
+     "short_name": "Nation",
+     "terminus": true,
+     "connections": [
+      "1",
+      "2",
+      "9"
+     ]
+    }
+   ]
+  }
+ ],
+ "source": {
+  "producer": "Île-de-France Mobilités — open data",
+  "gtfs_published": "2026-12-19",
+  "license": "Licence Mobilités",
+  "license_url": "https://data.iledefrance-mobilites.fr/pages/licences/",
+  "notice": "Contient des informations du jeu « Horaires prévus sur les lignes de transport en commun d’Île-de-France (GTFS) » d’Île-de-France Mobilités, mises à disposition aux conditions de la Licence Mobilités.",
+  "dataset_url": "https://data.iledefrance-mobilites.fr/explore/dataset/offre-horaires-tc-gtfs-idfm/",
+  "code": "https://github.com/funkyjcl/paris-metro-lines"
+ }
+}

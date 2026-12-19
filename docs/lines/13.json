@@ -1,1 +1,269 @@
-{"probe": true, "index": 13, "file": "lines/13.json"}
+{
+ "index": 13,
+ "id": "12",
+ "name": "Ligne 12",
+ "subtitle": "31 stations",
+ "station_count": 31,
+ "termini": [
+  "Mairie d’Issy",
+  "Mairie d’Aubervilliers"
+ ],
+ "automatic": false,
+ "oldest_station_year": 1910,
+ "map_url": "https://funkyjcl.github.io/paris-metro-lines/maps/12.png",
+ "sections": [
+  {
+   "kind": "common",
+   "stations": [
+    {
+     "id": "IDFM:72524",
+     "name": "Mairie d’Aubervilliers",
+     "short_name": "Aubervilliers",
+     "terminus": true,
+     "connections": []
+    },
+    {
+     "id": "IDFM:72491",
+     "name": "Aimé Césaire",
+     "short_name": "Aimé Césaire",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:74041",
+     "name": "Front Populaire",
+     "short_name": "Front Populaire",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:72064",
+     "name": "Porte de la Chapelle",
+     "short_name": "Pte de la Chapelle",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71510",
+     "name": "Marx Dormoy",
+     "short_name": "Marx Dormoy",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71511",
+     "name": "Marcadet-Poissonniers",
+     "short_name": "Marcadet",
+     "terminus": false,
+     "connections": [
+      "4"
+     ]
+    },
+    {
+     "id": "IDFM:71521",
+     "name": "Jules Joffrin",
+     "short_name": "Jules Joffrin",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71492",
+     "name": "Lamarck-Caulaincourt",
+     "short_name": "Lamarck",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71432",
+     "name": "Abbesses",
+     "short_name": "Abbesses",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71409",
+     "name": "Pigalle",
+     "short_name": "Pigalle",
+     "terminus": false,
+     "connections": [
+      "2"
+     ]
+    },
+    {
+     "id": "IDFM:71366",
+     "name": "Saint-Georges",
+     "short_name": "Saint-Georges",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71350",
+     "name": "Notre-Dame-de-Lorette",
+     "short_name": "N.-D.-de-Lorette",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71355",
+     "name": "Trinité d’Estienne d’Orves",
+     "short_name": "Trinité",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71370",
+     "name": "Saint-Lazare",
+     "short_name": "Saint-Lazare",
+     "terminus": false,
+     "connections": [
+      "3",
+      "13",
+      "14"
+     ]
+    },
+    {
+     "id": "IDFM:71324",
+     "name": "Madeleine",
+     "short_name": "Madeleine",
+     "terminus": false,
+     "connections": [
+      "8",
+      "14"
+     ]
+    },
+    {
+     "id": "IDFM:71298",
+     "name": "Concorde",
+     "short_name": "Concorde",
+     "terminus": false,
+     "connections": [
+      "1",
+      "8"
+     ]
+    },
+    {
+     "id": "IDFM:73642",
+     "name": "Assemblée Nationale",
+     "short_name": "Assemblée Nat.",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71270",
+     "name": "Solférino",
+     "short_name": "Solférino",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71227",
+     "name": "Rue du Bac",
+     "short_name": "Rue du Bac",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71203",
+     "name": "Sèvres-Babylone",
+     "short_name": "Sèvres-Babylone",
+     "terminus": false,
+     "connections": [
+      "10"
+     ]
+    },
+    {
+     "id": "IDFM:73640",
+     "name": "Rennes",
+     "short_name": "Rennes",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71138",
+     "name": "Notre-Dame-des-Champs",
+     "short_name": "N.-D.-des-Champs",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71139",
+     "name": "Montparnasse-Bienvenüe",
+     "short_name": "Montparnasse",
+     "terminus": false,
+     "connections": [
+      "4",
+      "6",
+      "13"
+     ]
+    },
+    {
+     "id": "IDFM:73641",
+     "name": "Falguière",
+     "short_name": "Falguière",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71125",
+     "name": "Pasteur",
+     "short_name": "Pasteur",
+     "terminus": false,
+     "connections": [
+      "6"
+     ]
+    },
+    {
+     "id": "IDFM:71113",
+     "name": "Volontaires",
+     "short_name": "Volontaires",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71091",
+     "name": "Vaugirard",
+     "short_name": "Vaugirard",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71075",
+     "name": "Convention",
+     "short_name": "Convention",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71045",
+     "name": "Porte de Versailles",
+     "short_name": "Pte de Versailles",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:70990",
+     "name": "Corentin Celton",
+     "short_name": "Corentin Celton",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:70671",
+     "name": "Mairie d’Issy",
+     "short_name": "Mairie d’Issy",
+     "terminus": true,
+     "connections": []
+    }
+   ]
+  }
+ ],
+ "source": {
+  "producer": "Île-de-France Mobilités — open data",
+  "gtfs_published": "2026-12-19",
+  "license": "Licence Mobilités",
+  "license_url": "https://data.iledefrance-mobilites.fr/pages/licences/",
+  "notice": "Contient des informations du jeu « Horaires prévus sur les lignes de transport en commun d’Île-de-France (GTFS) » d’Île-de-France Mobilités, mises à disposition aux conditions de la Licence Mobilités.",
+  "dataset_url": "https://data.iledefrance-mobilites.fr/explore/dataset/offre-horaires-tc-gtfs-idfm/",
+  "code": "https://github.com/funkyjcl/paris-metro-lines"
+ }
+}

@@ -1,1 +1,235 @@
-{"probe": true, "index": 0, "file": "lines/0.json"}
+{
+ "index": 0,
+ "id": "1",
+ "name": "Ligne 1",
+ "subtitle": "25 stations · automatique",
+ "station_count": 25,
+ "termini": [
+  "La Défense",
+  "Château de Vincennes"
+ ],
+ "automatic": true,
+ "oldest_station_year": 1900,
+ "map_url": "https://funkyjcl.github.io/paris-metro-lines/maps/1.png",
+ "sections": [
+  {
+   "kind": "common",
+   "stations": [
+    {
+     "id": "IDFM:71517",
+     "name": "La Défense",
+     "short_name": "La Défense",
+     "terminus": true,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71485",
+     "name": "Esplanade de la Défense",
+     "short_name": "Esplanade Défense",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71442",
+     "name": "Pont de Neuilly",
+     "short_name": "Pont de Neuilly",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:425779",
+     "name": "Les Sablons",
+     "short_name": "Les Sablons",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71379",
+     "name": "Porte Maillot",
+     "short_name": "Porte Maillot",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71348",
+     "name": "Argentine",
+     "short_name": "Argentine",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71347",
+     "name": "Charles De Gaulle-Étoile",
+     "short_name": "Étoile",
+     "terminus": false,
+     "connections": [
+      "2",
+      "6"
+     ]
+    },
+    {
+     "id": "IDFM:71328",
+     "name": "George V",
+     "short_name": "George V",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71318",
+     "name": "Franklin D. Roosevelt",
+     "short_name": "F. D. Roosevelt",
+     "terminus": false,
+     "connections": [
+      "9"
+     ]
+    },
+    {
+     "id": "IDFM:71305",
+     "name": "Champs-Élysées–Clemenceau",
+     "short_name": "Champs-Élysées",
+     "terminus": false,
+     "connections": [
+      "13"
+     ]
+    },
+    {
+     "id": "IDFM:71298",
+     "name": "Concorde",
+     "short_name": "Concorde",
+     "terminus": false,
+     "connections": [
+      "8",
+      "12"
+     ]
+    },
+    {
+     "id": "IDFM:71284",
+     "name": "Tuileries",
+     "short_name": "Tuileries",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71297",
+     "name": "Palais Royal–Musée du Louvre",
+     "short_name": "Palais Royal",
+     "terminus": false,
+     "connections": [
+      "7"
+     ]
+    },
+    {
+     "id": "IDFM:73630",
+     "name": "Louvre-Rivoli",
+     "short_name": "Louvre-Rivoli",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71264",
+     "name": "Châtelet",
+     "short_name": "Châtelet",
+     "terminus": false,
+     "connections": [
+      "4",
+      "7",
+      "11",
+      "14"
+     ]
+    },
+    {
+     "id": "IDFM:415852",
+     "name": "Hôtel de Ville",
+     "short_name": "Hôtel de Ville",
+     "terminus": false,
+     "connections": [
+      "11"
+     ]
+    },
+    {
+     "id": "IDFM:71222",
+     "name": "Saint-Paul",
+     "short_name": "Saint-Paul",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:463564",
+     "name": "Bastille",
+     "short_name": "Bastille",
+     "terminus": false,
+     "connections": [
+      "5",
+      "8"
+     ]
+    },
+    {
+     "id": "IDFM:73626",
+     "name": "Gare de Lyon",
+     "short_name": "Gare de Lyon",
+     "terminus": false,
+     "connections": [
+      "14"
+     ]
+    },
+    {
+     "id": "IDFM:71654",
+     "name": "Reuilly-Diderot",
+     "short_name": "Reuilly-Diderot",
+     "terminus": false,
+     "connections": [
+      "8"
+     ]
+    },
+    {
+     "id": "IDFM:71673",
+     "name": "Nation",
+     "short_name": "Nation",
+     "terminus": false,
+     "connections": [
+      "2",
+      "6",
+      "9"
+     ]
+    },
+    {
+     "id": "IDFM:71663",
+     "name": "Porte de Vincennes",
+     "short_name": "Porte de Vincennes",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71647",
+     "name": "Saint-Mandé",
+     "short_name": "Saint-Mandé",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71650",
+     "name": "Bérault",
+     "short_name": "Bérault",
+     "terminus": false,
+     "connections": []
+    },
+    {
+     "id": "IDFM:71634",
+     "name": "Château de Vincennes",
+     "short_name": "Ch. de Vincennes",
+     "terminus": true,
+     "connections": []
+    }
+   ]
+  }
+ ],
+ "source": {
+  "producer": "Île-de-France Mobilités — open data",
+  "gtfs_published": "2026-12-19",
+  "license": "Licence Mobilités",
+  "license_url": "https://data.iledefrance-mobilites.fr/pages/licences/",
+  "notice": "Contient des informations du jeu « Horaires prévus sur les lignes de transport en commun d’Île-de-France (GTFS) » d’Île-de-France Mobilités, mises à disposition aux conditions de la Licence Mobilités.",
+  "dataset_url": "https://data.iledefrance-mobilites.fr/explore/dataset/offre-horaires-tc-gtfs-idfm/",
+  "code": "https://github.com/funkyjcl/paris-metro-lines"
+ }
+}
