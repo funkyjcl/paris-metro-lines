@@ -3,13 +3,17 @@
 Usage :
     .venv/bin/python scripts/build_maps.py            # les 16 lignes
     .venv/bin/python scripts/build_maps.py 7 10 14    # quelques lignes
+    .venv/bin/python scripts/build_maps.py --force    # recalcule tous les PNG (rendu modifié)
 
 Principe :
 - tout est projeté en Lambert-93 (EPSG:2154, en mètres), puis mis à l'échelle dans un cadre
   de WIDTH × HEIGHT pixels réels du TRMNL X ;
 - l'emprise est la même pour les 16 lignes : Paris ne bouge pas d'un plan à l'autre ;
 - le SVG est la source ; le PNG en est le rendu par Chrome sans interface, avec la police
-  Inter intégrée, pour que l'écran affiche exactement ce qu'on a vérifié.
+  Inter intégrée, pour que l'écran affiche exactement ce qu'on a vérifié ;
+- un PNG n'est recalculé que si son SVG a changé (ou s'il manque) : Chrome sur Ubuntu ne lisse
+  pas les bords exactement comme sur Mac, et la régénération mensuelle ne doit commiter que de
+  vrais changements de plan. Après une modification du rendu PNG lui-même, passer --force.
 """
 
 import base64
@@ -30,7 +34,7 @@ from shapely import affinity
 from shapely.geometry import LineString, MultiLineString, Point, Polygon, box, shape
 from shapely.ops import unary_union
 
-from common import DOCS, LINES, RAW, ROOT
+from common import DOCS, LINES, RAW, ROOT, write_text
 
 # --- Réglages, en pixels réels de l'écran (TRMNL X : 1872 × 1404, environ 227 ppp) ---------
 WIDTH, HEIGHT = 1230, 1300      # zone du plan (66 % de la largeur de l'écran)
@@ -274,7 +278,9 @@ def render_png(svg: str, out: Path, browser: str, faces: str) -> None:
 
 
 def main() -> None:
-    wanted = sys.argv[1:] or LINES
+    args = sys.argv[1:]
+    force = "--force" in args
+    wanted = [a for a in args if a != "--force"] or LINES
     unknown = set(wanted) - set(LINES)
     if unknown:
         sys.exit(f"Lignes inconnues : {unknown}")
@@ -292,12 +298,20 @@ def main() -> None:
     out_dir = DOCS / "maps"
     out_dir.mkdir(parents=True, exist_ok=True)
     browser, faces = chrome(), font_faces()
+    changed = 0
     for lid in wanted:
         svg = render_svg(lines[lid], tracks, points, seine, frame)
-        (out_dir / f"{lid}.svg").write_text(svg, encoding="utf-8")
-        render_png(svg, out_dir / f"{lid}.png", browser, faces)
+        png = out_dir / f"{lid}.png"
+        svg_written = write_text(out_dir / f"{lid}.svg", svg)
+        if svg_written or force or not png.exists():
+            render_png(svg, png, browser, faces)
+            changed += 1
+            state = "SVG modifié, PNG recalculé" if svg_written else "PNG recalculé"
+        else:
+            state = "inchangé"
         print(f"  ligne {lid:>4} : SVG {len(svg) / 1000:5.1f} Ko, "
-              f"PNG {(out_dir / f'{lid}.png').stat().st_size / 1000:5.1f} Ko")
+              f"PNG {png.stat().st_size / 1000:5.1f} Ko  {state}")
+    print(f"Plans recalculés : {changed} sur {len(wanted)}")
 
 
 if __name__ == "__main__":

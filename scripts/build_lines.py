@@ -30,7 +30,7 @@ from collections import Counter, defaultdict
 from datetime import date
 from pathlib import Path
 
-from common import AUTOMATIC, DOCS, LINES, PAGES_URL, RAW, START_TERMINUS
+from common import AUTOMATIC, DOCS, LINES, PAGES_URL, RAW, START_TERMINUS, write_json
 
 SHORT_MAX = 18          # longueur maximale d'un nom court
 MIN_SHARE = 0.10        # part minimale des trajets d'un sens pour qu'une variante compte
@@ -414,21 +414,24 @@ def main() -> None:
     for p in problems:
         print("ÉCART", p)
 
+    # Écriture seulement si le contenu change, dates mises à part (voir common.write_json).
     (DOCS / "lines").mkdir(parents=True, exist_ok=True)
+    written = []
     for data in lines:
         path = DOCS / "lines" / f"{data['index']}.json"
-        path.write_text(json.dumps({**data, "source": source}, ensure_ascii=False, indent=1) + "\n",
-                        encoding="utf-8")
+        if write_json(path, {**data, "source": source}):
+            written.append(path.name)
     index = {"generated_at": date.today().isoformat(), "source": source,
              "rotation": "lines/N.json, N = (temps Unix // 3600) mod 16", "lines": lines}
-    (DOCS / "lines.json").write_text(json.dumps(index, ensure_ascii=False, indent=1) + "\n",
-                                     encoding="utf-8")
+    if write_json(DOCS / "lines.json", index):
+        written.append("lines.json")
 
     print(f"{'#':>2} {'ligne':>5}  {'stations':>8}  sous-titre")
     for d in lines:
         size = (DOCS / "lines" / f"{d['index']}.json").stat().st_size
         print(f"{d['index']:>2} {d['id']:>5}  {d['station_count']:>8}  {d['subtitle']}  ({size / 1000:.1f} Ko)")
     print(f"docs/lines.json : {(DOCS / 'lines.json').stat().st_size / 1000:.1f} Ko")
+    print(f"Fichiers réécrits : {', '.join(written) if written else 'aucun (contenu inchangé)'}")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,85 @@
+# Régénération des données et des plans, publiés par GitHub Pages depuis docs/.
+#
+# Chaque mois (et à la demande, onglet Actions → « Run workflow ») : téléchargement des données
+# IDFM et IGN, puis build_lines.py et build_maps.py. Les scripts n'écrivent un fichier que si son
+# contenu change, dates mises à part : sans changement réel du réseau, rien n'est commité.
+#
+# Le commit est fait par github-actions[bot] sur la branche lancée (main pour la tâche planifiée).
+# Avant de travailler en local après une régénération : git pull.
+
+name: Régénération mensuelle
+
+on:
+  schedule:
+    # Le 3 de chaque mois à 03:17 UTC. La nuit, loin des republications du GTFS par IDFM, pendant
+    # lesquelles le fichier renvoie 404 (vues le 2026-12-19 vers 12 h 50 et 16 h 50, heure de
+    # Paris) ; et pas à l'heure pile, où les tâches planifiées de GitHub prennent du retard.
+    - cron: "17 3 3 * *"
+  workflow_dispatch:
+    inputs:
+      force_png:
+        description: "Recalculer tous les PNG, même si les SVG n'ont pas changé"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write     # pousser le commit de docs/
+  actions: write      # réactiver le workflow (règle des 60 jours, dernière étape)
+
+concurrency:
+  group: rebuild
+  cancel-in-progress: false
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Dépendances Python
+        run: pip install -r requirements.txt
+
+      # Chrome (google-chrome) est préinstallé sur les machines Ubuntu de GitHub :
+      # build_maps.py le trouve tout seul.
+      - name: Télécharger les données IDFM et IGN
+        run: python scripts/fetch_data.py
+
+      - name: Fichiers des lignes
+        run: python scripts/build_lines.py
+
+      - name: Plans
+        run: python scripts/build_maps.py ${{ inputs.force_png && '--force' || '' }}
+
+      - name: Commiter docs/ s'il a changé
+        run: |
+          git add docs/
+          if git diff --cached --quiet; then
+            echo "Aucun changement dans docs/ : rien à commiter." | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          published=$(python -c "import json; print(json.load(open('data/raw/manifest.json'))['files']['IDFM-gtfs.zip']['published'])")
+          {
+            echo "Régénération mensuelle : données IDFM du ${published}"
+            echo
+            git diff --cached --stat
+          } > "$RUNNER_TEMP/message.txt"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit --quiet -F "$RUNNER_TEMP/message.txt"
+          git pull --rebase --quiet origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"
+          { echo '```'; git show --stat --format='%h %s' HEAD; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+
+      # GitHub désactive les tâches planifiées d'un dépôt public après 60 jours sans activité.
+      # Réactiver le workflow (déjà actif) remet ce compteur à zéro, sans commit vide.
+      - name: Garder la tâche planifiée active
+        if: always() && github.event_name == 'schedule'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X PUT "repos/${GITHUB_REPOSITORY}/actions/workflows/rebuild.yml/enable"
