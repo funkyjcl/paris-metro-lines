@@ -78,7 +78,8 @@
        ],
        "lines_total": 2
       }
-     ]
+     ],
+     "towards_short": "Pré Saint-Gervais"
     },
     {
      "towards": "Louis Blanc",
@@ -91,7 +92,8 @@
        "connections": [],
        "lines_total": 1
       }
-     ]
+     ],
+     "towards_short": "Louis Blanc"
     }
    ]
   },

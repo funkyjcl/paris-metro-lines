@@ -1,1 +1,70 @@
+{% comment %}
+  Styles communs à toutes les vues (TRMNL ajoute ce fichier devant chaque gabarit).
+  Unités en pixels CSS : le TRMNL X fait 1040 × 780 px CSS, agrandis 1,8 fois à l'affichage.
+  Le tracé de la liste (rail, points, embranchements) est dessiné en CSS, sans image ni police
+  de symboles : ├ et └ sont deux traits, ce qui reste net quelle que soit la police chargée.
+{% endcomment %}
+<style>
+  .mdm, .mdm-empty { font-family: "Inter Variable", Inter, sans-serif; color: #000; }
+  .mdm { display: flex; width: 100%; height: 100%; gap: 18px; }
+  .mdm-left { flex: 0 0 34%; display: flex; flex-direction: column; min-width: 0; min-height: 0; }
+  .mdm-right { flex: 1 1 auto; display: flex; align-items: center; justify-content: center; min-width: 0; min-height: 0; }
+  .mdm-right img { display: block; max-width: 100%; max-height: 100%; object-fit: contain; }
 
+  /* En-tête : pastille, nom, sous-titre. */
+  .mdm-head { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
+  .mdm-roundel { flex: 0 0 auto; width: 64px; height: 64px; border-radius: 50%; background: #000; color: #fff;
+                 display: flex; align-items: center; justify-content: center;
+                 font-size: 38px; font-weight: 800; line-height: 1; letter-spacing: -1px; }
+  .mdm-roundel sup { font-size: 17px; font-weight: 700; margin-left: 1px; align-self: flex-start; margin-top: 12px; letter-spacing: 0; }
+  .mdm-name { font-size: 34px; font-weight: 800; line-height: 1.05; }
+  .mdm-sub { font-size: 16px; font-weight: 500; color: #444; margin-top: 4px; }
+
+  /* Liste : une grille remplie colonne par colonne, N rangées calculées dans le gabarit. */
+  .mdm-list { flex: 1 1 auto; min-height: 0; margin: 0; padding: 0; list-style: none;
+              display: grid; grid-auto-flow: column; column-gap: 6px; align-content: start;
+              grid-template-rows: repeat(var(--rows), minmax(0, var(--row-max))); }
+  .mdm-list--1 { grid-template-columns: minmax(0, 1fr); --row-max: 34px; font-size: 19px; }
+  .mdm-list--1.mdm-list--short { --row-max: 52px; font-size: 26px; }
+  .mdm-list--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); --row-max: 34px; font-size: 14.5px; }
+
+  /* Géométrie du tracé : rail principal en x = --mx, rail de branche en x = --bx (bords gauches, 4 px de large),
+     texte à --tx (rail principal) ou --btx (branche). Le mode deux colonnes resserre tout. */
+  .mdm-list--1 { --mx: 5px; --bx: 25px; --tx: 26px; --btx: 48px; }
+  .mdm-list--2 { --mx: 4px; --bx: 19px; --tx: 21px; --btx: 37px; }
+
+  .mdm-row { position: relative; display: flex; align-items: center; min-height: 0;
+             white-space: nowrap; overflow: hidden; font-weight: 600;
+             padding-left: var(--tx); background-repeat: no-repeat; --x: calc(var(--mx) + 2px); }
+  .mdm-row > span { overflow: hidden; text-overflow: ellipsis; }
+
+  /* Rails : un dégradé uni par trait, empilés quand il en faut plusieurs. */
+  .mdm-rail      { background-image: linear-gradient(#000, #000); background-size: 4px 100%; background-position: var(--mx) 0; }
+  .mdm-rail--top { background-image: linear-gradient(#000, #000); background-size: 4px 50%;  background-position: var(--mx) 0; }
+  .mdm-rail--bot { background-image: linear-gradient(#000, #000); background-size: 4px 50%;  background-position: var(--mx) 100%; }
+
+  /* Point de station, centré sur son rail. */
+  .mdm-st::after { content: ""; position: absolute; left: calc(var(--x) - 5px); top: 50%; margin-top: -7px;
+                   width: 14px; height: 14px; box-sizing: border-box; border-radius: 50%;
+                   background: #fff; border: 3px solid #000; }
+  .mdm-st--term { font-weight: 800; }
+  .mdm-st--term::after { left: calc(var(--x) - 7px); margin-top: -9px; width: 18px; height: 18px; border-width: 4px; }
+
+  /* Stations d'une branche, sur le second rail ; « cont » : le rail principal continue à côté. */
+  .mdm-in { --x: calc(var(--bx) + 2px); padding-left: var(--btx); }
+  .mdm-in.mdm-solo { background-image: linear-gradient(#000, #000); background-size: 4px 100%; background-position: var(--bx) 0; }
+  .mdm-in.mdm-end  { background-image: linear-gradient(#000, #000); background-size: 4px 50%;  background-position: var(--bx) 0; }
+  .mdm-in.mdm-cont { background-image: linear-gradient(#000, #000), linear-gradient(#000, #000);
+                     background-size: 4px 100%, 4px 100%; background-position: var(--mx) 0, var(--bx) 0; }
+  .mdm-in.mdm-cont.mdm-end { background-size: 4px 100%, 4px 50%; }
+
+  /* En-tête de branche : ├ (le rail continue) ou └ (dernière branche d'une fourche), puis départ du second rail.
+     Dans une boucle, la ligne reprend après les deux sens : le rail principal ne s'arrête pas. */
+  .mdm-br { padding-left: var(--btx); font-size: 0.85em; font-weight: 700; color: #333;
+            background-image: linear-gradient(#000, #000), linear-gradient(#000, #000), linear-gradient(#000, #000);
+            background-size: 4px 100%, calc(var(--bx) - var(--mx) + 4px) 4px, 4px 50%;
+            background-position: var(--mx) 0, var(--mx) 50%, var(--bx) 100%; }
+  .mdm-br--last { background-size: 4px 50%, calc(var(--bx) - var(--mx) + 4px) 4px, 4px 50%; }
+
+  .mdm-empty { font-size: 24px; font-weight: 600; }
+</style>

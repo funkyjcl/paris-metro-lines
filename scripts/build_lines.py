@@ -326,7 +326,10 @@ def build_line(index: int, line: str, patterns: dict, stations: dict, overrides:
         else:
             for branch in section["branches"]:
                 ids += branch["stations"]
-                branch["towards"] = stations[branch["towards"]]["name"]
+                # Nom court de la destination, pour l'en-tête de branche de l'écran (« vers Louis Aragon »).
+                towards = station_json(branch["towards"], line, stations, termini, overrides)
+                branch["towards"] = towards["name"]
+                branch["towards_short"] = towards["short_name"]
                 branch["stations"] = [station_json(z, line, stations, termini, overrides)
                                       for z in branch["stations"]]
 

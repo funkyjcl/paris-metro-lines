@@ -325,7 +325,8 @@
        "connections": [],
        "lines_total": 1
       }
-     ]
+     ],
+     "towards_short": "Mairie d’Ivry"
     },
     {
      "towards": "Villejuif–Louis Aragon",
@@ -362,7 +363,8 @@
        "connections": [],
        "lines_total": 2
       }
-     ]
+     ],
+     "towards_short": "Louis Aragon"
     }
    ]
   }

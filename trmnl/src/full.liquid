@@ -1,20 +1,84 @@
-{%- comment -%}
-  Étape 0 — sonde. Ce gabarit ne sert qu'à vérifier, sur le vrai TRMNL, que l'URL de polling
-  tourne : le numéro du fichier reçu change à chaque heure.
-  Il sera remplacé à l'étape 4 par le vrai plan.
-{%- endcomment -%}
-<div class="layout layout--col layout--center gap--large">
-  {%- if probe %}
-  <span class="value value--xxxlarge">{{ index }}</span>
-  <span class="title">Fichier reçu : {{ file }}</span>
-  {%- else %}
-  <span class="title">Aucune donnée reçue</span>
-  {%- endif %}
-  <span class="description">Données lues : {{ trmnl.plugin_settings.data_fetched_utc }}</span>
-  <span class="description">Écran généré : {{ trmnl.system.timestamp_utc }}</span>
-  <span class="label">Attendu : {{ "now" | date: "%s" | divided_by: 3600 | modulo: 16 }} (calcul refait au rendu)</span>
+{% comment %}
+  Vue plein écran du plugin « Métro du moment ».
+  Les variables viennent du fichier lines/N.json lu par l'URL de polling (index, id, name, subtitle,
+  station_count, map_url, sections…). Aucun appel réseau ici en dehors de l'image du plan.
+
+  Liste des stations :
+  - une colonne jusqu'à 26 stations (nom complet s'il tient, sinon nom court), deux au-delà (noms courts) ;
+  - les sections « common » sont sur le rail principal ; « fork » (fourche) et « loop » (boucle à sens
+    unique) ouvrent un second rail, annoncé par un en-tête ├ ou └ ;
+  - les terminus sont en gras, avec un point plus gros.
+{% endcomment %}
+
+{% assign headers = 0 %}
+{% for section in sections %}
+  {% if section.kind != "common" %}{% assign headers = headers | plus: section.branches.size %}{% endif %}
+{% endfor %}
+{% assign rows = station_count | plus: headers %}
+{% if station_count > 26 %}
+  {% assign cols = 2 %}{% assign per_col = rows | plus: 1 | divided_by: 2 %}
+{% else %}
+  {% assign cols = 1 %}{% assign per_col = rows %}
+{% endif %}
+{% assign last_section = sections | last %}
+
+<div class="layout layout--row layout--stretch">
+  {% if sections == blank %}
+    <div class="mdm-empty">Données de la ligne indisponibles pour le moment.</div>
+  {% else %}
+  <div class="mdm">
+    <div class="mdm-left">
+      <div class="mdm-head">
+        <div class="mdm-roundel">{% if id contains "bis" %}{{ id | remove: "bis" }}<sup>bis</sup>{% else %}{{ id }}{% endif %}</div>
+        <div>
+          <div class="mdm-name">{{ name }}</div>
+          <div class="mdm-sub">{{ subtitle }}</div>
+        </div>
+      </div>
+
+      <ol class="mdm-list mdm-list--{{ cols }}{% if rows <= 14 %} mdm-list--short{% endif %}" style="--rows: {{ per_col }}">
+        {% for section in sections %}
+          {% assign outer = forloop %}
+          {% if section.kind == "common" %}
+            {% for st in section.stations %}
+              {% if outer.first and forloop.first %}{% assign rail = "mdm-rail--bot" %}
+              {% elsif outer.last and forloop.last %}{% assign rail = "mdm-rail--top" %}
+              {% else %}{% assign rail = "mdm-rail" %}{% endif %}
+              <li class="mdm-row mdm-st {{ rail }}{% if st.terminus %} mdm-st--term{% endif %}">
+                <span>{% if cols == 1 and st.name.size <= 28 %}{{ st.name }}{% else %}{{ st.short_name }}{% endif %}</span>
+              </li>
+            {% endfor %}
+          {% else %}
+            {% for branch in section.branches %}
+              {% assign keep_main = true %}
+              {% if section.kind == "fork" and forloop.last %}{% assign keep_main = false %}{% endif %}
+              {% if section.kind == "loop" %}{% assign head = "mdm-br--loop" %}
+              {% elsif forloop.last %}{% assign head = "mdm-br--last" %}
+              {% else %}{% assign head = "mdm-br--tee" %}{% endif %}
+              <li class="mdm-row mdm-br {{ head }}"><span>→ {{ branch.towards_short }}</span></li>
+              {% for st in branch.stations %}
+                {% if keep_main %}{% assign rail = "mdm-cont" %}{% else %}{% assign rail = "mdm-solo" %}{% endif %}
+                {% if forloop.last %}{% assign rail = rail | append: " mdm-end" %}{% endif %}
+                {% if forloop.last and keep_main == false %}{% assign rail = "mdm-end" %}{% endif %}
+                <li class="mdm-row mdm-st mdm-in {{ rail }}{% if st.terminus %} mdm-st--term{% endif %}">
+                  <span>{% if cols == 1 and st.name.size <= 25 %}{{ st.name }}{% else %}{{ st.short_name }}{% endif %}</span>
+                </li>
+              {% endfor %}
+            {% endfor %}
+          {% endif %}
+        {% endfor %}
+      </ol>
+    </div>
+
+    <div class="mdm-right">
+      <img src="{{ map_url }}" alt="Plan de la {{ name | downcase }}">
+    </div>
+  </div>
+  {% endif %}
 </div>
+
 <div class="title_bar">
-  <span class="title">Métro du moment</span>
-  <span class="instance">Sonde de l'étape 0</span>
+  <img class="image" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Ccircle cx='14' cy='14' r='13'/%3E%3Cpath fill='%23fff' d='M7 20V8h3l4 6 4-6h3v12h-3v-7l-4 6-4-6v7z'/%3E%3C/svg%3E" alt="">
+  <span class="title">Métro du moment · 1 ligne sur 16</span>
+  <span class="instance">Données IDFM (Licence Ouverte, Licence Mobilités) · IGN BD TOPO</span>
 </div>

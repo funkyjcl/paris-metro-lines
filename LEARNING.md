@@ -223,3 +223,36 @@ Mention retenue pour le bandeau de l'écran : « Données IDFM (Licence Ouverte,
 3. **`shapely.ops.transform` est déprécié** dans shapely 2 : `shapely.transform` applique la projection à tout un tableau de coordonnées d'un coup (numpy), bien plus vite.
 4. **Une étiquette au bord du cadre.** « Rosny-Bois-Perrier », centrée au-dessus du terminus, débordait à droite. Les positions dessus/dessous existent aussi alignées sur le point.
 5. **Regarder les 16 plans d'un coup.** Une planche contact (les 16 PNG réduits sur une image) montre en une fois ce que 16 ouvertures de fichier cachent : c'est là qu'on a vu la ligne 14 sans Gare de Lyon.
+
+## Étape 4 — Le gabarit Liquid et les aperçus (2026-12-19)
+
+### Ce que j'ai appris
+
+**La structure imposée par le framework TRMNL.** Sur trmnl.com, la plateforme fournit l'écran (`screen`) et la vue (`view view--full`) ; le gabarit ne fournit que deux frères : un `layout` (exactement un par vue) et, en option, une `title_bar`. Le TRMNL X est un écran `screen--v2 screen--lg` de 1040 × 780 px CSS, agrandi 1,8 fois, en 16 gris, avec la police Inter Variable que TRMNL sert lui-même.
+
+**Liquid calcule, CSS dessine.** Le gabarit compte les rangées (stations + en-têtes de branche) et en déduit le nombre de colonnes et de rangées par colonne. Une grille CSS remplie colonne par colonne (`grid-auto-flow: column`) répartit ensuite la liste, chaque rangée prenant au plus 34 px. Le tracé (rail, points, ├ et └) est fait de dégradés unis empilés en arrière-plan de chaque rangée : aucune image, aucun caractère spécial dont le rendu dépendrait de la police.
+
+**Choisir le nom affiché sans mesurer le texte.** Liquid ne sait pas mesurer une largeur. En une colonne, le nom complet est affiché s'il fait au plus 28 caractères, sinon le nom court ; en deux colonnes, toujours le nom court. Un contrôle avec Pillow et la police Inter vérifie que rien ne déborde.
+
+**Des aperçus fidèles sans Firefox.** `trmnlp build --png` pilote Firefox par Selenium. Mais `trmnlp build --width 1872 --height 1404` seul produit déjà le HTML avec les classes exactes du TRMNL X. Chrome sans interface le capture, Pillow le réduit à 16 gris.
+
+**Forcer une ligne en local.** Les champs personnalisés de `.trmnlp.yml` acceptent `{{ env.X }}` : `metro_line: '{{ env.METRO_LINE }}'`, et l'URL de polling locale prend cet indice s'il est donné, l'heure sinon.
+
+### Glossaire
+
+| Terme | Définition |
+| --- | --- |
+| **`layout` / `title_bar`** | Le conteneur de contenu d'une vue et la barre de titre, frères dans la vue. |
+| **Grille CSS** | Mise en page en rangées et colonnes ; `grid-auto-flow: column` remplit colonne après colonne. |
+| **`minmax(0, 34px)`** | Une rangée qui grandit jusqu'à 34 px si la place le permet, et rétrécit sinon. |
+| **Dégradé uni** | `linear-gradient(#000, #000)` : un rectangle noir qu'on peut placer et dimensionner en arrière-plan. |
+| **Data URI** | Une ressource (ici l'icône SVG) écrite dans l'adresse elle-même : aucun appel réseau. |
+| **Quantification** | Ramener chaque pixel au plus proche des 16 niveaux de gris de l'écran. |
+
+### Pièges rencontrés
+
+1. **Mes éléments étaient en Times.** Le framework applique Inter à ses propres classes (`title`, `label`…), pas aux éléments maison. Solution : `font-family: "Inter Variable", Inter` sur le conteneur du plugin.
+2. **Les en-têtes de branche en capitales débordaient** (« VERS MAIRIE D’IV… »). Ils sont devenus « → Mairie d’Ivry », en casse normale, avec le nom court de la destination (`towards_short`, ajouté à `lines.json`).
+3. **Deux colonnes de 166 px, c'est étroit.** « Le Kremlin-Bicêtre » était tronqué dans sa branche. Le second rail a été rapproché, l'écart entre colonnes réduit et la police passée à 14,5 px. Les positions des rails sont des variables CSS (`--mx`, `--bx`), réglées une fois par mode.
+4. **Le bac à sable de la session empêche Ruby de joindre `127.0.0.1`.** Les commandes `trmnlp build` doivent être lancées hors bac à sable : c'est une limite de l'environnement de travail, pas du projet.
+

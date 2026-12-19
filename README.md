@@ -27,6 +27,7 @@ https://funkyjcl.github.io/paris-metro-lines/lines/{{ "now" | date: "%s" | divid
 | `scripts/` | Téléchargement des données et génération des fichiers publiés |
 | `docs/` | Racine de GitHub Pages : ce que TRMNL lit |
 | `trmnl/` | Plugin TRMNL (`settings.yml`, gabarits Liquid), géré avec `trmnlp` |
+| `previews/` | Aperçus plein écran sur TRMNL X (1872 × 1404, 16 gris) et planche contact |
 | `LEARNING.md` | Journal d'apprentissage, étape par étape |
 
 ## Prérequis
@@ -77,13 +78,32 @@ python3 -m http.server 8000 -b 127.0.0.1 -d docs   # terminal 1 : docs/ comme le
 cd trmnl && trmnlp serve                           # terminal 2 : aperçu sur http://localhost:4567
 ```
 
+`METRO_LINE=7 trmnlp serve` force une ligne (indice 0 à 15) au lieu de suivre l'heure.
+
+Pour régénérer les 16 aperçus de `previews/` (le script lance lui-même le serveur local) :
+
+```sh
+.venv/bin/python scripts/build_previews.py          # 16 PNG + previews/planche.png
+.venv/bin/python scripts/build_previews.py 7 13     # quelques lignes seulement
+```
+
+Le HTML vient de `trmnlp build --width 1872 --height 1404` (classes d'écran du TRMNL X) ; la capture est faite par Chrome, puis ramenée à 16 gris.
+
+### Le gabarit
+
+- `trmnl/src/full.liquid` : à gauche (34 %) la pastille, le nom, le sous-titre et la liste ; à droite le plan, centré ; en bas la barre de titre avec la mention des sources.
+- `trmnl/src/shared.liquid` : les styles. Le tracé de la liste (rail, points, embranchements ├ └) est dessiné en CSS.
+- Une colonne jusqu'à 26 stations (nom complet jusqu'à 28 caractères, sinon nom court), deux colonnes au-delà (noms courts). Les terminus sont en gras.
+- Seul appel réseau au rendu : l'image du plan. L'icône de la barre de titre est un SVG intégré.
+- `trmnlp lint` signale les tailles de police en px : c'est voulu, le plugin vise le seul TRMNL X et la liste doit tenir exactement en hauteur.
+
 ## État d'avancement
 
 - [x] Étape 0 — initialisation et test de l'URL tournante en production
 - [x] Étape 1 — données brutes et licences
 - [x] Étape 2 — `lines.json` et fichiers par ligne
 - [x] Étape 3 — plans SVG et PNG
-- [ ] Étape 4 — gabarit Liquid et aperçus
+- [x] Étape 4 — gabarit Liquid et aperçus
 - [ ] Étape 5 — publication et régénération mensuelle
 - [ ] Étape 6 — configuration TRMNL et bilan
 

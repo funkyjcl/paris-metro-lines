@@ -236,7 +236,8 @@
        "connections": [],
        "lines_total": 2
       }
-     ]
+     ],
+     "towards_short": "Les Courtilles"
     },
     {
      "towards": "Saint-Denis–Université",
@@ -307,7 +308,8 @@
        "connections": [],
        "lines_total": 1
       }
-     ]
+     ],
+     "towards_short": "Université"
     }
    ]
   }

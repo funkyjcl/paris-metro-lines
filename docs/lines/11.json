@@ -65,7 +65,8 @@
        "connections": [],
        "lines_total": 1
       }
-     ]
+     ],
+     "towards_short": "Pont de St-Cloud"
     },
     {
      "towards": "Gare d’Austerlitz",
@@ -96,7 +97,8 @@
        "connections": [],
        "lines_total": 1
       }
-     ]
+     ],
+     "towards_short": "Gare d’Austerlitz"
     }
    ]
   },
