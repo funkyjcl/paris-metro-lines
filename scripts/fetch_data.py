@@ -14,6 +14,7 @@ Seule la bibliothèque standard est utilisée : urllib suffit pour des GET simpl
 
 import argparse
 import email.utils
+import gzip
 import json
 import ssl
 import sys
@@ -61,6 +62,18 @@ def get(url: str, params: dict | None = None) -> urllib.request.addinfourl:
     return urllib.request.urlopen(request, timeout=120, context=SSL_CONTEXT)
 
 
+def read_json(response) -> dict:
+    """Corps JSON d'une réponse, décompressé s'il arrive en gzip.
+
+    On ne demande pas de compression, mais le 2026-12-19 le portail IDFM a renvoyé une fois le jeu
+    « gares » en gzip (octets 1f 8b), sans doute depuis son cache : urllib ne décompresse pas seul.
+    """
+    body = response.read()
+    if response.headers.get("Content-Encoding") == "gzip" or body[:2] == b"\x1f\x8b":
+        body = gzip.decompress(body)
+    return json.loads(body)
+
+
 def save_json(name: str, data: dict) -> int:
     path = RAW / name
     path.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
@@ -71,7 +84,7 @@ def fetch_idfm(dataset: str, where: str | None) -> tuple[dict, str]:
     """Export GeoJSON d'un jeu IDFM, filtré côté serveur sur le mode métro."""
     url = f"{IDFM_API}/{dataset}/exports/geojson"
     with get(url, {"where": where} if where else None) as response:
-        data = json.load(response)
+        data = read_json(response)
     return data, url
 
 
@@ -146,7 +159,7 @@ def fetch_wfs(typename: str, cql: str) -> tuple[dict, str]:
         "SRSNAME": "EPSG:4326", "CQL_FILTER": cql, "COUNT": "5000",
     }
     with get(IGN_WFS, params) as response:
-        data = json.load(response)
+        data = read_json(response)
     if data.get("numberMatched", 0) > data.get("numberReturned", 0):
         sys.exit(f"{typename} : {data['numberMatched']} objets, pagination nécessaire")
     return data, IGN_WFS
