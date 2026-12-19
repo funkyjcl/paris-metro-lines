@@ -27,6 +27,7 @@ https://funkyjcl.github.io/paris-metro-lines/lines/{{ "now" | date: "%s" | divid
 | `scripts/` | Téléchargement des données et génération des fichiers publiés |
 | `docs/` | Racine de GitHub Pages : ce que TRMNL lit |
 | `trmnl/` | Plugin TRMNL (`settings.yml`, gabarits Liquid), géré avec `trmnlp` |
+| `.github/workflows/` | Régénération mensuelle de `docs/` |
 | `previews/` | Aperçus plein écran sur TRMNL X (1872 × 1404, 16 gris) et planche contact |
 | `LEARNING.md` | Journal d'apprentissage, étape par étape |
 
@@ -67,9 +68,12 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt   # une fois
 ```sh
 .venv/bin/python scripts/build_maps.py          # docs/maps/<ligne>.svg et .png, ≈ 20 s
 .venv/bin/python scripts/build_maps.py 7 10     # quelques lignes seulement
+.venv/bin/python scripts/build_maps.py --force  # recalcule tous les PNG (après une modification du rendu)
 ```
 
 Il faut Google Chrome (variable `CHROME` pour un autre chemin). Le plan fait 1230 × 1300 px, avec la même emprise pour les 16 lignes. La police Inter est dans `fonts/` (licence [OFL](fonts/OFL-Inter.txt)).
+
+Un PNG n'est recalculé que si son SVG a changé ou s'il manque. Chaque capture de Chrome est refaite jusqu'à obtenir deux images identiques de suite.
 
 ## Prévisualiser le plugin en local
 
@@ -97,6 +101,26 @@ Le HTML vient de `trmnlp build --width 1872 --height 1404` (classes d'écran du 
 - Seul appel réseau au rendu : l'image du plan. L'icône de la barre de titre est un SVG intégré.
 - `trmnlp lint` signale les tailles de police en px : c'est voulu, le plugin vise le seul TRMNL X et la liste doit tenir exactement en hauteur.
 
+## Régénération mensuelle
+
+Le workflow [`.github/workflows/rebuild.yml`](.github/workflows/rebuild.yml) refait toute la chaîne sur une machine Ubuntu de GitHub : `fetch_data.py`, `build_lines.py`, `build_maps.py`. Il commite `docs/` seulement si un fichier a changé ; GitHub Pages republie alors le site.
+
+| Quand | Comment |
+| --- | --- |
+| Le 3 de chaque mois, 03:17 UTC | Automatique (tâche planifiée) |
+| À la demande | Onglet **Actions** → *Régénération mensuelle* → **Run workflow**, ou `gh workflow run rebuild.yml` |
+| Après une modification du rendu des plans | Même chose, en cochant *Recalculer tous les PNG* |
+
+**Rien à commiter, le plus souvent.** IDFM republie le GTFS plusieurs fois par jour : si on comparait les fichiers tels quels, la date changerait à chaque passage. Les scripts n'écrivent donc un fichier que si son contenu change, dates mises à part (`generated_at`, `gtfs_published`). Un fichier inchangé garde sa date d'origine.
+
+**Le créneau.** La nuit, parce que le fichier GTFS renvoie 404 pendant quelques minutes à chaque republication par IDFM (vu le 2026-12-19 vers 12 h 50 et 16 h 50, heure de Paris). En CI, il n'y a pas de copie locale de secours : si le téléchargement échoue, le workflow échoue, rien n'est publié, et GitHub envoie un courriel. Il suffit de le relancer.
+
+**La règle des 60 jours.** GitHub désactive les tâches planifiées d'un dépôt public sans activité depuis 60 jours. La dernière étape du workflow réactive la tâche, ce qui remet ce compteur à zéro sans commit vide.
+
+**Après une régénération, `git pull` avant de travailler en local** : le commit de `github-actions[bot]` est sur `main`.
+
+Les deux avertissements `ÉCART` du journal (terminus des lignes 4 et 14) sont connus. Le jeu « gares » d'IDFM désigne encore les anciens terminus (Mairie de Montrouge, Olympiades), alors que le GTFS fait foi.
+
 ## État d'avancement
 
 - [x] Étape 0 — initialisation et test de l'URL tournante en production
@@ -104,7 +128,7 @@ Le HTML vient de `trmnlp build --width 1872 --height 1404` (classes d'écran du 
 - [x] Étape 2 — `lines.json` et fichiers par ligne
 - [x] Étape 3 — plans SVG et PNG
 - [x] Étape 4 — gabarit Liquid et aperçus
-- [ ] Étape 5 — publication et régénération mensuelle
+- [x] Étape 5 — publication et régénération mensuelle
 - [ ] Étape 6 — configuration TRMNL et bilan
 
 Le parcours, les décisions et les pièges de chaque étape : [LEARNING.md](LEARNING.md).

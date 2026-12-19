@@ -256,3 +256,46 @@ Mention retenue pour le bandeau de l'écran : « Données IDFM (Licence Ouverte,
 3. **Deux colonnes de 166 px, c'est étroit.** « Le Kremlin-Bicêtre » était tronqué dans sa branche. Le second rail a été rapproché, l'écart entre colonnes réduit et la police passée à 14,5 px. Les positions des rails sont des variables CSS (`--mx`, `--bx`), réglées une fois par mode.
 4. **Le bac à sable de la session empêche Ruby de joindre `127.0.0.1`.** Les commandes `trmnlp build` doivent être lancées hors bac à sable : c'est une limite de l'environnement de travail, pas du projet.
 
+
+## Étape 5 — La régénération mensuelle (2026-12-19)
+
+### Ce que j'ai appris
+
+**Un workflow GitHub Actions, c'est le Mac rejoué sur une machine louée.** Le fichier `.github/workflows/rebuild.yml` décrit une suite d'étapes exécutées sur une machine Ubuntu neuve : récupérer le dépôt, installer Python 3.11 et les dépendances de `requirements.txt`, puis lancer les trois scripts dans l'ordre. Chrome est déjà installé sur ces machines. Deux déclencheurs : `schedule` (une expression cron, ici le 3 de chaque mois à 03:17 UTC) et `workflow_dispatch` (le bouton « Run workflow »).
+
+**« Commiter seulement si ça a changé » demande des fichiers reproductibles.** `git diff --cached --quiet` dit s'il y a quelque chose à commiter, mais encore faut-il que deux exécutions sur les mêmes données donnent les mêmes octets. Trois obstacles l'empêchaient :
+- les dates (`generated_at`, `gtfs_published`) changent tous les jours, car IDFM republie le GTFS plusieurs fois par jour même quand le métro ne change pas : les scripts comparent maintenant le contenu sans les dates avant d'écrire ;
+- Chrome sur Ubuntu ne lisse pas les bords exactement comme sur Mac : un PNG n'est recalculé que si son SVG a changé ;
+- Pillow ne mesurait pas le texte de la même façon sur les deux machines (voir les pièges).
+
+**Vérifié en vrai.** Les données retéléchargées à 19 h 52 contenaient un GTFS republié à 16 h 53 (0,8 Mo de plus) : aucun fichier réécrit, aucun plan recalculé. Le premier passage en CI a, lui, commité 15 plans : c'est ce qui a révélé l'écart de Pillow.
+
+**Le commit du robot.** Le workflow a le droit d'écrire dans le dépôt (`permissions: contents: write`) et commite sous le nom `github-actions[bot]`. Son message donne la date des données et la liste des fichiers modifiés. GitHub Pages republie le site à chaque commit de `docs/`, y compris ceux du robot.
+
+**La règle des 60 jours.** GitHub désactive les tâches planifiées d'un dépôt public resté 60 jours sans activité. Ici, il peut se passer des mois sans changement, donc sans commit. La parade : un appel à l'API GitHub qui réactive le workflow déjà actif, ce qui remet le compteur à zéro (`permissions: actions: write`).
+
+| Choix | Retenu | Pourquoi |
+| --- | --- | --- |
+| Moment | Le 3 du mois, 03:17 UTC | La nuit, loin des republications du GTFS (404 pendant quelques minutes) ; pas à l'heure pile, où GitHub prend du retard |
+| Échec d'un téléchargement | Le workflow échoue | Rien n'est publié, l'ancien site reste en ligne, GitHub envoie un courriel |
+| Avertissements `ÉCART` | Non bloquants | Ils viennent du jeu « gares » périmé (étape 2) ; les rendre bloquants empêcherait toute mise à jour |
+| Garder la tâche active | Appel direct à l'API | Pas d'action tierce, pas de commit vide |
+
+### Glossaire
+
+| Terme | Définition |
+| --- | --- |
+| **Workflow** | Fichier YAML de `.github/workflows/` qui décrit des tâches lancées par GitHub sur ses machines. |
+| **Cron** | Notation d'une heure de déclenchement : `17 3 3 * *` = minute 17, heure 3, jour 3, chaque mois, chaque jour de la semaine (en UTC). |
+| **`workflow_dispatch`** | Déclenchement manuel, avec des options (ici : recalculer tous les PNG). |
+| **`GITHUB_TOKEN`** | Jeton temporaire créé pour chaque exécution, avec les seuls droits déclarés dans `permissions`. Rien à stocker. |
+| **Idempotent** | Qu'on lance une ou dix fois la même opération sur les mêmes données, le résultat est le même. |
+| **raqm** | Bibliothèque de mise en forme du texte (crénage, scripts complexes) que Pillow utilise quand elle est installée. |
+
+### Pièges rencontrés
+
+1. **Pillow ne mesure pas le texte pareil sur Mac et sur Ubuntu.** Sur Ubuntu, Pillow dispose de raqm et applique le crénage de la police Inter ; sur le Mac, non. Les étiquettes placées à gauche de leur point se décalaient de 0,5 à 1 px, et la CI a commité 15 SVG modifiés au premier passage (`bfb3573`). Solution : forcer le moteur simple (`layout_engine=ImageFont.Layout.BASIC`), identique partout. Les SVG sont redevenus identiques à l'octet près.
+2. **Chrome peut capturer avant d'avoir tout dessiné.** En comparant les PNG pixel par pixel, un morceau du bas du plan de la ligne 4 manquait depuis l'étape 3, sans que personne l'ait vu. La capture est maintenant refaite jusqu'à deux images identiques de suite.
+3. **IDFM republie le GTFS plusieurs fois par jour**, pas seulement vers 12 h 50 : une seconde republication a eu lieu à 16 h 53 (heure de Paris) le même jour.
+4. **Le robot écrit sur `main`.** Après un de ses commits, un `git push` depuis le Mac est refusé tant qu'on n'a pas fait `git pull`. C'est voulu : Git empêche d'écraser son travail.
+5. **Une réponse compressée sans l'avoir demandée.** Au deuxième passage en CI, le portail IDFM a renvoyé le jeu « gares » en gzip, alors que le premier passage, quatre minutes plus tôt, l'avait reçu en clair. `json.load` a échoué sur l'octet `0x8b`. `read_json` décompresse maintenant la réponse quand elle commence par `1f 8b` ou qu'elle est annoncée en gzip.
